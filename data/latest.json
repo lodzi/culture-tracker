@@ -1,149 +1,160 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-11-28T15:17:41.188Z",
-    "intro": "3 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-11-29T15:19:04.641Z",
+    "intro": "4 categorieën · 4 trends · laatste 24u",
     "categories": [
       {
         "id": "lokaal",
         "label": "Lokaal",
         "insights": [
           {
-            "trend": "Peter Gabriel's lunar release-strategie als narratief-architectuur",
-            "summary": "Peter Gabriel released singles van album 'O/I' bij elke volle maan; het album itself behandelt mensheid-natuur reconnectie als thematische anker. Bruzz/Humo dekken zowel release-strategie als artistieke intentie.",
-            "why_it_matters": "Auteurs kiezen voor 'temporal pacing' via natuurcyclussen in plaats van industrie-calendars; dit signaleert autoriteit-shift van labels naar artistieke autonomie over timing.",
-            "strategic_signal": "Communicatie-teams kunnen cyclische release-patterns (lunaire, seizoenaal) gebruiken als differentiator voor 'mindful artist' positioning; Gabriel's move legitimeert anti-algoritme strategieën.",
+            "trend": "Podiumveiligheid vs. artiestenveerkracht-narratief",
+            "summary": "Axelle Red liep een dubbele polsbreuk op na een val tijdens een concert in Luik, maar voerde haar geplande show in de AB (Brussel) ondanks de blessure door. Dit werd dekkend gerapporteerd door Belgische media als 'trouper'-verhaal.",
+            "why_it_matters": "Dit weerspiegelt een culturele verschuiving: artiesten die doorgaan ondanks fysiek trauma worden nu als 'authentiek committed' ervaren, niet als rokeloos, een heroïsche narratief die tegenpolen naar veiligheid-first cultuur.",
+            "strategic_signal": "Voor lokale concerthal-marketing: positioneer artiest-veerkracht niet als excuus maar als 'raw artistry'-waarde; dit sluit aan bij audience-verwachtingen voor 'echte' live-ervaringen in Benelux.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Google News BE Entertainment (NL)",
-              "Google News BE Festivals",
-              "Google News BE Mode",
-              "Humo",
-              "VRT NWS"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Peter Gabriel dropte bij elke volle maan een single van zijn nieuwe plaat: ‘Veel van mijn muziek gaat over het terugvinden van onze plaats in de natuur’",
-                "url": "https://www.humo.be/muziek/peter-gabriel-dropte-bij-elke-volle-maan-een-single-van-zijn-nieuwe-plaat-veel-van-mijn-muziek-gaat-over-het-terugvinden-van-onze-plaats-in-de-natuur~b249a48c8/",
-                "source": "Humo",
-                "published": "2026-11-28T14:24:00.000Z"
-              },
-              {
-                "title": "In Afghanistan mogen vrouwen in ziekenhuizen niet langer eigen naam dragen, maar zijn ze allemaal 'Bibi'",
-                "url": "https://vrtnws.be/p.BlYJNQNZk",
-                "source": "VRT NWS",
-                "published": "2026-11-28T14:22:26.000Z"
-              },
-              {
-                "title": "Eerste winterpark op de weide van Dranouter: “Ook wie het festivalterrein kent, zal verrast zijn” - Nieuwsblad",
-                "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVXQwLXlHTmJ1bTBlckNPU2VlZnQ5Sm80a2t0TkdBc1U5bEtPUm1UZkRWdHZnc3pDMW5EcXhubm1fTVlFWjJkUjBWVUFGVlQ5ZzNpTHQzWEZ0bUZuMkpmYllOSmdVZ2FtRFMtLUpoOEZxaUl3b1lWYkZyZzMxMVh5eHUyX25aUU1VMlhZaVAtRDQyYWY5YVBfMFBWeVkwRjVURDFEalpoNU9DTk5rSWhLS2RFNWtjemZFeURfbEs1Z1MzbGx5SmVrMGVLbUtxSnAycVMxQlRjdmpGeHdhdUFfNWpsN3FydTdxY2NLdFNpUUFsZ01tSTBzemJKVWxYNU9kN28wZUthZw?oc=5",
-                "source": "Google News BE Festivals",
-                "published": "2026-11-28T11:00:00.000Z"
-              },
-              {
-                "title": "‘O\\I’ van Peter Gabriel is bij momenten prachtig en diep ontroerend, maar in zijn geheel is het alleen een must voor verzamelaars",
-                "url": "https://www.humo.be/muziek/recensie-o-i-van-peter-gabriel~b21b0b2e/",
-                "source": "Humo",
-                "published": "2026-11-28T11:00:00.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Marginale vrouwen-geschiedenissen als herwaardering-moment",
-            "summary": "Gottem-label 'heks' Tanneke Sconyncx (1602) krijgt eerherstel en 'stem terug' via audio-project; parallelle coverage in Bruzz en Humo signaleert groeiende aandacht voor 'reparatieve geschiedenis' via culturele heruitvinding.",
-            "why_it_matters": "Cultuur wordt gebruikt medium voor historische ongelijkheden te corrigeren; dit frameshift marginale verhalen van 'archief' naar 'actieve heruitnodiging', vrouwen als actoren, niet objecten.",
-            "strategic_signal": "Merken kunnen 'historical repair'-narratieven activeren (vrouwen, minderhedengroepen) als authenticiteit-move; Tanneke-model toont hoe audio/storytelling autoriteit-claims legitimeert.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
+              "Billboard",
               "Bruzz",
-              "Google News BE Entertainment (NL)",
-              "Google News BE Film",
-              "Humo",
-              "VRT NWS"
+              "Google News BE Entertainment (FR)",
+              "Google News BE Entertainment (NL)"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Na 424 jaar krijgt ze eerherstel: Gottem geeft 'heks' Tanneke haar stem terug",
-                "url": "https://vrtnws.be/p.pAx0MdDjM",
-                "source": "VRT NWS",
-                "published": "2026-11-28T13:56:40.000Z"
+                "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
+                "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+                "source": "Billboard",
+                "published": "2026-11-29T02:51:18.000Z"
               },
               {
-                "title": "Amber Piddington zette stap terug uit 'De slimste mens' en Kids With Buns na getuigenissen over partnergeweld - VRT",
-                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ja1BRb09CRnFkcXI5VW51d0NtZVJOQXhoTVlhOGpzVDJ2Rk5vRGliSzJQX1pWTlh5VXdLYjZKX0xEQ0dGNWpRR2NJM0JsWkgwYTdfQmd3T2hKMm5zS2FVVkxmN3l6WHQ4VGJMVGpzcVVFeVo0bUxEYV9xdw?oc=5",
+                "title": "Double fracture du poignet pour Axelle Red, son concert à l’AB maintenu - 7sur7.be",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2hhcVFlcTREVE5KUXphOVBlamNjSmZaSW5WT0hzdzJRc1NsZGx2OE1FdTU4Q1R1SW9KbjRRWFJKbkgzaXVRS1VneFdtTW1fd04wVXpvOHM5NC1YM01ELTZQeURXNzN2YVFBN0M4TmZUTzZpWWdBeDY5azNrblh1cjMyYnVWOExoRjhwSU9BOWlNd0ZFRnFGbzhHQ3BFc05MVHVFSnhZN1oyRHJG?oc=5",
+                "source": "Google News BE Entertainment (FR)",
+                "published": "2026-11-29T13:56:00.000Z"
+              },
+              {
+                "title": "Axelle Red liep dubbele polsbreuk op tijdens optreden in Luik, concert van vanavond gaat gewoon door - HLN",
+                "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjY5U0s0S0h3aEQ5UWdZRDRNT1R5T3ZHZjJMX1dHV0wwWXhTSWhNME5CRmhmQTNBb1ZxS2taRlNnSVV2aHhNNUgzUmlNY2FNYXUtRVY4UG5aX1poZExTQ1JKQUg5S1M0LWdwMFFPMXlhRnZmZDk2Yi1qdmR4ejk5VV9pcnA0Xy1iNkNIaVF1OEN0ejQ1Mkx5MUh2M1U0YXE1Yi1NSlI4emlXRUdQal9QbVpNSE1EYjNaS3NiS3lmcnlTMi0tVlhubXJtb0J2MXBCNUIw?oc=5",
                 "source": "Google News BE Entertainment (NL)",
-                "published": "2026-11-28T11:30:18.000Z"
+                "published": "2026-11-29T13:22:00.000Z"
               },
               {
-                "title": "Amber Piddington trok zich terug uit ‘De slimste mens’ na plegen van partnergeweld: ‘Ik heb onomkeerbare fouten gemaakt’",
-                "url": "https://www.humo.be/tv/amber-piddington-trok-zich-terug-uit-de-slimste-mens-na-plegen-van-partnergeweld-ik-heb-onomkeerbare-fouten-gemaakt~be6f66b3/",
-                "source": "Humo",
-                "published": "2026-11-28T14:45:00.000Z"
-              },
-              {
-                "title": "Brusselse langdurig zieken keren minder vaak terug naar werk dan Vlaamse en Waalse",
-                "url": "https://www.bruzz.be/actua/samenleving/brusselse-langdurig-zieken-keren-minder-vaak-terug-naar-werk-dan-vlaamse-en-waalse-2026-11-28",
+                "title": "Axelle Red loopt dubbele polsbreuk op na val op podium, concert in AB vanavond gaat door",
+                "url": "https://www.bruzz.be/select/events-festivals/axelle-red-moet-optreden-luik-stopzetten-na-val-concert-ab-vanavond-gaat-door-2026-11-29",
                 "source": "Bruzz",
-                "published": "2026-11-28T07:32:56.000Z"
+                "published": "2026-11-29T10:21:14.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "film",
-        "label": "Film & TV",
+        "id": "music",
+        "label": "Muziek",
         "insights": [
           {
-            "trend": "Macy's 100e parade als 'historical anniversary canonization'",
-            "summary": "Macy's Thanksgiving Day Parade (1924-2026, 100e editie) verplaatst naar zaterdag vanwege weersomstandigheden; NBC/Telemundo dekken niet alleen event maar 'love letter to history' als medianarratief. Queen Latifah, LL Cool J, Dolly Parton als tributes.",
-            "why_it_matters": "Century-markers worden gebruikt om retail-events als 'cultural institutions' te canonicaliseren; Macy's reframt zichzelf als cultuurdrager, niet winkelaar.",
-            "strategic_signal": "Merken met 50+ jaar geschiedenis kunnen 'anniversary-as-cultural-reset' gebruiken; Macy's move (van 'shopping event' naar 'historical document') toont hoe retail symbolen inleent van civic culture.",
+            "trend": "Rocklegendarisering via generatiesterfwaarde",
+            "summary": "Mike Love, medeoprichter van The Beach Boys, overleed op 85-jarige leeftijd. Dit triggerde massale culturele reflectie en tributes van celebrities, waardoor zijn songwriting-erfenis ('Good Vibrations') opnieuw gecanoniseerd wordt als era-defining.",
+            "why_it_matters": "Dit signaleert hoe dode rock-pioneers nu als 'cultural goldstandard' fungeren. Hun sterven produceert niet grief maar prestige-herbevestiging, wat merken kunnen gebruiken voor nostalgische legitimering.",
+            "strategic_signal": "Merk de timing: Beach Boys-content en '60s-pop-nostalgia zal de komende 2-4 weken piekend zijn in heritage-marketing; perfect moment voor merken die 'timeless' of 'generational' willen positioneren via licensed Beach Boys-tracks of era-imagery.",
             "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
+            "daysActive": 2,
+            "isNew": false,
             "sources": [
-              "Adweek",
               "Billboard",
+              "Consequence",
+              "De Tijd Cultuur",
               "Deadline",
+              "Dezeen",
+              "Google News BE Entertainment (FR)",
+              "Google News BE Entertainment (NL)",
+              "Humo",
+              "NME",
+              "Pitchfork News",
+              "Stereogum",
               "The Hollywood Reporter"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade",
-                "url": "https://deadline.com/2026/11/macys-thanksgiving-parade-broadway-medley-1237234533/",
-                "source": "Deadline",
-                "published": "2026-11-28T15:07:05.000Z"
+                "title": "Mede-oprichter van The Beach Boys, Mike Love, overleden - De Standaard",
+                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjlNTGcwUkFYeHUtZVJYTUY0UWN4b0FDbWJHREo0U0dYcEtib0pLb2NaSEFhQUZHQkV6ZVlvNHBJNGVxSU1qa2twb21yN3RGcFJPX3EwNVRNUWpOVFBYMEdwcTZPSW9GVGVtS1BXZzRHSnZfMVNvbGR5TmFrNWtPcVRabERWdFJKb19wdDdDMERzQy1Xb0p6TlBpTkRnOVg4X1U2TkNYSDQzRFNJc0Fr?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2026-11-29T15:03:00.000Z"
               },
               {
-                "title": "Macy’s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday",
-                "url": "https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/",
-                "source": "Deadline",
-                "published": "2026-11-28T13:51:21.000Z"
+                "title": "The Beach Boys-oprichter Mike Love op 85-jarige leeftijd overleden",
+                "url": "https://www.humo.be/muziek/the-beach-boys-oprichter-mike-love-op-85-jarige-leeftijd-overleden~bb409996/",
+                "source": "Humo",
+                "published": "2026-11-29T07:36:00.000Z"
               },
               {
-                "title": "Where to Watch the 100th Macy’s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton Tribute",
-                "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/",
+                "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
+                "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
                 "source": "Billboard",
-                "published": "2026-11-28T09:30:00.000Z"
+                "published": "2026-11-29T05:44:57.000Z"
               },
               {
-                "title": "When and Where to Stream the 100th Macy’s Thanksgiving Day Parade After Its Historic Delay",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-macys-thanksgiving-day-parade-2026-free-saturday-time-1236764275/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-11-28T02:30:07.000Z"
+                "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+                "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+                "source": "Billboard",
+                "published": "2026-11-29T04:36:26.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fashion",
+        "label": "Fashion",
+        "insights": [
+          {
+            "trend": "Nike Dunk Christmas-cyclus als jaarlijkse utility-ritual",
+            "summary": "Nike Dunk Low 'Christmas' drops worden jaarlijks herversierd (this year: Pine Green Patent), samen met andere seasonal variants. Dit is nu een gevestigde releasekalender waar colorway-variatie (niet model-innovatie) het collectible-merk is.",
+            "why_it_matters": "Dit toont hoe sneaker-culture seizoenfeesten heeft geabsorbeerd als architectuur voor predictable luxury-releases. Niet anders dan fashion-seizoenen, maar sneller en meer ritual.",
+            "strategic_signal": "Retail-strategen: build December sneaker-gifting campaigns rond 'guaranteed annual drop' expectation; position Nike Dunks als 'modern stocking stuffer' waar colorway-scarcity (not rarity) urgency drijft.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Highsnobiety",
+              "Hypebeast",
+              "Sneaker News"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "The Grinch Isn't Ready for These Nike Dunks",
+                "url": "https://www.highsnobiety.com/p/nike-dunk-low-christmas/",
+                "source": "Highsnobiety",
+                "published": "2026-11-29T10:20:00.000Z"
+              },
+              {
+                "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
+                "url": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
+                "source": "Hypebeast",
+                "published": "2026-11-29T07:00:01.000Z"
+              },
+              {
+                "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
+                "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
+                "source": "Hypebeast",
+                "published": "2026-11-29T02:30:59.000Z"
+              },
+              {
+                "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
+                "url": "https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/",
+                "source": "Highsnobiety",
+                "published": "2026-11-28T21:23:38.000Z"
               }
             ]
           }
@@ -154,44 +165,44 @@
         "label": "Gaming",
         "insights": [
           {
-            "trend": "GTA VI als perpetuele cultuur-standaard (voortzetting)",
-            "summary": "Mastodon vermeldt 'GTA VI appearance' in Grammy-nominatie context; het spel fungeert als cross-media-benchmark waar zelfs Grammy-nominees hun GTA-presence als relevantie-marker framen.",
-            "why_it_matters": "GTA VI is niet meer enkel game, het is een cultuur-index waartegen andere media zichzelf meten; dit voorspelt dat games architectuur voor mainstream-canoniciteit worden.",
-            "strategic_signal": "Music/entertainment-merken moeten GTA VI-presence als distribution-channel serieus nemen; Mastodon's naamvermelding in Grammy-context toont dat spel-featuring nu mainstream-prestige oplevert.",
+            "trend": "GTA VI als culturele obsidiaan, fidelity-als-gamedesign",
+            "summary": "GTA VI wordt binnen gaming-discourse niet enkel geprezen om grafische kwaliteit, maar als architecturaal statement waarin visuele fidelity zelf het game-design definieert (niet decoratie ervan). Dit wordt vergeleken met hoe 'authenticity' gameplay determineert.",
+            "why_it_matters": "Dit signaleert een fundamentele shift: games met ultra-fideliteit worden nu behandeld als culturele standaarden-setters (gelijk aan cinema's rol), wat Rockstar als de arbiter van wat 'real' voelt in mainstream cultuur positioneert.",
+            "strategic_signal": "Merken kunnen GTA VI's 'reality-als-gameplay' logica gebruiken voor product-narratieven: fideliteit tot detail als moreel statement, niet luxe. Perfect voor premium of 'uncompromising' brand-positioning in komende 2-4 weken.",
             "trajectory": "piekend",
             "daysActive": 4,
             "isNew": false,
             "sources": [
-              "Highsnobiety",
-              "NME",
-              "Polygon",
-              "Yanko Design"
+              "Consequence",
+              "Eurogamer",
+              "Kotaku",
+              "Rock Paper Shotgun"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "21 Years Later, Anime’s Forgotten 50-Episode Vampire Masterpiece Deserves a Second Look",
-                "url": "https://www.polygon.com/blood-plus-anime-vampires/",
-                "source": "Polygon",
-                "published": "2026-11-28T14:00:18.000Z"
+                "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+                "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+                "source": "Eurogamer",
+                "published": "2026-11-29T13:05:50.000Z"
               },
               {
-                "title": "12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending",
-                "url": "https://www.polygon.com/true-blood-series-finale-look-back/",
-                "source": "Polygon",
-                "published": "2026-11-28T11:00:17.000Z"
+                "title": "Skate Ending Seasonal Updates, Live-Service Passes, In-Game Currency And Other Live-Service Staples",
+                "url": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580",
+                "source": "Kotaku",
+                "published": "2026-11-28T21:08:49.000Z"
               },
               {
-                "title": "Sony’s Abandoned PS3 Boomerang controller finally reincarnates as a working gamepad 20 years later",
-                "url": "https://www.yankodesign.com/2026/11/27/sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-gamepad-20-years-later/?utm_source=rss&utm_medium=rss&utm_campaign=sonys-abandoned-ps3-boomerang-controller-finally-reincarnates-as-a-working-gamepad-20-years-later",
-                "source": "Yanko Design",
-                "published": "2026-11-27T19:20:20.000Z"
+                "title": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into ’90s PlayStation Game",
+                "url": "https://kotaku.com/japanese-monk-claims-he-slipped-classified-ufo-documents-from-nasa-into-90s-playstation-game-2001001573",
+                "source": "Kotaku",
+                "published": "2026-11-28T18:03:53.000Z"
               },
               {
-                "title": "Mastodon follow Grammy nomination and ‘GTA 6’ appearance with first UK and European tour in eight years",
-                "url": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154",
-                "source": "NME",
-                "published": "2026-11-27T17:24:07.000Z"
+                "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+                "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-11-28T16:52:10.000Z"
               }
             ]
           }
