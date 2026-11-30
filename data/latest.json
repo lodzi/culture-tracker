@@ -1,113 +1,57 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-11-29T15:19:04.641Z",
+    "generatedAt": "2026-11-30T18:47:30.224Z",
     "intro": "4 categorieën · 4 trends · laatste 24u",
     "categories": [
-      {
-        "id": "lokaal",
-        "label": "Lokaal",
-        "insights": [
-          {
-            "trend": "Podiumveiligheid vs. artiestenveerkracht-narratief",
-            "summary": "Axelle Red liep een dubbele polsbreuk op na een val tijdens een concert in Luik, maar voerde haar geplande show in de AB (Brussel) ondanks de blessure door. Dit werd dekkend gerapporteerd door Belgische media als 'trouper'-verhaal.",
-            "why_it_matters": "Dit weerspiegelt een culturele verschuiving: artiesten die doorgaan ondanks fysiek trauma worden nu als 'authentiek committed' ervaren, niet als rokeloos, een heroïsche narratief die tegenpolen naar veiligheid-first cultuur.",
-            "strategic_signal": "Voor lokale concerthal-marketing: positioneer artiest-veerkracht niet als excuus maar als 'raw artistry'-waarde; dit sluit aan bij audience-verwachtingen voor 'echte' live-ervaringen in Benelux.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Billboard",
-              "Bruzz",
-              "Google News BE Entertainment (FR)",
-              "Google News BE Entertainment (NL)"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
-                "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-                "source": "Billboard",
-                "published": "2026-11-29T02:51:18.000Z"
-              },
-              {
-                "title": "Double fracture du poignet pour Axelle Red, son concert à l’AB maintenu - 7sur7.be",
-                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2hhcVFlcTREVE5KUXphOVBlamNjSmZaSW5WT0hzdzJRc1NsZGx2OE1FdTU4Q1R1SW9KbjRRWFJKbkgzaXVRS1VneFdtTW1fd04wVXpvOHM5NC1YM01ELTZQeURXNzN2YVFBN0M4TmZUTzZpWWdBeDY5azNrblh1cjMyYnVWOExoRjhwSU9BOWlNd0ZFRnFGbzhHQ3BFc05MVHVFSnhZN1oyRHJG?oc=5",
-                "source": "Google News BE Entertainment (FR)",
-                "published": "2026-11-29T13:56:00.000Z"
-              },
-              {
-                "title": "Axelle Red liep dubbele polsbreuk op tijdens optreden in Luik, concert van vanavond gaat gewoon door - HLN",
-                "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjY5U0s0S0h3aEQ5UWdZRDRNT1R5T3ZHZjJMX1dHV0wwWXhTSWhNME5CRmhmQTNBb1ZxS2taRlNnSVV2aHhNNUgzUmlNY2FNYXUtRVY4UG5aX1poZExTQ1JKQUg5S1M0LWdwMFFPMXlhRnZmZDk2Yi1qdmR4ejk5VV9pcnA0Xy1iNkNIaVF1OEN0ejQ1Mkx5MUh2M1U0YXE1Yi1NSlI4emlXRUdQal9QbVpNSE1EYjNaS3NiS3lmcnlTMi0tVlhubXJtb0J2MXBCNUIw?oc=5",
-                "source": "Google News BE Entertainment (NL)",
-                "published": "2026-11-29T13:22:00.000Z"
-              },
-              {
-                "title": "Axelle Red loopt dubbele polsbreuk op na val op podium, concert in AB vanavond gaat door",
-                "url": "https://www.bruzz.be/select/events-festivals/axelle-red-moet-optreden-luik-stopzetten-na-val-concert-ab-vanavond-gaat-door-2026-11-29",
-                "source": "Bruzz",
-                "published": "2026-11-29T10:21:14.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Rocklegendarisering via generatiesterfwaarde",
-            "summary": "Mike Love, medeoprichter van The Beach Boys, overleed op 85-jarige leeftijd. Dit triggerde massale culturele reflectie en tributes van celebrities, waardoor zijn songwriting-erfenis ('Good Vibrations') opnieuw gecanoniseerd wordt als era-defining.",
-            "why_it_matters": "Dit signaleert hoe dode rock-pioneers nu als 'cultural goldstandard' fungeren. Hun sterven produceert niet grief maar prestige-herbevestiging, wat merken kunnen gebruiken voor nostalgische legitimering.",
-            "strategic_signal": "Merk de timing: Beach Boys-content en '60s-pop-nostalgia zal de komende 2-4 weken piekend zijn in heritage-marketing; perfect moment voor merken die 'timeless' of 'generational' willen positioneren via licensed Beach Boys-tracks of era-imagery.",
+            "trend": "Rocklegenda's via generatiesterfwaarde, canonisering via verlies",
+            "summary": "Mike Love's dood (Beach Boys co-founder) genereert 428k Wikipedia-views en trigger uitgebreide obit-coverage. Dit sluit aan bij multi-daagse trend (sinds 2026-11-29) waar sterfgevallen van rockfiguren niet louter nieuws zijn maar culturele herpositionering-momenten.",
+            "why_it_matters": "Generatiesterfwaarde creëert plotse legitimiteit-surge, merken kunnen nu in dit moment tapelen door nostalgie-narratieven te activeren zonder ze zelf te hoeven 'builden'.",
+            "strategic_signal": "Voor 2027 holiday/winter campaigns: anticipeer op legacy-activaties rond 60s/70s iconoclasts; Mike Love-narratief biedt template voor hoe 'een leven van vrijheid' (Beach Boys-mythologie) opnieuw waarde krijgt wanneer artiesten sterven.",
             "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
               "Billboard",
               "Consequence",
-              "De Tijd Cultuur",
-              "Deadline",
-              "Dezeen",
-              "Google News BE Entertainment (FR)",
-              "Google News BE Entertainment (NL)",
-              "Humo",
-              "NME",
-              "Pitchfork News",
-              "Stereogum",
-              "The Hollywood Reporter"
+              "Dazed",
+              "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Mede-oprichter van The Beach Boys, Mike Love, overleden - De Standaard",
-                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjlNTGcwUkFYeHUtZVJYTUY0UWN4b0FDbWJHREo0U0dYcEtib0pLb2NaSEFhQUZHQkV6ZVlvNHBJNGVxSU1qa2twb21yN3RGcFJPX3EwNVRNUWpOVFBYMEdwcTZPSW9GVGVtS1BXZzRHSnZfMVNvbGR5TmFrNWtPcVRabERWdFJKb19wdDdDMERzQy1Xb0p6TlBpTkRnOVg4X1U2TkNYSDQzRFNJc0Fr?oc=5",
-                "source": "Google News BE Entertainment (NL)",
-                "published": "2026-11-29T15:03:00.000Z"
+                "title": "Mike Love",
+                "url": "https://en.wikipedia.org/wiki/Mike_Love",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-11-30T18:47:08.290Z"
               },
               {
-                "title": "The Beach Boys-oprichter Mike Love op 85-jarige leeftijd overleden",
-                "url": "https://www.humo.be/muziek/the-beach-boys-oprichter-mike-love-op-85-jarige-leeftijd-overleden~bb409996/",
-                "source": "Humo",
-                "published": "2026-11-29T07:36:00.000Z"
+                "title": "Mike Love’s Cause of Death Due to Cardiac Arrest",
+                "url": "https://consequence.net/2026/11/mike-loves-cause-of-death-due-to-cardiac-arrest/",
+                "source": "Consequence",
+                "published": "2026-11-30T18:20:21.000Z"
               },
               {
-                "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
-                "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+                "title": "Beach Boys Singer Mike Love’s Cause of Death Revealed",
+                "url": "https://www.billboard.com/music/pop/beach-boys-singer-mike-love-cause-of-death-cardiac-arrest-1236390893/",
                 "source": "Billboard",
-                "published": "2026-11-29T05:44:57.000Z"
+                "published": "2026-11-30T18:08:27.000Z"
               },
               {
-                "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
-                "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+                "title": "Madonna Talks to BTS’ V, Kylie Minogue & Sabrina Carpenter About Making Love to Her Favorite Mic, Dream Celeb Blunt Rotation",
+                "url": "https://www.billboard.com/music/pop/madonna-talks-bts-v-minogue-carpenter-v-magazine-confessions-1236390786/",
                 "source": "Billboard",
-                "published": "2026-11-29T04:36:26.000Z"
+                "published": "2026-11-30T17:10:22.000Z"
               }
             ]
           }
@@ -118,43 +62,95 @@
         "label": "Fashion",
         "insights": [
           {
-            "trend": "Nike Dunk Christmas-cyclus als jaarlijkse utility-ritual",
-            "summary": "Nike Dunk Low 'Christmas' drops worden jaarlijks herversierd (this year: Pine Green Patent), samen met andere seasonal variants. Dit is nu een gevestigde releasekalender waar colorway-variatie (niet model-innovatie) het collectible-merk is.",
-            "why_it_matters": "Dit toont hoe sneaker-culture seizoenfeesten heeft geabsorbeerd als architectuur voor predictable luxury-releases. Niet anders dan fashion-seizoenen, maar sneller en meer ritual.",
-            "strategic_signal": "Retail-strategen: build December sneaker-gifting campaigns rond 'guaranteed annual drop' expectation; position Nike Dunks als 'modern stocking stuffer' waar colorway-scarcity (not rarity) urgency drijft.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
+            "trend": "Nike Dunk-cyclus als jaarlijkse rituele verplichting",
+            "summary": "Nike Air Force/Dunk-variaties domineren holiday-seasonaliteit via Caitlin Clark x Kobe-homages, Kith Kids letter-to-Santa activaties, en Cactus Plant Flea Market collabs. Dit is voortzetting van meerdaagse observatie (sinds 2026-11-29) waar Nike-festivalkalender als utility-ritual fungeert.",
+            "why_it_matters": "Sportswear-franchises zijn nu 'cultural calendar-items', ze structureren seizoenaliteit via fandom-rituelen (Kobe-nostalgie, kids-nostalgie) in plaats van pure product-drops.",
+            "strategic_signal": "Analyseer voor Q4 2027: welke 'generatie-homages' (Kobe, 90s-kids-sentimentality) kunnen jouw brand ritualiseren? Nike toont dat jaarlijkse cyclussen legitimiteit krijgen wanneer ze emotioneel-genealogisch worden geframed (niet commercieel).",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
             "sources": [
               "Highsnobiety",
               "Hypebeast",
-              "Sneaker News"
+              "Sneaker News",
+              "WWD"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "The Grinch Isn't Ready for These Nike Dunks",
-                "url": "https://www.highsnobiety.com/p/nike-dunk-low-christmas/",
-                "source": "Highsnobiety",
-                "published": "2026-11-29T10:20:00.000Z"
+                "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
+                "url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-christmas-release-date-ja4289-300-1239470157/",
+                "source": "WWD",
+                "published": "2026-11-30T18:40:37.000Z"
               },
               {
-                "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
-                "url": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
-                "source": "Hypebeast",
-                "published": "2026-11-29T07:00:01.000Z"
+                "title": "First Look At The Nike Air Force 1 Low “Detroit Pistons”",
+                "url": "https://sneakernews.com/2026/11/30/nike-air-force-1-low-detroit-pistons-jv2892-300/",
+                "source": "Sneaker News",
+                "published": "2026-11-30T18:00:13.000Z"
               },
               {
-                "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
-                "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
-                "source": "Hypebeast",
-                "published": "2026-11-29T02:30:59.000Z"
+                "title": "Cactus Plant Flea Market’s Nike Flea 1 Revealed In Black",
+                "url": "https://sneakernews.com/2026/11/30/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001/",
+                "source": "Sneaker News",
+                "published": "2026-11-30T17:30:53.000Z"
               },
               {
-                "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
-                "url": "https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/",
-                "source": "Highsnobiety",
-                "published": "2026-11-28T21:23:38.000Z"
+                "title": "Kith And Nike Are Letting Kids Write Letters To Santa For The Air Max 95",
+                "url": "https://sneakernews.com/2026/11/30/kith-nike-air-max-95-dear-santa-letters/",
+                "source": "Sneaker News",
+                "published": "2026-11-30T17:00:21.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "IP-powerhouses als director-playground voor A-listers",
+            "summary": "Ryan Gosling's Star Wars: Starfighter en de parallel-beweging van Michael De Luca/Pam Abdy naar Netflix tonen dat franchises nu primair attractief zijn voor topregisseurs (Shawn Levy) en top-executives als creatieve sandbox. Dit inverteert de klassieke Hollywood-hiërarchie waar franchise de stap down was.",
+            "why_it_matters": "Dit signaleert dat 'prestige' zich verplaatst van indie/auteur naar spectaculaire schaal, merken kunnen nu 'legitiem' ambitieus zijn via IP zonder cultural downgrade.",
+            "strategic_signal": "Ontwikkel voor 2027 campagnes die franchise-betrokkenheid frameren als creatieve vrijheid (niet commerciële wanhoop), kijk naar hoe Gosling's brand positionering shift van indie-iconoclast naar cosmic rebel.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Ars Technica",
+              "Consequence",
+              "Deadline",
+              "IndieWire",
+              "Kotaku",
+              "The Hollywood Reporter",
+              "The Verge"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "The Star Wars: Starfighter teaser is finally here",
+                "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+                "source": "Ars Technica",
+                "published": "2026-11-30T18:18:28.000Z"
+              },
+              {
+                "title": "How ‘I Play Rocky’ Star Anthony Ippolito Landed the Role That Changed His Life",
+                "url": "https://www.indiewire.com/features/interviews/i-play-rocky-anthony-ippolito-indiewire-honors-1235231252/",
+                "source": "IndieWire",
+                "published": "2026-11-30T18:00:00.000Z"
+              },
+              {
+                "title": "‘Star Wars: Starfighter’: First Trailer Intros Ryan Gosling’s Galactic Rogue",
+                "url": "https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/",
+                "source": "Deadline",
+                "published": "2026-11-30T17:32:25.000Z"
+              },
+              {
+                "title": "We Finally Have A Trailer For Star Wars: Starfighter And It Looks Like A Blast",
+                "url": "https://kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951",
+                "source": "Kotaku",
+                "published": "2026-11-30T17:28:32.000Z"
               }
             ]
           }
@@ -165,48 +161,76 @@
         "label": "Gaming",
         "insights": [
           {
-            "trend": "GTA VI als culturele obsidiaan, fidelity-als-gamedesign",
-            "summary": "GTA VI wordt binnen gaming-discourse niet enkel geprezen om grafische kwaliteit, maar als architecturaal statement waarin visuele fidelity zelf het game-design definieert (niet decoratie ervan). Dit wordt vergeleken met hoe 'authenticity' gameplay determineert.",
-            "why_it_matters": "Dit signaleert een fundamentele shift: games met ultra-fideliteit worden nu behandeld als culturele standaarden-setters (gelijk aan cinema's rol), wat Rockstar als de arbiter van wat 'real' voelt in mainstream cultuur positioneert.",
-            "strategic_signal": "Merken kunnen GTA VI's 'reality-als-gameplay' logica gebruiken voor product-narratieven: fideliteit tot detail als moreel statement, niet luxe. Perfect voor premium of 'uncompromising' brand-positioning in komende 2-4 weken.",
+            "trend": "GTA VI als culturele standaard, niet alleen game",
+            "summary": "GTA 6's soundtrack bereikt #1 op Billboard 200 (eerste gamealbum ooit) en domineert console-gameplay in ongekende mate. Dit is voortzetting van meerdaagse trend (sinds 2026-11-27) waarbij het game niet als medium maar als culturele obsidiaan-steen fungeert.",
+            "why_it_matters": "Games kunnen nu rechtstreeks concurreren met film/muziek op dezelfde metrics, GTA VI's culturele massa stelt standaarden voor hoe narratief en soundtrack samensmelten.",
+            "strategic_signal": "Voor branded partnerships in 2027: positioneer jezelf in GTA VI's gravitatieveld door soundtrack-strategie of in-game rituals, niet als externe tie-in, kijk naar hoe Nike Dunk Christmas-cyclus functioneert als jaarlijkse utility.",
             "trajectory": "piekend",
             "daysActive": 4,
             "isNew": false,
             "sources": [
-              "Consequence",
               "Eurogamer",
+              "GamesIndustry.biz",
               "Kotaku",
-              "Rock Paper Shotgun"
+              "Pitchfork News",
+              "Rock Paper Shotgun",
+              "Yanko Design"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-                "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-                "source": "Eurogamer",
-                "published": "2026-11-29T13:05:50.000Z"
-              },
-              {
-                "title": "Skate Ending Seasonal Updates, Live-Service Passes, In-Game Currency And Other Live-Service Staples",
-                "url": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580",
-                "source": "Kotaku",
-                "published": "2026-11-28T21:08:49.000Z"
-              },
-              {
-                "title": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into ’90s PlayStation Game",
-                "url": "https://kotaku.com/japanese-monk-claims-he-slipped-classified-ufo-documents-from-nasa-into-90s-playstation-game-2001001573",
-                "source": "Kotaku",
-                "published": "2026-11-28T18:03:53.000Z"
-              },
-              {
-                "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
-                "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+                "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+                "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
                 "source": "Rock Paper Shotgun",
-                "published": "2026-11-28T16:52:10.000Z"
+                "published": "2026-11-30T17:30:00.000Z"
+              },
+              {
+                "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+                "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+                "source": "GamesIndustry.biz",
+                "published": "2026-11-30T17:26:40.000Z"
+              },
+              {
+                "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
+                "url": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
+                "source": "Eurogamer",
+                "published": "2026-11-30T17:02:10.000Z"
+              },
+              {
+                "title": "GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has",
+                "url": "https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915",
+                "source": "Kotaku",
+                "published": "2026-11-30T17:00:11.000Z"
               }
             ]
           }
         ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-11-30T18:47:34.940Z",
+    "megaTrends": [
+      {
+        "trend": "Nostalgie als ritueel hertoeëigening",
+        "summary": "Overleden rocklegenda's worden gecanoniseerd via verlies (music), Nike Dunks cyclen jaarlijks als collectieve herinneringspraktijk (fashion), en GTA VI fungeert als culturele standaard die eerdere generaties herbewerkt (gaming). Nostalgie is niet meer sentiment maar een gestructureerde, herhaalbare ceremonie.",
+        "why_it_matters": "Dit onthult dat Gen Z en millennials betekenis creëren door voortdurend het verleden ritueel in te lijsten in plaats van het volledig los te laten.",
+        "categories": [
+          "music",
+          "fashion",
+          "gaming"
+        ],
+        "strength": "matig"
+      },
+      {
+        "trend": "Iconen als speelterreinen voor machtige creators",
+        "summary": "IP-franchises worden regisseursspeeltuinen voor A-listers (film) en GTA VI functioneert als culturele standaard waarin machtige makers hun visie uitspelen (gaming). Gevestigde culturele assets dienen niet meer als starre canon maar als malleabel materiaal.",
+        "why_it_matters": "Dit signaleert een machtsverschuiving: niet het originele werk, maar wie er macht over heeft, bepaalt hedendaagse culturele betekenis.",
+        "categories": [
+          "film",
+          "gaming"
+        ],
+        "strength": "matig"
       }
     ]
   },
