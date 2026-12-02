@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-02T01:45:33.264Z",
+    "intro": "1 categorieën · 1 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "fashion",
+        "label": "Fashion",
+        "insights": [
+          {
+            "trend": "Canonisering via verlies: rocklegenda's als cultureel erfgoed",
+            "summary": "Michael Caine's dood (93) triggert massale hernieuwing van zijn iconische status, met nadruk op zijn Harry Palmer-rol en 15-jarige samenwerking met Nolan. Media- en filmmaker-reflectie transformeert sterfte in canonisering, waarbij zijn stijl (understated British cool) opnieuw wordt verheerlijkt.",
+            "why_it_matters": "Dit bewijst dat cultureel erfgoed tegenwoordig niet meer door musea wordt gemaakt, maar door real-time mediaherdenkingen die generaties tegelijk activeren.",
+            "strategic_signal": "Merken kunnen bij volgende generatie-iconensterfgevallen (niet alleen als crisis-PR) anticiperen op nostalgische stijl-heractivering: Caine's minimalist chic zal Q1 2027 door fashion-reissues gaan.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "A.V. Club",
+              "Consequence",
+              "De Tijd Cultuur",
+              "Deadline",
+              "GQ",
+              "Google News BE Entertainment (FR)",
+              "Google News BE Entertainment (NL)",
+              "Hypebeast",
+              "IndieWire",
+              "NME",
+              "Polygon",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Britse acteur Michael Caine (93) overleden: een klasbak die tegelijk Sir en cockney was - De Standaard",
+                "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHdHZThGaXE4UWNBZk9ZZm90QjVoNk9sWm5FdkpGVkNoYnRjUGtzQnlyMk9ZVkFIaF9BV2FQMnJZSzJCTnZ5U0t4Z1VCSWNLTW1pZkt6bkpTazdtSXZFQXBENldhMGdNeFhXeE5mYWVQd1lxbEFMQk5keFVUWlRZM09zWWFlRFZmVDY4WkZUM1F3ZHNZRXpWRnoyOF85TnBTSFA1eU5mWjFFTENYY3FxemY5MnFIcG0wYnRweTFlQkltZHZBeXVRN2l2bW5BVGw2UkNrTTlUQQ?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2026-12-02T00:50:08.000Z"
+              },
+              {
+                "title": "Surprises Galore As Awards-Giving Season Begins; Plus, Personal Memories Of Michael Caine – Notes On The Season",
+                "url": "https://deadline.com/2026/12/awards-season-column-michael-caine-memories-1237237558/",
+                "source": "Deadline",
+                "published": "2026-12-02T00:24:36.000Z"
+              },
+              {
+                "title": "Michael Caine’s Harry Palmer Redefined Spy Style",
+                "url": "https://wwd.com/fashion-news/fashion-scoops/michael-caines-harry-palmer-redefined-spy-style-archive-1239474388/",
+                "source": "WWD",
+                "published": "2026-12-01T22:20:47.000Z"
+              },
+              {
+                "title": "Christopher Nolan Remembers Michael Caine: ‘A Master Who Brought Heart and Humor and Grace to Films’",
+                "url": "https://www.indiewire.com/news/general-news/christopher-nolan-remembers-michael-caine-1235232194/",
+                "source": "IndieWire",
+                "published": "2026-12-01T22:13:23.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-11-26T09:46:04.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Phone-free arenas become a luxury",
+        "category": "music",
+        "what_is_happening": "Phoebe Bridgers is playing deliberately phone-free arena concerts, and NME reports that fans are now making their own artwork to remember the shows. Billboard and Consequence frame it as an artistic choice that puts presence ahead of capture.",
+        "why_it_matters_for_brands": "When an artist takes the camera away, the memory becomes the product, so brands at live events need a way to be remembered that does not depend on a feed.",
+        "what_brands_can_do": [
+          "Sponsor a phone-free moment and give fans a physical keepsake instead of a hashtag.",
+          "Invite fans to make their own artwork after the show, then credit them properly when you share it.",
+          "Measure live sponsorships on recall and sentiment, not only on social reach."
+        ]
+      },
+      {
+        "trend": "Festivals fight back against fake merch",
+        "category": "trends",
+        "what_is_happening": "Coachella has sued Walmart for selling knockoff merchandise in stores near the festival, Billboard reports. The festival is defending its logo the way a fashion label would.",
+        "why_it_matters_for_brands": "If a festival logo is worth copying, its merch has become a brand asset in its own right, and partners are judged on how well they protect it.",
+        "what_brands_can_do": [
+          "Treat event merch as a product line, with clear design, limited runs and official sales points.",
+          "Check your licensing and collaboration deals for counterfeit clauses before your next event.",
+          "Give fans an easy official option nearby, so the fake is never the more convenient choice."
+        ]
+      },
+      {
+        "trend": "LEGO fans fill Antwerp Expo",
+        "category": "local",
+        "what_is_happening": "HLN Antwerpen reports that Antwerp Expo was overrun by LEGO fans for Brick Mania, under the headline \"No, we don't all play GTA\". In the week of the biggest game launch of the year, a hands-on hobby fair drew the crowds.",
+        "why_it_matters_for_brands": "Next to the biggest game release, physical hobbies still pull large local crowds, and those fans are easier for brands to meet face to face.",
+        "what_brands_can_do": [
+          "Show up at local fan fairs with something to build or try, not just a stand and a flyer.",
+          "Work with local hobby communities on a small product or event that suits their craft.",
+          "Balance digital campaigns with hands-on moments in your own region."
+        ]
+      }
+    ]
+  }
+}
