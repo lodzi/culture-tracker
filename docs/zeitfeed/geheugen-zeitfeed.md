@@ -1,12 +1,13 @@
 # Geheugen — Zeitfeed Weekly
 
-_Laatst bijgewerkt: 26 november 2026. Na elke verzending de nieuwe 3 topics bovenaan toevoegen._
+_Laatst bijgewerkt: 3 december 2026. Na elke verzending de nieuwe 3 topics bovenaan toevoegen._
 
 ## Verstuurde topics (nieuwste eerst)
 Gebruik deze lijst om herhaling te vermijden: topics en thema's van de laatste 8 weken niet opnieuw voorstellen zonder echt nieuwe hoek.
 
 | Verzending | Topics [categorie] |
 |---|---|
+| 4 dec | Game soundtracks top the album charts (GTA VI, Billboard 200) [gaming] · Nike turns Christmas into release season (Dunk Christmas, Caitlin Clark, Kith) [fashion] · Dune ends instead of extending (Villeneuve) [film] |
 | 27 nov | Phone-free arenas become a luxury (Phoebe Bridgers) [music] · Festivals fight back against fake merch (Coachella vs Walmart) [trends] · LEGO fans fill Antwerp Expo (Brick Mania) [local] |
 | 20 nov | Microdrama Gets Its Own Studio (Will Packer, June) [film] · Outages Become Shared Internet Jokes (Microsoft 365) [internet] · Bond Casting Bets on Credibility (Pattinson) [trends] |
 | 13 nov | Holiday ads face the craft test (Dior/Chomet AI-discussie) [fashion] · Chef personality beats Instagram sameness (Gault&Millau 2027) [local] · GTA 6 launch clears the calendar [gaming] |
