@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-03",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-03T06:41:27.422Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Dune III als culturele afsluiting van blockbuster-trilogie",
+            "summary": "Denis Villeneuve sluit zijn Dune-trilogie af met 'Dune: Part Three' (dec. 18), die in multipele bronnen als 'awe-inducing spectacle' met polariserende tijdsprong wordt onthuld. De franchise-finale genereert massale premiere-coverage en reflectie op wat trilogie-afsluiting betekent voor mainstream cinema.",
+            "why_it_matters": "Dit signaleert het einde van het 'ronde-trilogie'-model in blockbuster-strategie en hoe filmmakers canonische afsluiting gebruiken als cultuurteken, niet alleen box office.",
+            "strategic_signal": "Merken kunnen de 'final chapter'-sentiment rond dec. 18 nuttig inzetten voor campagnes die op nostalgie + essentie mikken, niet hype; dit is geen teaser-moment maar een afscheidsmoment.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "IndieWire",
+              "The Hollywood Reporter",
+              "Variety",
+              "Wikipedia Trending EN",
+              "Yanko Design"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Ramayana: Part 1",
+                "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-03T06:41:09.612Z"
+              },
+              {
+                "title": "‘Dune: Part Three’ First Reactions: Denis Villeneuve Ends His Trilogy with ‘Awe-Inducing Spectacle’ and a Polarizing Time Jump",
+                "url": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/",
+                "source": "IndieWire",
+                "published": "2026-12-03T05:51:03.000Z"
+              },
+              {
+                "title": "‘Dune: Part Three’: First Reactions From the Premiere",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-03T05:31:31.000Z"
+              },
+              {
+                "title": "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
+                "url": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+                "source": "Variety",
+                "published": "2026-12-03T03:04:43.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Generatiesterfwaarde als canonisering-mechanisme",
+            "summary": "Warren Buffett (#2 Wikipedia trending), Michael Caine (#3) en muzieklegenda's als Maceo Parker domineren trend-data via massale Wikipedia-traffic en multi-bronnen-coverage over hun erfgoed. Dit is canonisering via verlies — het moment waarop cultuurinstellingen en publiek simultaan betekenis toekennen.",
+            "why_it_matters": "Sterfgevallen van culturele figuren functioneren nu als gecodeerde betekenismomenten: niet tragedies maar ritualistische herbevestiging van wie we als samenleving onmisbaar vinden.",
+            "strategic_signal": "Voor merken: vermijd mausoleum-tactics (eerbetoon-ads); zet in op continuïteit-narratieven die tonen hoe die erfgoedwaarde door jongere generaties wordt hergebruikt of geremixed.",
+            "trajectory": "piekend",
+            "daysActive": 4,
+            "isNew": false,
+            "sources": [
+              "Fast Company",
+              "Humo",
+              "Know Your Meme",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Warren Buffett",
+                "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-03T06:41:09.612Z"
+              },
+              {
+                "title": "Susan Buffett",
+                "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-03T06:41:09.612Z"
+              },
+              {
+                "title": "Howard Graham Buffett",
+                "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-03T06:41:09.612Z"
+              },
+              {
+                "title": "Susan Alice Buffett",
+                "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-03T06:41:09.612Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-03T06:43:14.917Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Trilogy Closure As Cultural Ritual",
+        "category": "film",
+        "what_is_happening": "Denis Villeneuve's Dune: Part Three is generating widespread cultural reflection not just as a film release but as the deliberate closure of a cinematic arc, with audiences and critics treating the finale as a meaningful endpoint rather than a commercial event. The trilogy format is being reconsidered as a cultural gesture, where the act of finishing something completely carries its own symbolic weight in an era of endless franchise extensions.",
+        "why_it_matters_for_brands": "Audiences are increasingly drawn to things that end well and with intention, which means brands that commit to defined arcs, completed series or resolved creative chapters will resonate more than those that perpetually tease a next instalment.",
+        "what_brands_can_do": [
+          "Design campaign series with a clear, satisfying conclusion rather than leaving stories permanently open-ended.",
+          "Commission limited creative collaborations that are explicitly finite, lending them cultural weight and collector value.",
+          "Reframe product discontinuations or final editions as deliberate closures, inviting audiences to mark the moment together."
+        ]
+      },
+      {
+        "trend": "Death As Collective Canon-Making",
+        "category": "trends",
+        "what_is_happening": "The deaths of figures such as Warren Buffett, Michael Caine and Maceo Parker are driving enormous spikes in Wikipedia traffic and cross-platform coverage, revealing how public loss functions as a ritualised moment of collective meaning-making rather than simple mourning. Culture at large is using these moments to reaffirm shared values, recalibrate what it considers irreplaceable, and perform a kind of public inventory of who matters.",
+        "why_it_matters_for_brands": "These grief-driven canonisation moments reveal what audiences genuinely consider culturally essential, offering brands a rare, unfiltered signal of collective values that no survey or focus group can replicate.",
+        "what_brands_can_do": [
+          "Monitor Wikipedia and search traffic around cultural losses to understand which values and figures your audience considers foundational.",
+          "Create archival or tribute content that honours legacy figures relevant to your brand's world, without commercialising the grief itself.",
+          "Build long-term ambassador or partnership strategies around living legends while they are active, treating legacy as something to steward now."
+        ]
+      }
+    ]
+  }
+}
