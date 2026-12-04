@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-04",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-04T14:32:52.840Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Star Wars als casting-spectacle en franchise-revival",
+            "summary": "Disney voert castingproeven uit voor een nieuwe Star Wars-trilogie, met regisseurs Jon Watts en Simon Kinberg aan het roer die actief op zoek gaan naar leads. Deze beweging markeert een strategische herpositionering van het Star Wars-universum als blockbuster-speelplaats voor A-listers.",
+            "why_it_matters": "Dit signaleert dat majorstudio's IP-franchises gebruiken als directorial calling cards en prestige-projecten, niet louter commerciële afleveringen, een shift in hoe Hollywood talent recruteert en universa expandeert.",
+            "strategic_signal": "Merken kunnen castingbeslissingen van major franchises monitoren als indicator van komende culturele narratieven; Star Wars' directionale keuzes voorspellen welke thema's en aesthetics 2027-2028 zullen domineren.",
+            "trajectory": "opkomend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Deadline",
+              "Eurogamer",
+              "GamesIndustry.biz",
+              "MIT Tech Review",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Trust Me, Documentaries Are One of the Best Industry Spaces for Women",
+                "url": "https://www.hollywoodreporter.com/movies/movie-features/docs-industry-spaces-women-1236766416/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-04T14:30:00.000Z"
+              },
+              {
+                "title": "U.S. Economy Lost 6,000 Jobs In November; Entertainment Industry Employment Rises",
+                "url": "https://deadline.com/2026/12/jobs-november-report-unemployment-1237240574/",
+                "source": "Deadline",
+                "published": "2026-12-04T14:20:09.000Z"
+              },
+              {
+                "title": "Music Industry Moves: BMAC, Jimmy Jam & Terry Lewis and ASCAP Announce Fifth Annual Music Maker Grant; Dolly Parton Estate Unveils New Creative Team",
+                "url": "https://variety.com/2026/music/news/bmac-jimmy-jam-terry-lewis-ascap-music-maker-grant-1236965240/",
+                "source": "Variety",
+                "published": "2026-12-04T14:00:00.000Z"
+              },
+              {
+                "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+                "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+                "source": "MIT Tech Review",
+                "published": "2026-12-04T13:10:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Keuze-architectuur als competitief differentiator in RPG's",
+            "summary": "Larian's CEO stelt dat hun volgende game zoveel speelkeuzes bevat dat Baldur's Gate 3 er lineair uitziet; tegelijkertijd bevestigt AdHoc Dispatch Season 2 met speelerkeuzes die resultaatgolf-effecten hebben. Dit markeert een armsrace in 'branching narrative'-complexiteit.",
+            "why_it_matters": "Voor spelers en strategen betekent dit dat 'choice depth' zich evolueert van marketing-claim naar expectation baseline — games zonder bewezen speelerkeuze-impact riskeren als onvolledig te voelen.",
+            "strategic_signal": "Game-strategen en marketeers moeten voortaan 'choice density' en 'consequence visibility' expliciet communiceren; het is niet meer voltoende te zeggen 'je keuzes zijn belangrijk' — je moet tonen hoe, wanneer en waarom.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Colossal",
+              "Eurogamer",
+              "Google News BE Gaming",
+              "Kotaku",
+              "Polygon"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
+                "url": "https://www.billboard.com/music/pop/taylor-swift-chiefs-away-game-mgk-dakota-johnson-1236395259/",
+                "source": "Billboard",
+                "published": "2026-12-04T13:18:58.000Z"
+              },
+              {
+                "title": "Classic Alien Trilogy Game Officially Returns With a Full Remaster",
+                "url": "https://www.polygon.com/alien-trilogy-remaster-nightdive/",
+                "source": "Polygon",
+                "published": "2026-12-04T10:54:05.000Z"
+              },
+              {
+                "title": "HBO's Game of Thrones Spinoff Reportedly Sets Release Date",
+                "url": "https://www.polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked/",
+                "source": "Polygon",
+                "published": "2026-12-04T10:42:01.000Z"
+              },
+              {
+                "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
+                "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+                "source": "Eurogamer",
+                "published": "2026-12-04T10:19:20.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing",
+        "insights": [
+          {
+            "trend": "Nostalgie-activatie via heritage rituals (Nike 'Coals')",
+            "summary": "Nike brengt de Kobe 6 Protro 'Coals' uit, gebaseerd op traditionele kersttradities van 'kolen in kousen'; dit is onderdeel van een jaarlijks Kobe Christmas-ritual. Het wekt een specifiek generatieel-nostalgisch moment op via productdetail.",
+            "why_it_matters": "Dit toont hoe merken niet langer alleen celebrity-partnerships willen, maar hun eigen 'eigenaardigheid' van seizoenale rituelen kunnen canoniseren — de Nike Dunk-cyclus als jaarlijkse verplichting gaat nu ook voor heritage-driven sneaker lines.",
+            "strategic_signal": "Voor luxury en sportmerken: identificeer één jaarlijks moment (bijv. 'Winter Release', 'Birthday Drop') en maak het zo consistent en sensorisch specifiek dat fandom het zelf gaat ritualiseren en verwachten.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "A.V. Club",
+              "Adweek",
+              "Consequence",
+              "Fashionista",
+              "Hypebeast",
+              "Marketing Dive"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "An Amazon Shopping Exec on This Year's Biggest Holiday Buying Trends",
+                "url": "https://fashionista.com/2026/12/amanda-doerr-amazon-interview",
+                "source": "Fashionista",
+                "published": "2026-12-04T13:00:00.000Z"
+              },
+              {
+                "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
+                "url": "https://hypebeast.com/2026/12/nike-kobe-6-protro-coals-io6261-001-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-04T09:00:57.000Z"
+              },
+              {
+                "title": "AirPods Pro 3 and AirPods Max 2 Holiday Deals Are Live on Amazon",
+                "url": "https://consequence.net/2026/12/best-holiday-airpods-deals-2026/",
+                "source": "Consequence",
+                "published": "2026-12-03T21:53:20.000Z"
+              },
+              {
+                "title": "Wednesday, Nov. 25 Daily Cable News Ratings: Viewership Declines as Holiday Approaches",
+                "url": "https://www.adweek.com/tvnewser/wednesday-nov-25-2026-daily-cable-news-ratings/",
+                "source": "Adweek",
+                "published": "2026-12-03T16:52:21.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-04T14:32:55.602Z",
+    "megaTrends": [
+      {
+        "trend": "Nostalgie als strategische herpositionering",
+        "summary": "Star Wars reviveert zichzelf via casting-drama en franchise-heropen­ingstraategie, terwijl Nike nostalgie instrumentaliseert door heritage-rituelen zoals 'Coals' te reactiveren. Beide gebruiken verlangen naar het verleden als motor voor hedendaagse relevantie en commercieel belang.",
+        "why_it_matters": "Dit signaleert dat merken en franchises niet meer alleen innovatie zoeken, maar gecontroleerde terugkeer naar iconische momenten gebruiken als meest effectieve engagement-strategie.",
+        "categories": [
+          "film",
+          "marketing"
+        ],
+        "strength": "matig"
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-03T08:40:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Game soundtracks top the album charts",
+        "category": "gaming",
+        "what_is_happening": "GamesIndustry.biz reports that the Grand Theft Auto VI soundtrack is the first game album ever to top the Billboard 200, after Billboard reported it reaching No. 1 on Australia's ARIA chart. NME adds that the game's liquid-filled vinyl edition is going viral, with fans calling it a work of art.",
+        "why_it_matters_for_brands": "Games are now a release channel for music, so a slot inside a game can carry more reach than a radio campaign.",
+        "what_brands_can_do": [
+          "Audit which games your audience plays and pitch music, sonic logos or artist partnerships into their in-game radio and soundtracks.",
+          "Treat physical editions as collectables: design one standout object, like the GTA VI vinyl, instead of a wide merch range.",
+          "Brief music partners on game placements early, since soundtrack slots are locked long before launch."
+        ]
+      },
+      {
+        "trend": "Nike turns Christmas into release season",
+        "category": "fashion",
+        "what_is_happening": "Hypebeast reports the Nike Dunk Low 'Christmas' returns in glossy Pine Green Patent, while WWD covers Caitlin Clark's Nike Christmas sneakers paying homage to one of Kobe Bryant's most popular shoes. Sneaker News reports that Kith and Nike are letting kids write letters to Santa for the Air Max 95.",
+        "why_it_matters_for_brands": "A fixed seasonal drop turns the calendar itself into the marketing, so fans start waiting before the product is even shown.",
+        "what_brands_can_do": [
+          "Pick one recurring moment in your year and release a new edition there annually, changing colour or detail rather than the core product.",
+          "Pair seasonal drops with a small ritual, like Kith's letters to Santa, that gives families a reason to take part.",
+          "Link holiday editions to a credible athlete or creator story, as Caitlin Clark did with Kobe Bryant, instead of generic festive cues."
+        ]
+      },
+      {
+        "trend": "Dune ends instead of extending",
+        "category": "film",
+        "what_is_happening": "IndieWire's first reactions describe Denis Villeneuve's Dune: Part Three as an awe-inducing spectacle with a polarising time jump, closing his trilogy ahead of its 18 December release. Variety's premiere coverage showed Zendaya, Timothée Chalamet and Florence Pugh bidding the franchise goodbye.",
+        "why_it_matters_for_brands": "In a market of endless sequels, a planned ending gives audiences a reason to show up now.",
+        "what_brands_can_do": [
+          "Plan campaign series with a clear final chapter and announce it, so audiences know this is the last chance.",
+          "Mark the end of a product line or long collaboration as an event, not a quiet discontinuation.",
+          "Time partnerships around the 18 December release only if your brand fits the film's world, and skip generic tie-ins."
+        ]
+      }
+    ]
+  }
+}
