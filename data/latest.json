@@ -1,282 +1,109 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-05T15:24:22.218Z",
-    "intro": "4 categorieën · 5 trends · laatste 24u",
+    "generatedAt": "2026-12-06T15:26:30.178Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
     "categories": [
-      {
-        "id": "lokaal",
-        "label": "Lokaal",
-        "insights": [
-          {
-            "trend": "Danstheater als erfgoedhernieuwing en herinnering",
-            "summary": "Peeping Tom viert zijn 25e verjaardag met herneming van 'Le salon'; Metejoor reageert emotioneel op Bart Peeters' muzikale afscheid. Deze Vlaamse cultuurmomenten signaleren dat artiestensterfgevallen en jubilea als gedeelde canoniseringsmechanismen werken.",
-            "why_it_matters": "In Vlaanderen wordt erfgoed niet door instituties vastgesteld, maar door gedeelde herinneringen en publieke rouwmomenten, dit maakt de lokale kunstenaar sneller iconisch dan elders.",
-            "strategic_signal": "Voor Vlaamse culturele instellingen en merken: investeer in jubileumproducties en tribute-formats; dit zijn niet nostalgie-gimmicks maar authentieke waardebepaling.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Bruzz",
-              "Google News BE Entertainment (NL)",
-              "Google News BE Festivals",
-              "Google News BE Mode",
-              "Humo",
-              "VRT NWS"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Politie en vrijwilligers geven inwoners tips tegen online oplichting op markt van Lier: \"Ouderen zijn moeilijk bereikbaar\"",
-                "url": "https://vrtnws.be/p.Nv361wNQa",
-                "source": "VRT NWS",
-                "published": "2026-12-05T13:49:12.000Z"
-              },
-              {
-                "title": "“Het voelde alsof hij overleden was”: Metejoor geraakt door muzikaal afscheid van zijn idool Bart Peeters - HLN",
-                "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm5qNzl3bEJDNWlyTk85aDZXcUo3MVYzeW0yX19lakNHV2ZvTDJaZmRMU0Y5c2hpSVNSOHdQaXZucnpMaVBlVnZDcmFQdzdsU295djF0VTZHY0RhcU5FalV4M2xMYjNFQVg0SGFTWmRycE0tRldqMWJxWGVpWUJQdXFTV2xxUUtvWGQwRVNmY094WG1lQXl0OVhYejA3czA4VmMtV3dKQW5Bek1wSWdRZG02NkswU205OFJOX1NhRTBvbWVhemJXLWFYWmlNSVVZQkcxZg?oc=5",
-                "source": "Google News BE Entertainment (NL)",
-                "published": "2026-12-05T13:41:00.000Z"
-              },
-              {
-                "title": "Waarom er vroeger in de winter minder eieren waren (en koeien nu groter zijn)",
-                "url": "https://vrtnws.be/p.DYMnlB5nK",
-                "source": "VRT NWS",
-                "published": "2026-12-05T13:13:19.000Z"
-              },
-              {
-                "title": "Peeping Tom viert zijn 25e verjaardag met herneming 'Le salon': 'Ik huilde elke avond'",
-                "url": "https://www.bruzz.be/select/podium/peeping-tom-viert-zijn-25e-verjaardag-met-herneming-le-salon-ik-huilde-elke-avond-2026-12-05",
-                "source": "Bruzz",
-                "published": "2026-12-05T09:30:00.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Nostalgie-heruitvoeringen als culturele canonisering",
-            "summary": "R.E.M. en The Distillers reunieren voor live performances en album releases na decennia afwezigheid. Deze unieke comebacks signaleren dat iconische artiesten opnieuw hun erfgoedstatus benutten via spectaculaire heruitvoeringen.",
-            "why_it_matters": "Dit verzegelt canonisering via fysieke aanwezigheid: een artiestendood hoeft niet de enige sluitingsmechanisme te zijn. Nostalgie-activatie wordt nu een gecontroleerde strategische keuze van de artiest zelf.",
-            "strategic_signal": "Merken kunnen dit moment benutten door limited-edition partnerships rond 'reunion tours' of heritage moments — niet wachten tot dood, maar anticiperen op heruiting als cultureel event.",
+            "trend": "Rappers domineren live-performance platforms",
+            "summary": "Don Toliver maakt SNL-debuut rond albumrelease 'NITROUS', terwijl Drake vorig jaar een recordbrekend Fortnite-concert gaf met 19 miljoen spelers. Dit markeert een verschuiving waarbij hiphop-artiesten mainstream entertainment-platforms (tv, gaming) gebruiken als albumlanceeringsplatforms.",
+            "why_it_matters": "Rappers gebruiken fragmentarische live-optredens als totale merkactivaties in plaats van traditionele promotiecycli, dit breekt het album-als-centerpiece model open.",
+            "strategic_signal": "Merk-partnerships met rappers moeten nu live-performance moments (SNL, gaming events, festival-slots) als primaire activatiekanaal zien, niet als secundaire PR.",
             "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
-            "sources": [
-              "Billboard",
-              "Eurogamer",
-              "IndieWire",
-              "Kotaku",
-              "NME",
-              "Pitchfork News",
-              "Stereogum"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Watch Carly Rae Jepsen play viral ‘Run Away With Me’ mission on ‘GTA 6’",
-                "url": "https://www.nme.com/news/music/watch-carly-rae-jepsen-play-viral-run-away-with-me-mission-gta-6-3977837",
-                "source": "NME",
-                "published": "2026-12-05T08:51:10.000Z"
-              },
-              {
-                "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
-                "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
-                "source": "Stereogum",
-                "published": "2026-12-05T05:21:00.000Z"
-              },
-              {
-                "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
-                "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
-                "source": "Billboard",
-                "published": "2026-12-05T00:19:01.000Z"
-              },
-              {
-                "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-                "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
-                "source": "Billboard",
-                "published": "2026-12-04T23:57:15.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Pop-artiesten als speelbare karakters in gaming",
-            "summary": "Carly Rae Jepsen speelt zichzelf in GTA VI met een in-game mission gebaseerd op 'Run Away With Me'; dit igniteert potentieel chart-revival. Pop en gaming versmelten niet alleen als crossover, maar als hybride cultureel moment.",
-            "why_it_matters": "Dit signaleert dat 'klassieke popliedjes' hun tweede leven vinden via gaming-narratieven, niet alleen via streaming nostalgie. Gaming wordt het nieuwe culturele platform voor songcanonisering.",
-            "strategic_signal": "Voor merken die popmuziek promoten: onderhandel niet alleen om plaatsen in films/series, maar in gaming-missies waar gebruikers zelf de artiest *worden* — engagement stijgt exponentieel.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Colossal",
-              "Deadline",
-              "Eurogamer",
-              "NME",
-              "Pitchfork News",
-              "Stereogum"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
-                "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
-                "source": "NME",
-                "published": "2026-12-05T10:17:57.000Z"
-              },
-              {
-                "title": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
-                "url": "https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/",
-                "source": "Deadline",
-                "published": "2026-12-05T02:36:26.000Z"
-              },
-              {
-                "title": "Maxo & FearDorian Announce New Mixtape 10 YEARS: Hear “BIG TOOTIE”",
-                "url": "https://stereogum.com/2526160/maxo-feardorian-announce-new-mixtape-10-years-hear-big-tootie/music/",
-                "source": "Stereogum",
-                "published": "2026-12-04T19:19:32.000Z"
-              },
-              {
-                "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
-                "url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
-                "source": "Colossal",
-                "published": "2026-12-04T16:43:41.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "fashion",
-        "label": "Fashion",
-        "insights": [
-          {
-            "trend": "Heritage leatherwork als luxury sneaker differentiator",
-            "summary": "Aimé Leon Dore lanceert een volledig leren New Balance 993 in samenwerking met een traditionele Amerikaanse leerlooierij. Dit positioneert craft en 'Amerikaanse erfgoedtechniek' als premiumstrategie binnen sneaker culture.",
-            "why_it_matters": "Dit markeert een shift: luxury sneakers onderscheiden zich niet meer via limited editions of celebrity, maar via anachronistische handcraft — een directe reactie op mass-customization vermoeidheid.",
-            "strategic_signal": "Voor sneaker- en sportswear-merken: identificeer lokale craftspeople of historische productietechnieken en maak dat het verhaal, niet de colorway. Dit rechtvaardigt hogere prijsstelling en collectormotivatie.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
             "sources": [
               "404 Media",
-              "Highsnobiety",
-              "Hypebeast",
-              "Variety",
-              "Yanko Design"
+              "Billboard",
+              "Deadline",
+              "NME",
+              "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’",
-                "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
-                "source": "Variety",
-                "published": "2026-12-05T00:30:16.000Z"
+                "title": "Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’",
+                "url": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
+                "source": "NME",
+                "published": "2026-12-06T09:33:37.000Z"
               },
               {
-                "title": "Michaël Brun: The Mastermind Behind BAYO &amp; Kodak Black's GTA VI Mixtape",
-                "url": "https://hypebeast.com/2026/12/michael-brun-interview-gta-kodak-black-bayo-10th-anniversary",
-                "source": "Hypebeast",
-                "published": "2026-12-04T22:30:00.000Z"
+                "title": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
+                "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+                "source": "Billboard",
+                "published": "2026-12-06T07:05:54.000Z"
               },
               {
-                "title": "This Black-Clad Chilean Cabin Stacks Three Stories Behind a Wall of Glass",
-                "url": "https://www.yankodesign.com/2026/12/04/this-black-clad-chilean-cabin-stacks-three-stories-behind-a-wall-of-glass/?utm_source=rss&utm_medium=rss&utm_campaign=this-black-clad-chilean-cabin-stacks-three-stories-behind-a-wall-of-glass",
-                "source": "Yanko Design",
-                "published": "2026-12-04T21:30:22.000Z"
+                "title": "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
+                "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+                "source": "Deadline",
+                "published": "2026-12-06T04:56:36.000Z"
               },
               {
-                "title": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances",
-                "url": "https://www.highsnobiety.com/p/ald-new-balance/",
-                "source": "Highsnobiety",
-                "published": "2026-12-04T20:38:52.000Z"
+                "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
+                "url": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
+                "source": "404 Media",
+                "published": "2026-12-06T04:41:24.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "gaming",
-        "label": "Gaming",
+        "id": "film",
+        "label": "Film & TV",
         "insights": [
           {
-            "trend": "AI-gegenereerde game-inhoud als kwaliteitsstandaard-crisis",
-            "summary": "Crusader Kings 3's Game Director erkent dat AI-geschreven events in de Silk and Silver DLC onder kwaliteitsnormen vielen; dit volgt EA's Iron Man trailer-lek en wereldpremière-disruption. Developers kampen zichtbaar met AI-implementatie als reputatierisico.",
-            "why_it_matters": "Dit is het eerste grote moment waarop AAA-studios publiekelijk toegeven dat AI-content *mislukking* signaleert, niet vooruitgang — quality control wordt het nieuwe competitieve veld.",
-            "strategic_signal": "Voor gaming-merken en publishers: maak AI-implementatie geen stilzwijgende backend-strategie; communiceer transparant over waar AI *niet* wordt gebruikt. Dit wordt het vertrouwen-differentiator.",
+            "trend": "Nostalgie-casting als box office strategie",
+            "summary": "Amanda Seyfried keert 20+ jaar later terug naar 'Mean Girls'-DNA via SNL hosting, terwijl McKenna Grace casting-gevechten voert om iconische rollen te herinterpretteren (Scooby-Doo prequel). Dit reflecteert hoe Hollywood IP opnieuw inleeft door familiaire gezichten in prequel/legacy formaten.",
+            "why_it_matters": "Generationele casting (millennials terugkeren in youth-cult formats) creëert dubbele nostalgie, voor origineel én voor acteurs zelf, wat merkere authenticiteit signaleert.",
+            "strategic_signal": "Communicatie rond legacy IP-activaties moet de comeback-narratief van acteurs zelf centraal stellen, niet alleen het franchise.",
             "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
-              "Aftermath",
-              "Eurogamer",
-              "Google News BE Gaming",
-              "Kotaku",
-              "Rock Paper Shotgun"
+              "Deadline",
+              "The Hollywood Reporter",
+              "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Iron Man-trailer zou volgens IGN in première gaan op The Game Awards, tot een lek roet in het eten gooide - invader.be",
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zU0ZUVHpvVlpoYVdFTFlhbzhPRE0tWjloejM4QlNna1NUZm53YnBja2FuQThla0JyaUxuS1RTZmZZbHVaUHh1NEMyWVNrSGM1WjZhYUdLU2stZ25HcUxTbGNMU3NBWFo4S044d0lmOTljZw?oc=5",
-                "source": "Google News BE Gaming",
-                "published": "2026-12-05T09:46:46.000Z"
+                "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
+                "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
+                "source": "Variety",
+                "published": "2026-12-06T05:44:14.000Z"
               },
               {
-                "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-                "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-                "source": "Eurogamer",
-                "published": "2026-12-04T20:08:50.000Z"
+                "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
+                "url": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/",
+                "source": "Variety",
+                "published": "2026-12-06T05:14:14.000Z"
               },
               {
-                "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-                "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-                "source": "Kotaku",
-                "published": "2026-12-04T23:00:21.000Z"
+                "title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
+                "url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
+                "source": "Deadline",
+                "published": "2026-12-06T04:58:07.000Z"
               },
               {
-                "title": "eBay Will Pull GameStop’s $100 Million Game Informer Vault Auction Over Policy Violation",
-                "url": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251",
-                "source": "Kotaku",
-                "published": "2026-12-04T20:12:43.000Z"
+                "title": "Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ on ‘SNL’",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-06T04:56:47.000Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-05T15:24:26.600Z",
-    "megaTrends": [
-      {
-        "trend": "Erfgoed en nostalgie als authenticiteitsmarker",
-        "summary": "Traditionele vaardigheden en herinneringen worden strategisch ingezet om authenticiteit te bewijzen in moderne consumptie. Dit zien we in heritage leatherwork die luxury sneakers onderscheidt, danstheater als erfgoedhernieuwing, en nostalgie-heruitvoeringen die de culturele canon bepalen.",
-        "why_it_matters": "Dit signaleert een massale reactie tegen algoritmische genericiteit: consumenten en culturele instellingen zoeken bewijs van menselijk vakwerk en historische legitimiteit.",
-        "categories": [
-          "fashion",
-          "lokaal",
-          "music"
-        ],
-        "strength": "sterk"
-      },
-      {
-        "trend": "Muziek en artiesten als speelbare, remixbare entiteiten",
-        "summary": "Pop-artiesten transformeren van consumptief object naar interactief medium via gaming, terwijl AI-gegenereerde inhoud in games de grens tussen origineel en gegenereerd vervagen. Beide posities maken artiesten en creatieve output malleabel.",
-        "why_it_matters": "Dit weerspiegelt een fundamentele verschuiving in hoe we eigenaarschap en artistieke autoriteit begrijpen in een participatorische, AI-gegenereerde cultuur.",
-        "categories": [
-          "music",
-          "gaming"
-        ],
-        "strength": "matig"
       }
     ]
   },
