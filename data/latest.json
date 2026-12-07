@@ -1,109 +1,319 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-06T15:26:30.178Z",
-    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "generatedAt": "2026-12-07T18:51:57.615Z",
+    "intro": "3 categorieën · 6 trends · laatste 24u",
     "categories": [
-      {
-        "id": "music",
-        "label": "Muziek",
-        "insights": [
-          {
-            "trend": "Rappers domineren live-performance platforms",
-            "summary": "Don Toliver maakt SNL-debuut rond albumrelease 'NITROUS', terwijl Drake vorig jaar een recordbrekend Fortnite-concert gaf met 19 miljoen spelers. Dit markeert een verschuiving waarbij hiphop-artiesten mainstream entertainment-platforms (tv, gaming) gebruiken als albumlanceeringsplatforms.",
-            "why_it_matters": "Rappers gebruiken fragmentarische live-optredens als totale merkactivaties in plaats van traditionele promotiecycli, dit breekt het album-als-centerpiece model open.",
-            "strategic_signal": "Merk-partnerships met rappers moeten nu live-performance moments (SNL, gaming events, festival-slots) als primaire activatiekanaal zien, niet als secundaire PR.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "404 Media",
-              "Billboard",
-              "Deadline",
-              "NME",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’",
-                "url": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
-                "source": "NME",
-                "published": "2026-12-06T09:33:37.000Z"
-              },
-              {
-                "title": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
-                "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
-                "source": "Billboard",
-                "published": "2026-12-06T07:05:54.000Z"
-              },
-              {
-                "title": "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
-                "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
-                "source": "Deadline",
-                "published": "2026-12-06T04:56:36.000Z"
-              },
-              {
-                "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
-                "url": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
-                "source": "404 Media",
-                "published": "2026-12-06T04:41:24.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "film",
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Nostalgie-casting als box office strategie",
-            "summary": "Amanda Seyfried keert 20+ jaar later terug naar 'Mean Girls'-DNA via SNL hosting, terwijl McKenna Grace casting-gevechten voert om iconische rollen te herinterpretteren (Scooby-Doo prequel). Dit reflecteert hoe Hollywood IP opnieuw inleeft door familiaire gezichten in prequel/legacy formaten.",
-            "why_it_matters": "Generationele casting (millennials terugkeren in youth-cult formats) creëert dubbele nostalgie, voor origineel én voor acteurs zelf, wat merkere authenticiteit signaleert.",
-            "strategic_signal": "Communicatie rond legacy IP-activaties moet de comeback-narratief van acteurs zelf centraal stellen, niet alleen het franchise.",
+            "trend": "Golden Globes als reputatie-herzieningsplatform",
+            "summary": "Golden Globe-nominaties triggeren publieke focusshift op acteurs (Tom Cruise return, Anthony Ippolito debuut, Indie Navarrette momentum); awards dienen niet als eindstation maar als narratiefreset.",
+            "why_it_matters": "Awards zijn verschoven van 'statuspunten' naar 'media-ankerpunten' die filmcarrière's herinterpreteren, ze activeren storytelling opnieuw.",
+            "strategic_signal": "Voor PR-teams: nominatietiming is crucialer dan winnen; gebruik de nominatieaankondiging (niet de ceremonie) als peak-PR-moment voor directe actor-quote-plaatsing.",
             "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
+            "daysActive": 1,
+            "isNew": true,
             "sources": [
               "Deadline",
+              "Fast Company",
+              "Google News BE Film",
+              "IndieWire",
+              "Quartz",
               "The Hollywood Reporter",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
-                "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
-                "source": "Variety",
-                "published": "2026-12-06T05:44:14.000Z"
+                "title": "As the 84th Golden Globes nominations arrive, a look at how the awards changed hands",
+                "url": "https://qz.com/how-golden-globes-went-from-2021-scandal-to-sale-cbs-return",
+                "source": "Quartz",
+                "published": "2026-12-07T18:35:57.000Z"
               },
               {
-                "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
-                "url": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/",
-                "source": "Variety",
-                "published": "2026-12-06T05:14:14.000Z"
-              },
-              {
-                "title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
-                "url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
-                "source": "Deadline",
-                "published": "2026-12-06T04:58:07.000Z"
-              },
-              {
-                "title": "Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ on ‘SNL’",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/",
+                "title": "Anthony Ippolito Receives First Golden Globe Nomination for ‘I Play Rocky’ 50 Years After Sylvester Stallone Was Nominated for ‘Rocky’",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/anthony-ippolito-golden-globes-nomination-i-play-rocky-1236770894/",
                 "source": "The Hollywood Reporter",
-                "published": "2026-12-06T04:56:47.000Z"
+                "published": "2026-12-07T18:34:18.000Z"
+              },
+              {
+                "title": "Inde Navarrette On Most Challenging Scene In ‘Obsession’ & What She Finds “Attractive” In X-Men’s Rogue – Golden Globe Reactions",
+                "url": "https://deadline.com/2026/12/inde-navarrette-obsession-x-men-golden-globe-nomination-1237242794/",
+                "source": "Deadline",
+                "published": "2026-12-07T18:33:09.000Z"
+              },
+              {
+                "title": "Tom Cruise Calls First Golden Globe Nomination Since Returning His 3 Awards In Protest “An Honor & A Privilege,” Indicates He Will Attend Ceremony",
+                "url": "https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661/",
+                "source": "Deadline",
+                "published": "2026-12-07T18:10:00.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Ralph Lauren positioneert mode als filmproductie-praktijk",
+            "summary": "Ralph Lauren-topman David Lauren stelt dat het merk zichzelf eerder als 'film studio dan als fashionbedrijf' ziet; dit bewijst dat luxuryhuizen narratieve authenticiteit als primaire output framen.",
+            "why_it_matters": "Mode en film convergeren niet langer, mode definieert zichzelf als storytellingmedium, wat authenticiteitsverwachtingen voor merken fundamenteel verandert.",
+            "strategic_signal": "Voor merkstrategen in luxury: begin je 2027-campagnes niet met 'product showcase' maar met 'cinematic narrative hook'. Ralph Lauren toont dat deze framing hogere merkaantrekking genereert dan productstukken.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Deadline",
+              "Fast Company",
+              "Google News BE Film",
+              "IndieWire",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Deadline Launches Its Contenders Film International Streaming Site",
+                "url": "https://deadline.com/2026/12/contenders-film-international-streaming-site-launches-1237242331/",
+                "source": "Deadline",
+                "published": "2026-12-07T18:00:00.000Z"
+              },
+              {
+                "title": "Spike Lee Hopes His Short Film ‘Apart’ Will Remind People of South Africa’s Apartheid: “Racism Is Learned”",
+                "url": "https://www.hollywoodreporter.com/movies/movie-features/spike-lee-apart-south-africa-apartheid-racism-1236770902/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-07T17:51:52.000Z"
+              },
+              {
+                "title": "Netflix Taps ‘Zootopia’ Director Rich Moore for Animated Film ‘Eddie and the Beanstalk’",
+                "url": "https://www.indiewire.com/news/breaking-news/netflix-rich-moore-animated-film-eddie-and-the-beanstalk-1235233835/",
+                "source": "IndieWire",
+                "published": "2026-12-07T16:01:10.000Z"
+              },
+              {
+                "title": "Why Ralph Lauren thinks of itself as a film studio, not a fashion company",
+                "url": "https://www.fastcompany.com/91653700/why-ralph-lauren-thinks-of-itself-as-a-film-studio-not-a-fashion-company",
+                "source": "Fast Company",
+                "published": "2026-12-07T15:30:16.000Z"
               }
             ]
           }
         ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "New York Times consolideert filmcultuurdata via Letterboxd",
+            "summary": "New York Times koopt Letterboxd voor $330M; het platform blijft ad-supported standalone, maar komt onder mediacorporate-eigenaarschap met New Zealand-operations intact.",
+            "why_it_matters": "Dit signaleert dat filmcritiek en consumer-reviewdata nu strategische media-assets zijn. Merken kunnen verwachten dat filmgedraginzichten direct in journalistieke besluitvorming stromen.",
+            "strategic_signal": "Voor filmmarketeers: Letterboxd-aggregatie wordt waarschijnlijk gekoppeld aan NYT-redactionele planning; bouw relaties op met Letterboxd-community-managers en anticipeer op directere feedback-loops naar pers.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Aftermath",
+              "Fast Company",
+              "IndieWire",
+              "The Verge"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "New York City is cracking down on hard-to-cancel subscriptions. These companies top the complaint list",
+                "url": "https://www.fastcompany.com/91653947/nyc-click-to-cancel-rule-complaints-list-worst-offenders-planet-fitness-adobe",
+                "source": "Fast Company",
+                "published": "2026-12-07T16:55:47.000Z"
+              },
+              {
+                "title": "The New York Times Owns Letterboxd Now",
+                "url": "https://aftermath.site/new-york-times-letterboxd/",
+                "source": "Aftermath",
+                "published": "2026-12-07T14:34:32.000Z"
+              },
+              {
+                "title": "The New York Times is buying Letterboxd for $330 million",
+                "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+                "source": "The Verge",
+                "published": "2026-12-07T13:38:39.000Z"
+              },
+              {
+                "title": "Letterboxd to Remain ‘Free-to-Use, Standalone Platform’ as New York Times Closes Sale",
+                "url": "https://www.indiewire.com/news/breaking-news/letterboxd-free-to-use-standalone-platform-new-york-times-1235233654/",
+                "source": "IndieWire",
+                "published": "2026-12-07T13:18:20.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "AI-gegenereerde content als quality-crisistrigger",
+            "summary": "EA's Iron Man game veroorzaakt controverse door onduidelijke GenAI-disclosure op Steam; het incident toont hoe transparantie en kwaliteitsstandaarden in AI-gameontwikkeling direct de console-reputatie raken.",
+            "why_it_matters": "Dit signaleert dat spelers en critici GenAI-inhoud als potentieel minderwaardig interpreteren, wat merken dwingt tot expliciete communicatie over creatief proces.",
+            "strategic_signal": "Communicatieadviseurs moeten gamepartners ondersteunen met een helder GenAI-disclosure-protocol vóór launch. Ambiguïteit beschadigt retailreputatie meer dan transparantie.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Aftermath",
+              "Eurogamer",
+              "GamesIndustry.biz",
+              "Hypebeast",
+              "NME",
+              "Rock Paper Shotgun",
+              "Stereogum",
+              "The Verge"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+                "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+                "source": "The Verge",
+                "published": "2026-12-07T18:27:31.000Z"
+              },
+              {
+                "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+                "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+                "source": "Eurogamer",
+                "published": "2026-12-07T17:57:40.000Z"
+              },
+              {
+                "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
+                "url": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
+                "source": "Hypebeast",
+                "published": "2026-12-07T17:35:08.000Z"
+              },
+              {
+                "title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+                "url": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-12-07T17:30:00.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Nintendo holiday bundeling als klassieke revivalstrategie",
+            "summary": "Nintendo bundelt Switch 2 met Sports Resort en creëert limited-time hardware-discounts gekoppeld aan merchandise-incentives; dit herhaalt beproefde seizoenale bundeltactiek voor 2027.",
+            "why_it_matters": "Toont dat hardwarefabrikanten nostalgie en collectief ritualisme nuttig maken voor Q4-conversies, niet disruptieve innovatie.",
+            "strategic_signal": "Voor luxurymerken die met gamingpartners werken: bundeling als gift-narratief werkt beter dan standalone-pricing; zorg dat je cobranding vóór oktober 2027 contractueel vast ligt.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Eurogamer",
+              "Hypebeast",
+              "Kotaku",
+              "Pitchfork News",
+              "Polygon",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+                "url": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
+                "source": "Polygon",
+                "published": "2026-12-07T18:41:10.000Z"
+              },
+              {
+                "title": "This 62-Movie Disney Blu-ray Collection Is the Ultimate Holiday Gift for Disney Lovers",
+                "url": "https://variety.com/2026/shopping/news/disney-62-movie-blu-ray-collection-shop-online-1236967894/",
+                "source": "Variety",
+                "published": "2026-12-07T18:24:12.000Z"
+              },
+              {
+                "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
+                "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+                "source": "Kotaku",
+                "published": "2026-12-07T16:00:50.000Z"
+              },
+              {
+                "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+                "url": "https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-07T12:15:22.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Star Wars podracing als IP-franchiseextensie via gaming",
+            "summary": "Star Wars: Galactic Racer ontvangt major updates met nieuwe podracing-karakters en private lobbies; dit bewijst dat licensed racing-games Star Wars-universum verdiepen zonder mainstream-filmadacht.",
+            "why_it_matters": "Gaming wordt erkend als primaire canonextensie, niet secundaire merchandising. Creatieven kunnen franchisewaarde opbouwen buiten traditionele media.",
+            "strategic_signal": "Voor IP-strategen: investeer in niche gamingupdates die kleine fancommunities diep betrekken; dit genereert organische content die waarschijnlijker viral gaat dan blockbustermoviemarketing.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Kotaku",
+              "NME",
+              "Rock Paper Shotgun",
+              "Variety",
+              "i-D"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘Michael’ Star Jaafar Jackson, ‘Project Hail Mary’ VFX Team and More Oscar Contenders Join Variety’s For the Love of the Craft",
+                "url": "https://variety.com/2026/film/awards/for-the-love-of-the-craft-michael-project-hail-mary-1236963385/",
+                "source": "Variety",
+                "published": "2026-12-07T18:40:06.000Z"
+              },
+              {
+                "title": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
+                "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
+                "source": "Kotaku",
+                "published": "2026-12-07T16:30:23.000Z"
+              },
+              {
+                "title": "La Bola Negra’s Accidental Movie Star",
+                "url": "https://i-d.co/article/milo-quifes-la-bola-negra-interview/",
+                "source": "i-D",
+                "published": "2026-12-07T15:34:40.000Z"
+              },
+              {
+                "title": "Jesse Eisenberg calls out mystery co-star: “He’s just the worst”",
+                "url": "https://www.nme.com/news/film/jesse-eisenberg-calls-out-mystery-co-star-hes-just-the-worst-3977986",
+                "source": "NME",
+                "published": "2026-12-07T12:05:34.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-07T18:52:01.910Z",
+    "megaTrends": [
+      {
+        "trend": "Klassieke IP's als crossmedia revivals",
+        "summary": "Gevestigde franchises (Star Wars, Nintendo) worden strategisch herleefd door ze in nieuwe mediaformaten in te bedden. Dit weerspiegelt een shift van originele content naar reliable IP-extensies in gaming, film en entertainment.",
+        "why_it_matters": "Dit signaleert een cultuurbeweging naar nostalgiedriven portfoliomanagement als risicomindering in onzekere contentmarkten.",
+        "categories": [
+          "gaming",
+          "film"
+        ],
+        "strength": "matig"
+      },
+      {
+        "trend": "Mode en film als geconvergeerde industrieën",
+        "summary": "Ralph Lauren positioneert mode als onderdeel van filmproductie-praktijk, terwijl film tegelijkertijd als culturele autoriteit voor dataaggregatie geldt (Letterboxd). Mode en cinema vermengen zich van productie tot archivering.",
+        "why_it_matters": "Dit onthult dat esthetische autoriteit niet meer genrespecifiek is. Fashion verwerft narratieve macht terwijl film zich verrijkt met commerciële designlogica.",
+        "categories": [
+          "film",
+          "internet"
+        ],
+        "strength": "matig"
       }
     ]
   },
