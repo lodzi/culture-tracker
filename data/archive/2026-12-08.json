@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-08",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-08T17:55:53.110Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Nostalgie-afscheiden als canoniseringsritueel",
+            "summary": "Harry Potter HBO-adaptatie, Mike Leigh's filmafscheid, Flyleaf's jubileumtournee en TV on the Radio's laatste optreden markeren een cultuurpatroon waarbij klassieke franchises en artiesten publiek 'afsluiten' via monumentale heruitvoeringen. Dit gebeurt tegelijkertijd across media en genres, getuigend van een collectieve behoefte om erfgoed ritueel in te lijsten.",
+            "why_it_matters": "Dit signaleert dat nostalgie niet langer enkel escapisme is, maar een formele canonisering. De cultuur bevestigt wat 'blijft staan' door spectaculaire afscheidsmomenten.",
+            "strategic_signal": "Merken kunnen capitaliseren op 'final chapter'-narratieven: limited editions, retrospective campaigns of exclusive farewell experiences bieden legitimiteit en urgentie zonder dat dit voelt als pure commercialisatie.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Consequence",
+              "IndieWire",
+              "NME",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘Harry Potter’ Series Final Trailer Reveals First Look at Peeves the Poltergeist, Fluffy the Three-Headed Dog and More",
+                "url": "https://variety.com/2026/tv/global/harry-potter-series-final-trailer-peeves-poltergeist-fluffy-dog-1236968804/",
+                "source": "Variety",
+                "published": "2026-12-08T16:31:22.000Z"
+              },
+              {
+                "title": "‘Tender Loving Care’ Review: Kate O’Flynn Astonishes in Mike Leigh’s Simple but Profoundly Moving Final Film",
+                "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/",
+                "source": "IndieWire",
+                "published": "2026-12-08T16:29:43.000Z"
+              },
+              {
+                "title": "Flyleaf With Lacy Sturm Announce Final US Leg of 20th Anniversary Tour",
+                "url": "https://consequence.net/2026/12/flyleaf-with-lacy-sturm-20th-anniversary-tour-2027/",
+                "source": "Consequence",
+                "published": "2026-12-08T16:18:05.000Z"
+              },
+              {
+                "title": "Watch TV On The Radio bid farewell to Music Hall Of Williamsburg with final gig at iconic New York venue",
+                "url": "https://www.nme.com/news/music/watch-tv-on-the-radio-farewell-music-hall-williamsburg-final-gig-new-york-3978099",
+                "source": "NME",
+                "published": "2026-12-08T14:40:51.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "art",
+        "label": "Art & Design",
+        "insights": [
+          {
+            "trend": "Domestic design als cultureel statement",
+            "summary": "James Taylor huisbrand, minimalistische Japanse huizen en Zara Home's inrichting van huizen rond vinylcultuur markeren een trend waarbij woonruimte als kunstpraktijk en identiteitsuiting wordt vormgegeven. Het huis wordt niet langer alleen functioneel, maar inhoudelijk, als spiegel van leefstijl, erfgoed en culturele waarden.",
+            "why_it_matters": "Dit weerspiegelt een bredere cultuurverschuiving van consumptie naar curationering: thuis inrichten is nu een vorm van self-branding en kunstzinnige praktijk.",
+            "strategic_signal": "Luxe en lifestyle-merken kunnen positioneren via 'domestic philosophy', niet 'mooiere spullen' maar 'een radicale herdefiniëring van wat thuis betekent' (erfgoed, minimalisme, analoge cultuur).",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Design Boom",
+              "Dezeen",
+              "The Hollywood Reporter",
+              "Yanko Design"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "James Taylor’s Massachusetts Home Destroyed in Fire",
+                "url": "https://www.hollywoodreporter.com/music/music-news/james-taylor-massachusetts-home-fire-1236771940/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-08T17:45:34.000Z"
+              },
+              {
+                "title": "James Taylor’s Massachusetts Home Destroyed By Massive Fire",
+                "url": "https://www.billboard.com/music/pop/james-taylor-massachusetts-home-destroyed-fire-1236398884/",
+                "source": "Billboard",
+                "published": "2026-12-08T17:42:01.000Z"
+              },
+              {
+                "title": "This Cat Perch Concept Would Look at Home in a Gallery",
+                "url": "https://www.yankodesign.com/2026/12/08/this-cat-perch-concept-would-look-at-home-in-a-gallery/?utm_source=rss&utm_medium=rss&utm_campaign=this-cat-perch-concept-would-look-at-home-in-a-gallery",
+                "source": "Yanko Design",
+                "published": "2026-12-08T15:20:43.000Z"
+              },
+              {
+                "title": "Shigeo Takizawa Architects designs minimalist Japanese home to have a \"sense of depth and expansiveness\"",
+                "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
+                "source": "Dezeen",
+                "published": "2026-12-08T11:30:00.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-03T08:40:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Game soundtracks top the album charts",
+        "category": "gaming",
+        "what_is_happening": "GamesIndustry.biz reports that the Grand Theft Auto VI soundtrack is the first game album ever to top the Billboard 200, after Billboard reported it reaching No. 1 on Australia's ARIA chart. NME adds that the game's liquid-filled vinyl edition is going viral, with fans calling it a work of art.",
+        "why_it_matters_for_brands": "Games are now a release channel for music, so a slot inside a game can carry more reach than a radio campaign.",
+        "what_brands_can_do": [
+          "Audit which games your audience plays and pitch music, sonic logos or artist partnerships into their in-game radio and soundtracks.",
+          "Treat physical editions as collectables: design one standout object, like the GTA VI vinyl, instead of a wide merch range.",
+          "Brief music partners on game placements early, since soundtrack slots are locked long before launch."
+        ]
+      },
+      {
+        "trend": "Nike turns Christmas into release season",
+        "category": "fashion",
+        "what_is_happening": "Hypebeast reports the Nike Dunk Low 'Christmas' returns in glossy Pine Green Patent, while WWD covers Caitlin Clark's Nike Christmas sneakers paying homage to one of Kobe Bryant's most popular shoes. Sneaker News reports that Kith and Nike are letting kids write letters to Santa for the Air Max 95.",
+        "why_it_matters_for_brands": "A fixed seasonal drop turns the calendar itself into the marketing, so fans start waiting before the product is even shown.",
+        "what_brands_can_do": [
+          "Pick one recurring moment in your year and release a new edition there annually, changing colour or detail rather than the core product.",
+          "Pair seasonal drops with a small ritual, like Kith's letters to Santa, that gives families a reason to take part.",
+          "Link holiday editions to a credible athlete or creator story, as Caitlin Clark did with Kobe Bryant, instead of generic festive cues."
+        ]
+      },
+      {
+        "trend": "Dune ends instead of extending",
+        "category": "film",
+        "what_is_happening": "IndieWire's first reactions describe Denis Villeneuve's Dune: Part Three as an awe-inducing spectacle with a polarising time jump, closing his trilogy ahead of its 18 December release. Variety's premiere coverage showed Zendaya, Timothée Chalamet and Florence Pugh bidding the franchise goodbye.",
+        "why_it_matters_for_brands": "In a market of endless sequels, a planned ending gives audiences a reason to show up now.",
+        "what_brands_can_do": [
+          "Plan campaign series with a clear final chapter and announce it, so audiences know this is the last chance.",
+          "Mark the end of a product line or long collaboration as an event, not a quiet discontinuation.",
+          "Time partnerships around the 18 December release only if your brand fits the film's world, and skip generic tie-ins."
+        ]
+      }
+    ]
+  }
+}
