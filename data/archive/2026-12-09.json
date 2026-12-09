@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-09",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-09T20:18:13.223Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "fashion",
+        "label": "Fashion",
+        "insights": [
+          {
+            "trend": "Analog-craft als design integrity statement",
+            "summary": "Denim-archieftentoonstelling (Levi's + Long John), 'handmade sound design' voor Fincher-films, Kodak microfilm-revival, en all-white artist-uniform-filosofie ('Life is Filthy') tonen dat makers en merken analog/handmade-processen als integriteitsmarker communiceren. Dit gaat voorbij nostalgie naar 'deliberate analog resistance'.",
+            "why_it_matters": "In het AI-crisis-klimaat wordt 'analog' en 'handmade' een cultureel kredibiliteits-signaal, niet een retro-accessoire. Het bewijst intentionele craft-keuze.",
+            "strategic_signal": "Modemerken en makers kunnen productie-procesdocumentatie (handstitching, analog photography, microfilm-archiving) nu als merkidentiteit communiceren in campagnes, niet als 'slow fashion' maar als 'authenticity proof' tegen AI-gegenereerde content.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Ars Technica",
+              "Highsnobiety",
+              "IndieWire",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Levi Strauss Museum Showcases ‘A Life in Denim’ with Long John’s Wouter Munnichs",
+                "url": "https://wwd.com/sourcing-journal/sj-denim/levi-strauss-museum-a-life-in-denim-long-john-wouter-munnichs-1239487935/",
+                "source": "WWD",
+                "published": "2026-12-09T19:11:41.000Z"
+              },
+              {
+                "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
+                "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/",
+                "source": "IndieWire",
+                "published": "2026-12-09T18:30:00.000Z"
+              },
+              {
+                "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+                "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+                "source": "Ars Technica",
+                "published": "2026-12-09T17:57:19.000Z"
+              },
+              {
+                "title": "Artist Uniform: This Busy “Photodesigner” Wears All-White Because “Life Is Filthy”",
+                "url": "https://www.highsnobiety.com/p/cian-moore-tenure-interview/",
+                "source": "Highsnobiety",
+                "published": "2026-12-09T17:00:01.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Prestige TV als talent-reconditioning platform",
+            "summary": "Emmy-winnende acteurs (Ebon Moss-Bachrach) verhuizen direct naar high-budget Netflix-adaptaties van literaire werken, terwijl streamers en traditionele studios publiekelijk uit elkaar gaan over AI-strategie. Dit signaleert dat prestige-TV nu de primaire reputatieherziening is na theatrale of serie-successen.",
+            "why_it_matters": "TV-rollen zijn niet langer stap-terug voor film-actoren; ze zijn laterale career-moves die reputatie verstevigen en makers kunnen positioneren in het AI-debat als 'menselijk-craft'-voorvechters.",
+            "strategic_signal": "Merken die 'anti-AI' of 'handmade-quality' narratieven willen bouwen kunnen casting-announcements van prestige TV-adapties gebruiken als proof-of-craft in de komende 2-4 weken (zie: Meryl Streep + Netflix = humanistische productie-claim).",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Deadline",
+              "IndieWire",
+              "Kotaku",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
+                "url": "https://variety.com/2026/tv/news/ebon-moss-bachrach-the-corrections-series-netflix-1236970422/",
+                "source": "Variety",
+                "published": "2026-12-09T19:42:50.000Z"
+              },
+              {
+                "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
+                "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
+                "source": "IndieWire",
+                "published": "2026-12-09T19:39:11.000Z"
+              },
+              {
+                "title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-09T18:38:12.000Z"
+              },
+              {
+                "title": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
+                "url": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
+                "source": "Deadline",
+                "published": "2026-12-09T18:31:35.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Cultfilm-IP als games met auteur-authenticiteit",
+            "summary": "Twin Peaks krijgt officiële game-adaptation in samenwerking met David Lynch Estate, terwijl speculatie over Marvel Rivals-teases en Monument Valley-spinoffs tonen dat gaming nu cultfilm-DNA claimt via auteursgemeenschappen. Dit gaat voorbij 'licensed IP' naar 'spiritual medium-extension'.",
+            "why_it_matters": "Gaming is niet langer alleen adaptatie-medium; het wordt erkend als originele expressieruimte voor filmmakers (Lynch) en kunstenaars, wat het medium naar prestige-status tilt.",
+            "strategic_signal": "Voor merken: zoek partnerships met filmmakers/artiesten op game-projecten (niet omgekeerd) en communiceer dit als 'nieuw creatief territorium' in plaats van 'transmedia spin-off' vanaf nu.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Consequence",
+              "Eurogamer",
+              "GamesIndustry.biz",
+              "Kotaku",
+              "MIT Tech Review",
+              "Rock Paper Shotgun",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
+                "url": "https://consequence.net/2026/12/twin-peaks-video-game-david-lynch-estate/",
+                "source": "Consequence",
+                "published": "2026-12-09T19:33:52.000Z"
+              },
+              {
+                "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+                "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+                "source": "Eurogamer",
+                "published": "2026-12-09T19:13:00.000Z"
+              },
+              {
+                "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+                "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+                "source": "Eurogamer",
+                "published": "2026-12-09T19:12:10.000Z"
+              },
+              {
+                "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
+                "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-12-09T19:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-09T20:18:15.996Z",
+    "megaTrends": [
+      {
+        "trend": "Autenticiteit als cultuurmarker tegen algoritmen",
+        "summary": "Fashion, film en gaming positioneren 'handgemaakt', 'prestige' en 'auteur-driven' als antidote tegen massaproductie en algoritmische homogenisatie. Dit uit zich in analog craft statements, prestige TV als talent-platform en cultfilm-IP-adaptaties die autoriale visie centraal stellen.",
+        "why_it_matters": "Dit signaleert een fundamentele cultuurverschuiving: consumenten zoeken merkwaarde niet in schaal maar in bewezen intentie en human authorship.",
+        "categories": [
+          "fashion",
+          "film",
+          "gaming"
+        ],
+        "strength": "sterk"
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-09T20:20:05.306Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Analog Craft as Cultural Credibility",
+        "category": "fashion",
+        "what_is_happening": "From Levi's denim archive exhibitions to Kodak microfilm revivals and all-white artist-uniform philosophies, makers and brands are foregrounding analog and handmade processes as a deliberate statement of integrity. This goes well beyond nostalgia, positioning manual craft as a conscious resistance to automated, frictionless production.",
+        "why_it_matters_for_brands": "In a climate of widespread AI scepticism, demonstrating a handmade or analog process has become one of the most legible signals of intentionality a brand can send to discerning audiences.",
+        "what_brands_can_do": [
+          "Document your production process visually, showing the human decisions and imperfections that machines would erase.",
+          "Partner with craftspeople or archivists whose practice predates digital shortcuts, lending your brand genuine process credibility.",
+          "Reframe product flaws or inconsistencies as proof of hand-involvement, not quality-control failures, in your communications."
+        ]
+      },
+      {
+        "trend": "Prestige TV Repositions Acting Careers",
+        "category": "film",
+        "what_is_happening": "Emmy-winning actors such as Ebon Moss-Bachrach are moving directly into high-budget Netflix adaptations of literary works, as streamers and traditional studios publicly diverge over AI strategy. Prestige television has become the primary arena for reputation-building and career repositioning, rather than a step down from theatrical success.",
+        "why_it_matters_for_brands": "The platforms and formats that talent chooses to align with carry strong signals about where cultural authority now lives, and brands that partner with or sponsor prestige long-form content gain adjacency to that authority.",
+        "what_brands_can_do": [
+          "Identify prestige long-form productions at script or casting stage and explore partnership before cultural consensus forms around them.",
+          "Commission talent from this space for brand work that foregrounds their craft reputation, not just their fame.",
+          "Use the streamer-versus-studio AI debate as a context for your own brand's public position on human creative labour."
+        ]
+      },
+      {
+        "trend": "Cult Film IP Enters Gaming as Art",
+        "category": "gaming",
+        "what_is_happening": "The Twin Peaks estate is collaborating on an official game adaptation, while Monument Valley spinoffs and Marvel Rivals speculation point to gaming claiming the creative legacy of auteur film communities. This marks a shift from licensed IP reproduction towards gaming as a genuine extension of an artist's body of work.",
+        "why_it_matters_for_brands": "Gaming is now a prestige medium where cultural authorship is actively contested, meaning brands that engage with it only as an advertising channel are misreading where its cultural weight actually sits.",
+        "what_brands_can_do": [
+          "Approach gaming collaborations through the lens of creative stewardship, asking whose vision you are extending, not just which audience you are reaching.",
+          "Sponsor or co-produce games that originate from a recognisable artistic point of view, rather than titles built primarily around engagement metrics.",
+          "Engage gaming communities around the craft and intention behind a title, mirroring how film audiences discuss directorial choices."
+        ]
+      }
+    ]
+  }
+}
