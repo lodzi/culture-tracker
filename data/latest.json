@@ -1,177 +1,114 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-09T20:18:13.223Z",
-    "intro": "3 categorieën · 3 trends · laatste 24u",
+    "generatedAt": "2026-12-10T22:12:50.804Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
     "categories": [
-      {
-        "id": "fashion",
-        "label": "Fashion",
-        "insights": [
-          {
-            "trend": "Analog-craft als design integrity statement",
-            "summary": "Denim-archieftentoonstelling (Levi's + Long John), 'handmade sound design' voor Fincher-films, Kodak microfilm-revival, en all-white artist-uniform-filosofie ('Life is Filthy') tonen dat makers en merken analog/handmade-processen als integriteitsmarker communiceren. Dit gaat voorbij nostalgie naar 'deliberate analog resistance'.",
-            "why_it_matters": "In het AI-crisis-klimaat wordt 'analog' en 'handmade' een cultureel kredibiliteits-signaal, niet een retro-accessoire. Het bewijst intentionele craft-keuze.",
-            "strategic_signal": "Modemerken en makers kunnen productie-procesdocumentatie (handstitching, analog photography, microfilm-archiving) nu als merkidentiteit communiceren in campagnes, niet als 'slow fashion' maar als 'authenticity proof' tegen AI-gegenereerde content.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Ars Technica",
-              "Highsnobiety",
-              "IndieWire",
-              "WWD"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Levi Strauss Museum Showcases ‘A Life in Denim’ with Long John’s Wouter Munnichs",
-                "url": "https://wwd.com/sourcing-journal/sj-denim/levi-strauss-museum-a-life-in-denim-long-john-wouter-munnichs-1239487935/",
-                "source": "WWD",
-                "published": "2026-12-09T19:11:41.000Z"
-              },
-              {
-                "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
-                "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/",
-                "source": "IndieWire",
-                "published": "2026-12-09T18:30:00.000Z"
-              },
-              {
-                "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-                "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-                "source": "Ars Technica",
-                "published": "2026-12-09T17:57:19.000Z"
-              },
-              {
-                "title": "Artist Uniform: This Busy “Photodesigner” Wears All-White Because “Life Is Filthy”",
-                "url": "https://www.highsnobiety.com/p/cian-moore-tenure-interview/",
-                "source": "Highsnobiety",
-                "published": "2026-12-09T17:00:01.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "film",
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Prestige TV als talent-reconditioning platform",
-            "summary": "Emmy-winnende acteurs (Ebon Moss-Bachrach) verhuizen direct naar high-budget Netflix-adaptaties van literaire werken, terwijl streamers en traditionele studios publiekelijk uit elkaar gaan over AI-strategie. Dit signaleert dat prestige-TV nu de primaire reputatieherziening is na theatrale of serie-successen.",
-            "why_it_matters": "TV-rollen zijn niet langer stap-terug voor film-actoren; ze zijn laterale career-moves die reputatie verstevigen en makers kunnen positioneren in het AI-debat als 'menselijk-craft'-voorvechters.",
-            "strategic_signal": "Merken die 'anti-AI' of 'handmade-quality' narratieven willen bouwen kunnen casting-announcements van prestige TV-adapties gebruiken als proof-of-craft in de komende 2-4 weken (zie: Meryl Streep + Netflix = humanistische productie-claim).",
+            "trend": "Studio-consolidatie als talent-acquisitie strategie",
+            "summary": "Warner Bros. TV en CBS Studios voeren een reorganisatie door waarin functies worden geconsolideerd en executives vertrekken, deel van Skydance's bredere herstructureringsoffensief. Dit weerspiegelt een industrietrend van fusies (ook Lionsgate-Mediawan) gericht op schaalvergroting en kostenbeheer.",
+            "why_it_matters": "Dit signaleert dat majors hun organisatiestructuur gebruiken als creatief selectiemechanisme, mergen, centraliseren en schiften talent als voorbereiding op AI-integratiedruk en streamingvolumekost.",
+            "strategic_signal": "Merk-partnerschappen met studios moeten zich voorbereiden op snellere besluitvormingscycli en minder lagen; consolidatie betekent meer directe toegang tot productie-leads, maar ook lagere risicotolerantie voor experimentele content.",
             "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
+            "daysActive": 1,
+            "isNew": true,
             "sources": [
+              "Consequence",
               "Deadline",
               "IndieWire",
-              "Kotaku",
+              "Pitchfork News",
               "The Hollywood Reporter",
+              "VRT NWS",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
-                "url": "https://variety.com/2026/tv/news/ebon-moss-bachrach-the-corrections-series-netflix-1236970422/",
-                "source": "Variety",
-                "published": "2026-12-09T19:42:50.000Z"
-              },
-              {
-                "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
-                "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
-                "source": "IndieWire",
-                "published": "2026-12-09T19:39:11.000Z"
-              },
-              {
-                "title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-09T18:38:12.000Z"
-              },
-              {
-                "title": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
-                "url": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
+                "title": "Don McLean Dies: “American Pie” Singer-Songwriter Was 81",
+                "url": "https://deadline.com/2026/12/don-mclean-dead-american-pie-1237247227/",
                 "source": "Deadline",
-                "published": "2026-12-09T18:31:35.000Z"
+                "published": "2026-12-10T21:59:41.000Z"
+              },
+              {
+                "title": "'American Pie'-zanger Don McLean (81) overleden",
+                "url": "https://vrtnws.be/p.BlYBWve0k",
+                "source": "VRT NWS",
+                "published": "2026-12-10T21:59:21.000Z"
+              },
+              {
+                "title": "Don McLean, “American Pie” Singer-Songwriter, Dead at 81",
+                "url": "https://consequence.net/2026/12/don-mclean-dead/",
+                "source": "Consequence",
+                "published": "2026-12-10T21:58:41.000Z"
+              },
+              {
+                "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+                "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
+                "source": "Pitchfork News",
+                "published": "2026-12-10T21:56:07.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "gaming",
-        "label": "Gaming",
+        "id": "art",
+        "label": "Art & Design",
         "insights": [
           {
-            "trend": "Cultfilm-IP als games met auteur-authenticiteit",
-            "summary": "Twin Peaks krijgt officiële game-adaptation in samenwerking met David Lynch Estate, terwijl speculatie over Marvel Rivals-teases en Monument Valley-spinoffs tonen dat gaming nu cultfilm-DNA claimt via auteursgemeenschappen. Dit gaat voorbij 'licensed IP' naar 'spiritual medium-extension'.",
-            "why_it_matters": "Gaming is niet langer alleen adaptatie-medium; het wordt erkend als originele expressieruimte voor filmmakers (Lynch) en kunstenaars, wat het medium naar prestige-status tilt.",
-            "strategic_signal": "Voor merken: zoek partnerships met filmmakers/artiesten op game-projecten (niet omgekeerd) en communiceer dit als 'nieuw creatief territorium' in plaats van 'transmedia spin-off' vanaf nu.",
+            "trend": "Tijd als kunstmateriaal in digitale cultuur",
+            "summary": "Kunstenaars verkennen duur, herhaling, licht en beweging in installaties en performance-werk, terwijl designmerken zoals La Marzocco retro-esthetiek gebruiken om 'slow craftsmanship' als waarde te positioneren. Dit reflecteert een tegencultuur tegen AI-acceleratie en instant-content.",
+            "why_it_matters": "Dit is een heroriëntatie van waarde van output naar proces; kunstenaars en merken claimen tijd zelf als schaarsheidsmarker in een gegenereerde-content-economie.",
+            "strategic_signal": "Voor merken: positioneer handwerk en 'duration-as-feature' (bijvoorbeeld limited drops, slow-reveal campaigns) als authenticiteitsmarker tegen AI-gesupplementeerde concurrentie; collectors en culturele influencers worden sensitief voor bewijs van menselijke tijd.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Consequence",
-              "Eurogamer",
-              "GamesIndustry.biz",
-              "Kotaku",
-              "MIT Tech Review",
+              "404 Media",
+              "Design Boom",
+              "Dezeen",
+              "Digiday",
               "Rock Paper Shotgun",
-              "Variety"
+              "The Verge"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
-                "url": "https://consequence.net/2026/12/twin-peaks-video-game-david-lynch-estate/",
-                "source": "Consequence",
-                "published": "2026-12-09T19:33:52.000Z"
+                "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+                "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+                "source": "The Verge",
+                "published": "2026-12-10T21:57:50.000Z"
               },
               {
-                "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-                "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-                "source": "Eurogamer",
-                "published": "2026-12-09T19:13:00.000Z"
-              },
-              {
-                "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-                "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-                "source": "Eurogamer",
-                "published": "2026-12-09T19:12:10.000Z"
-              },
-              {
-                "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
-                "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+                "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
+                "url": "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
                 "source": "Rock Paper Shotgun",
-                "published": "2026-12-09T19:00:00.000Z"
+                "published": "2026-12-10T17:38:20.000Z"
+              },
+              {
+                "title": "TIME's Person of the Year Is a Piracy Kingpin",
+                "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+                "source": "404 Media",
+                "published": "2026-12-10T18:56:49.000Z"
+              },
+              {
+                "title": "time as a material: artists exploring duration, repetition, light, and movement",
+                "url": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
+                "source": "Design Boom",
+                "published": "2026-12-10T11:50:01.000Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-09T20:18:15.996Z",
-    "megaTrends": [
-      {
-        "trend": "Autenticiteit als cultuurmarker tegen algoritmen",
-        "summary": "Fashion, film en gaming positioneren 'handgemaakt', 'prestige' en 'auteur-driven' als antidote tegen massaproductie en algoritmische homogenisatie. Dit uit zich in analog craft statements, prestige TV als talent-platform en cultfilm-IP-adaptaties die autoriale visie centraal stellen.",
-        "why_it_matters": "Dit signaleert een fundamentele cultuurverschuiving: consumenten zoeken merkwaarde niet in schaal maar in bewezen intentie en human authorship.",
-        "categories": [
-          "fashion",
-          "film",
-          "gaming"
-        ],
-        "strength": "sterk"
       }
     ]
   },

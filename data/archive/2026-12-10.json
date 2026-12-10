@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-10",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-10T22:12:50.804Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Studio-consolidatie als talent-acquisitie strategie",
+            "summary": "Warner Bros. TV en CBS Studios voeren een reorganisatie door waarin functies worden geconsolideerd en executives vertrekken, deel van Skydance's bredere herstructureringsoffensief. Dit weerspiegelt een industrietrend van fusies (ook Lionsgate-Mediawan) gericht op schaalvergroting en kostenbeheer.",
+            "why_it_matters": "Dit signaleert dat majors hun organisatiestructuur gebruiken als creatief selectiemechanisme, mergen, centraliseren en schiften talent als voorbereiding op AI-integratiedruk en streamingvolumekost.",
+            "strategic_signal": "Merk-partnerschappen met studios moeten zich voorbereiden op snellere besluitvormingscycli en minder lagen; consolidatie betekent meer directe toegang tot productie-leads, maar ook lagere risicotolerantie voor experimentele content.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Consequence",
+              "Deadline",
+              "IndieWire",
+              "Pitchfork News",
+              "The Hollywood Reporter",
+              "VRT NWS",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Don McLean Dies: “American Pie” Singer-Songwriter Was 81",
+                "url": "https://deadline.com/2026/12/don-mclean-dead-american-pie-1237247227/",
+                "source": "Deadline",
+                "published": "2026-12-10T21:59:41.000Z"
+              },
+              {
+                "title": "'American Pie'-zanger Don McLean (81) overleden",
+                "url": "https://vrtnws.be/p.BlYBWve0k",
+                "source": "VRT NWS",
+                "published": "2026-12-10T21:59:21.000Z"
+              },
+              {
+                "title": "Don McLean, “American Pie” Singer-Songwriter, Dead at 81",
+                "url": "https://consequence.net/2026/12/don-mclean-dead/",
+                "source": "Consequence",
+                "published": "2026-12-10T21:58:41.000Z"
+              },
+              {
+                "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+                "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
+                "source": "Pitchfork News",
+                "published": "2026-12-10T21:56:07.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "art",
+        "label": "Art & Design",
+        "insights": [
+          {
+            "trend": "Tijd als kunstmateriaal in digitale cultuur",
+            "summary": "Kunstenaars verkennen duur, herhaling, licht en beweging in installaties en performance-werk, terwijl designmerken zoals La Marzocco retro-esthetiek gebruiken om 'slow craftsmanship' als waarde te positioneren. Dit reflecteert een tegencultuur tegen AI-acceleratie en instant-content.",
+            "why_it_matters": "Dit is een heroriëntatie van waarde van output naar proces; kunstenaars en merken claimen tijd zelf als schaarsheidsmarker in een gegenereerde-content-economie.",
+            "strategic_signal": "Voor merken: positioneer handwerk en 'duration-as-feature' (bijvoorbeeld limited drops, slow-reveal campaigns) als authenticiteitsmarker tegen AI-gesupplementeerde concurrentie; collectors en culturele influencers worden sensitief voor bewijs van menselijke tijd.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "404 Media",
+              "Design Boom",
+              "Dezeen",
+              "Digiday",
+              "Rock Paper Shotgun",
+              "The Verge"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+                "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+                "source": "The Verge",
+                "published": "2026-12-10T21:57:50.000Z"
+              },
+              {
+                "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
+                "url": "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-12-10T17:38:20.000Z"
+              },
+              {
+                "title": "TIME's Person of the Year Is a Piracy Kingpin",
+                "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+                "source": "404 Media",
+                "published": "2026-12-10T18:56:49.000Z"
+              },
+              {
+                "title": "time as a material: artists exploring duration, repetition, light, and movement",
+                "url": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
+                "source": "Design Boom",
+                "published": "2026-12-10T11:50:01.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-10T11:44:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Film fans' diaries become media assets",
+        "category": "internet",
+        "what_is_happening": "The New York Times is buying Letterboxd, the film-logging app with a reported 30 million users, for $330 million, with the deal expected to close in early 2027, Aftermath and The Verge report. Founder Matthew Buchanan says it will stay free to use with subscription options and run as a standalone product, alongside Times brands such as Wirecutter, The Athletic and Wordle.",
+        "why_it_matters_for_brands": "Communities built on personal taste and reviews are now valued like media brands, so the places where fans log and rate things deserve as much attention as reach.",
+        "what_brands_can_do": [
+          "Map the taste platforms your audience uses, from Letterboxd to Goodreads, and track how they talk about your category there.",
+          "Build lists, reviews or curated collections on those platforms in your brand's own voice instead of buying banner space next to them.",
+          "Read fan reviews monthly as a research source for the language people use about quality and taste."
+        ]
+      },
+      {
+        "trend": "Analogue becomes the premium proof",
+        "category": "trends",
+        "what_is_happening": "IndieWire reports that sound designer Ren Klyce gave 'Cliff Booth' an old-school, analogue sound to bring the 1970s back to life, while Ars Technica covers Kodak reviving microfilm production as a backup with a 500-year shelf life. The Verge highlights Analogue's new DAC that puts the Game Boy on a CRT, and WWD covers the Levi Strauss Museum's 'A Life in Denim' with Long John's Wouter Munnichs.",
+        "why_it_matters_for_brands": "When anything can be generated, a visible physical process becomes the easiest way to prove a product was made with intent.",
+        "what_brands_can_do": [
+          "Show the physical steps behind one hero product, filmed in the workshop or studio, rather than finished renders.",
+          "Partner with an archive, museum or repair specialist to give your heritage a public, hands-on setting.",
+          "Offer an analogue edition, such as print, vinyl or film, of a digital product for your most loyal customers."
+        ]
+      },
+      {
+        "trend": "Ralph Lauren runs like a studio",
+        "category": "fashion",
+        "what_is_happening": "In Fast Company, chief branding and innovation officer David Lauren says Ralph Lauren is \"not really a fashion company\": every year it is \"creating movies\", with stores built \"like stage sets\". Its PoloFest in Tokyo drew more than 10,000 vintage collectors, and Maggie Rogers went from wearing her mother's vintage Ralph Lauren to buying Polo Women's.",
+        "why_it_matters_for_brands": "When a brand treats every store, campaign and season as a production, its fans start collecting the story as well as the clothes.",
+        "what_brands_can_do": [
+          "Design one store or pop-up as a stage set with a clear story, and change the scene each season.",
+          "Host a gathering for collectors of your older products, and let their archive pieces take centre stage.",
+          "Keep seasonal codes familiar yet new, so customers recognise the brand moment but still find something fresh each year."
+        ]
+      }
+    ]
+  }
+}
