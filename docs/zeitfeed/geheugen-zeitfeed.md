@@ -7,7 +7,7 @@ Gebruik deze lijst om herhaling te vermijden: topics en thema's van de laatste 8
 
 | Verzending | Topics [categorie] |
 |---|---|
-| 11 dec | Film fans' diaries become media assets (NYT koopt Letterboxd) [internet] · Analog becomes the premium proof (Kodak microfilm, Cliff Booth, Analogue) [trends] · Ralph Lauren runs like a studio (David Lauren, PoloFest) [fashion] |
+| 11 dec | Film fans' diaries become media assets (NYT koopt Letterboxd) [internet] · Analogue becomes the premium proof (Kodak microfilm, Cliff Booth, Analogue) [trends] · Ralph Lauren runs like a studio (David Lauren, PoloFest) [fashion] |
 | 4 dec | Game soundtracks top the album charts (GTA VI, Billboard 200) [gaming] · Nike turns Christmas into release season (Dunk Christmas, Caitlin Clark, Kith) [fashion] · Dune ends instead of extending (Villeneuve) [film] |
 | 27 nov | Phone-free arenas become a luxury (Phoebe Bridgers) [music] · Festivals fight back against fake merch (Coachella vs Walmart) [trends] · LEGO fans fill Antwerp Expo (Brick Mania) [local] |
 | 20 nov | Microdrama Gets Its Own Studio (Will Packer, June) [film] · Outages Become Shared Internet Jokes (Microsoft 365) [internet] · Bond Casting Bets on Credibility (Pattinson) [trends] |
