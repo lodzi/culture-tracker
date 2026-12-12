@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-12",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-12T21:51:06.023Z",
+    "intro": "4 categorieën · 4 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "lokaal",
+        "label": "Lokaal",
+        "insights": [
+          {
+            "trend": "Regeringsval als communicatiecrisis-theater",
+            "summary": "Meerdere lokale bronnen (Bruzz, VRT NWS, Humo) documenteren premier De Wever's videoboodschap en onderwijscrisispolitiek als georchestreerde communicatiemomenten, niet als spontane crises. De 'wil tot akkoord' en 'redelijk compromis' voelen geframed in plaats van werkelijk.",
+            "why_it_matters": "Dit onthult dat politieke institutionele crises in België nu eerst als communicatiestrategie spelen — de boodschap voorkomt op de crisis, niet andersom, wat publiek vertrouwen in politieke handeling ondergraaft.",
+            "strategic_signal": "Voor merken die overheidscontracten of publieke partnerschappen zoeken: politieke instabiliteit is nu performatief; plan campagnes niet rond 'stabiliteitsmomenten' maar rond institutionele cycli — timing is predictabel geworden.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Bruzz",
+              "Humo",
+              "VRT NWS"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Regeringspartijen denken aan 'De Wever II': \"Alsof het zo eenvoudig is\"",
+                "url": "https://vrtnws.be/p.w70x69NwJ",
+                "source": "VRT NWS",
+                "published": "2026-12-12T21:17:07.000Z"
+              },
+              {
+                "title": "\"Ik heb alles op alles gezet om akkoord te vinden\": dit was de videoboodschap van Bart De Wever",
+                "url": "https://vrtnws.be/p.ew413PKKK",
+                "source": "VRT NWS",
+                "published": "2026-12-12T18:18:45.000Z"
+              },
+              {
+                "title": "De koning aanvaardt het ontslag van Bart De Wever en de regering valt: hoe is het zover gekomen?",
+                "url": "https://www.humo.be/achter-het-nieuws/de-koning-aanvaardt-het-ontslag-van-bart-de-wever-en-de-regering-valt-hoe-is-het-zover-gekomen~b90f50f0/",
+                "source": "Humo",
+                "published": "2026-12-12T15:56:00.000Z"
+              },
+              {
+                "title": "Na de val van de regering De Wever: woede, ongeloof en harde kritiek",
+                "url": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12",
+                "source": "Bruzz",
+                "published": "2026-12-12T10:17:03.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Platformcancellatie als moraal judgment",
+            "summary": "Meerdere onafhankelijke bronnen (Billboard, Consequence, Variety, Deadline) documenteren hoe venue's en festivals concerten annuleren na controverse, niet vanwege juridische verplichting maar als maatschappelijk statement. Dit gebeurt razendsnel en wordt openbaar ondersteund door politieke actoren.",
+            "why_it_matters": "Dit signaleert een fundamentele verschuiving in macht: venues en platforms gebruiken hun scheduling-autoriteit als morele autoriteit, wat merken dwingt om hun associaties publiek te verdedigen.",
+            "strategic_signal": "Voor merken die events sponsoren: check niet alleen reputatiescores van artiesten, maar ook hun polarisatiepotentieel — één controverse kan je buiten de deur zetten via platform-stelling, niet alleen consumentencritiek.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Azealia Banks Concert ‘Postponed’ Following Outrage Over Racist Remarks About Murdered Chinese Chef Jack Liang",
+                "url": "https://variety.com/2026/music/news/azealia-banks-concert-postponed-racist-comments-jack-liang-1236973136/",
+                "source": "Variety",
+                "published": "2026-12-12T18:01:36.000Z"
+              },
+              {
+                "title": "Azealia Banks NYC Concert “Postponed” Amidst Controversy Over Rapper’s Racist Comments About Slain Chinese Chef Jacky Liang",
+                "url": "https://deadline.com/2026/12/azealia-banks-jacky-liang-1237248907/",
+                "source": "Deadline",
+                "published": "2026-12-12T14:53:38.000Z"
+              },
+              {
+                "title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+                "url": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
+                "source": "Consequence",
+                "published": "2026-12-12T15:25:51.000Z"
+              },
+              {
+                "title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
+                "url": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/",
+                "source": "Billboard",
+                "published": "2026-12-12T05:58:20.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "80s-villaingeneratie als cultureel moment",
+            "summary": "Drie onafhankelijke bronnen (Consequence, Deadline, Variety) coveren Al Leong's overlijden met nadruk op zijn iconische rol in Die Hard en Lethal Weapon, positionerend hem als prototype van de '80s action-film-antagonist.",
+            "why_it_matters": "Dit markeert het einde van een generatie typecast-acteurs en reflecteert nostalgia naar een era waarin 'bad guys' fysiek herkenbaar en duidelijk waren — tegenovergesteld aan vandaag's morele grijstinten in storytelling.",
+            "strategic_signal": "Voor retro/revival-merken: de '80s-villaingeneratie is nu 'passing cultural icon'-materiaal — licentieer of referentieer deze archetypes in limited editions of campagnes; de sentimentaliteit is authentiek en de audience groeit met deze generatie mee.",
+            "trajectory": "afbouwend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Consequence",
+              "Deadline",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
+                "url": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
+                "source": "Variety",
+                "published": "2026-12-12T21:23:21.000Z"
+              },
+              {
+                "title": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
+                "url": "https://deadline.com/2026/12/al-leong-dead-1237248926/",
+                "source": "Deadline",
+                "published": "2026-12-12T17:32:42.000Z"
+              },
+              {
+                "title": "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
+                "url": "https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/",
+                "source": "Consequence",
+                "published": "2026-12-12T16:48:27.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Modders als gecrediteerde creatieven in officiële canon",
+            "summary": "CD Projekt Red voerde 18 modders in de officiële game-credits van Cyberpunk 2077 in, erkennend dat community-creators deel zijn van de game's evolutie. Dit is gedekt door Eurogamer en volgt een patroon van studios die modding-arbeid legitimeren.",
+            "why_it_matters": "Dit normaliseert dat professionele game-waarde niet langer louter bij studios ligt, maar verdeeld is met onbetaalde/low-pay creatieven — een precedent dat arbeidsmodellen in creative industries herdefiniëert.",
+            "strategic_signal": "Merk-partnerschappen met game-studios: onderhandel niet alleen om in-game plaatsing, maar vraag naar formele community-crediting-programma's — dit geeft authenticiteit en tilt je merkcampagne naar 'supporter van creatieven' in plaats van pure adverteerder.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Eurogamer",
+              "Google News BE Gaming",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "The Game Awards",
+                "url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-12T21:50:46.141Z"
+              },
+              {
+                "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
+                "url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
+                "source": "Variety",
+                "published": "2026-12-12T21:27:28.000Z"
+              },
+              {
+                "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+                "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+                "source": "Eurogamer",
+                "published": "2026-12-12T18:59:20.000Z"
+              },
+              {
+                "title": "Hazelight onthult vervolg op populaire game 'It Takes Two' - HLN",
+                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWJhMjREeGhTeEg5VE82Y2NUVjBmUC1EYm5LSW4tS2pmd3hRTFA2VnhfYTUxQVdDUGF5Z292VkdBV3k0dkxmTUMyMTZUejJXNWdjLUVqNDVZbjhBakhiT2MzUEFmTEpyVEdJcDZYbTd5T3NOUEJ0Wk54cFBXYmhxdlpMZTlxTmppb3FWcWRiOG8tZ3Ff?oc=5",
+                "source": "Google News BE Gaming",
+                "published": "2026-12-12T05:30:13.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-12T21:51:08.600Z",
+    "megaTrends": [
+      {
+        "trend": "Autoriteit wordt onderhandeld door rand-actoren",
+        "summary": "In muziek zien we platforms die morele oordelen vellen over artiesten, in gaming worden modders officieel erkend als canon-scheppers, en in politiek wordt regeringsval uitgespeeld als communicatietheater. Overal verschuift macht van traditionele instituten naar decentrale of alternatieve stemmen.",
+        "why_it_matters": "Dit signaleert een fundamentele erosie van top-down autoriteit: wie bepaalt wat 'geldig' is (moreel, creatief, politiek) wordt constant ter discussie gesteld door niet-officiële actoren.",
+        "categories": [
+          "music",
+          "gaming",
+          "lokaal"
+        ],
+        "strength": "matig"
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-10T11:44:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Film fans' diaries become media assets",
+        "category": "internet",
+        "what_is_happening": "The New York Times is buying Letterboxd, the film-logging app with a reported 30 million users, for $330 million, with the deal expected to close in early 2027, Aftermath and The Verge report. Founder Matthew Buchanan says it will stay free to use with subscription options and run as a standalone product, alongside Times brands such as Wirecutter, The Athletic and Wordle.",
+        "why_it_matters_for_brands": "Communities built on personal taste and reviews are now valued like media brands, so the places where fans log and rate things deserve as much attention as reach.",
+        "what_brands_can_do": [
+          "Map the taste platforms your audience uses, from Letterboxd to Goodreads, and track how they talk about your category there.",
+          "Build lists, reviews or curated collections on those platforms in your brand's own voice instead of buying banner space next to them.",
+          "Read fan reviews monthly as a research source for the language people use about quality and taste."
+        ]
+      },
+      {
+        "trend": "Analogue becomes the premium proof",
+        "category": "trends",
+        "what_is_happening": "IndieWire reports that sound designer Ren Klyce gave 'Cliff Booth' an old-school, analogue sound to bring the 1970s back to life, while Ars Technica covers Kodak reviving microfilm production as a backup with a 500-year shelf life. The Verge highlights Analogue's new DAC that puts the Game Boy on a CRT, and WWD covers the Levi Strauss Museum's 'A Life in Denim' with Long John's Wouter Munnichs.",
+        "why_it_matters_for_brands": "When anything can be generated, a visible physical process becomes the easiest way to prove a product was made with intent.",
+        "what_brands_can_do": [
+          "Show the physical steps behind one hero product, filmed in the workshop or studio, rather than finished renders.",
+          "Partner with an archive, museum or repair specialist to give your heritage a public, hands-on setting.",
+          "Offer an analogue edition, such as print, vinyl or film, of a digital product for your most loyal customers."
+        ]
+      },
+      {
+        "trend": "Ralph Lauren runs like a studio",
+        "category": "fashion",
+        "what_is_happening": "In Fast Company, chief branding and innovation officer David Lauren says Ralph Lauren is \"not really a fashion company\": every year it is \"creating movies\", with stores built \"like stage sets\". Its PoloFest in Tokyo drew more than 10,000 vintage collectors, and Maggie Rogers went from wearing her mother's vintage Ralph Lauren to buying Polo Women's.",
+        "why_it_matters_for_brands": "When a brand treats every store, campaign and season as a production, its fans start collecting the story as well as the clothes.",
+        "what_brands_can_do": [
+          "Design one store or pop-up as a stage set with a clear story, and change the scene each season.",
+          "Host a gathering for collectors of your older products, and let their archive pieces take centre stage.",
+          "Keep seasonal codes familiar yet new, so customers recognise the brand moment but still find something fresh each year."
+        ]
+      }
+    ]
+  }
+}
