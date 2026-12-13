@@ -1,213 +1,154 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-12T21:51:06.023Z",
-    "intro": "4 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-12-13T21:07:47.924Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
     "categories": [
-      {
-        "id": "lokaal",
-        "label": "Lokaal",
-        "insights": [
-          {
-            "trend": "Regeringsval als communicatiecrisis-theater",
-            "summary": "Meerdere lokale bronnen (Bruzz, VRT NWS, Humo) documenteren premier De Wever's videoboodschap en onderwijscrisispolitiek als georchestreerde communicatiemomenten, niet als spontane crises. De 'wil tot akkoord' en 'redelijk compromis' voelen geframed in plaats van werkelijk.",
-            "why_it_matters": "Dit onthult dat politieke institutionele crises in België nu eerst als communicatiestrategie spelen — de boodschap voorkomt op de crisis, niet andersom, wat publiek vertrouwen in politieke handeling ondergraaft.",
-            "strategic_signal": "Voor merken die overheidscontracten of publieke partnerschappen zoeken: politieke instabiliteit is nu performatief; plan campagnes niet rond 'stabiliteitsmomenten' maar rond institutionele cycli — timing is predictabel geworden.",
-            "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Bruzz",
-              "Humo",
-              "VRT NWS"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Regeringspartijen denken aan 'De Wever II': \"Alsof het zo eenvoudig is\"",
-                "url": "https://vrtnws.be/p.w70x69NwJ",
-                "source": "VRT NWS",
-                "published": "2026-12-12T21:17:07.000Z"
-              },
-              {
-                "title": "\"Ik heb alles op alles gezet om akkoord te vinden\": dit was de videoboodschap van Bart De Wever",
-                "url": "https://vrtnws.be/p.ew413PKKK",
-                "source": "VRT NWS",
-                "published": "2026-12-12T18:18:45.000Z"
-              },
-              {
-                "title": "De koning aanvaardt het ontslag van Bart De Wever en de regering valt: hoe is het zover gekomen?",
-                "url": "https://www.humo.be/achter-het-nieuws/de-koning-aanvaardt-het-ontslag-van-bart-de-wever-en-de-regering-valt-hoe-is-het-zover-gekomen~b90f50f0/",
-                "source": "Humo",
-                "published": "2026-12-12T15:56:00.000Z"
-              },
-              {
-                "title": "Na de val van de regering De Wever: woede, ongeloof en harde kritiek",
-                "url": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12",
-                "source": "Bruzz",
-                "published": "2026-12-12T10:17:03.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Platformcancellatie als moraal judgment",
-            "summary": "Meerdere onafhankelijke bronnen (Billboard, Consequence, Variety, Deadline) documenteren hoe venue's en festivals concerten annuleren na controverse, niet vanwege juridische verplichting maar als maatschappelijk statement. Dit gebeurt razendsnel en wordt openbaar ondersteund door politieke actoren.",
-            "why_it_matters": "Dit signaleert een fundamentele verschuiving in macht: venues en platforms gebruiken hun scheduling-autoriteit als morele autoriteit, wat merken dwingt om hun associaties publiek te verdedigen.",
-            "strategic_signal": "Voor merken die events sponsoren: check niet alleen reputatiescores van artiesten, maar ook hun polarisatiepotentieel — één controverse kan je buiten de deur zetten via platform-stelling, niet alleen consumentencritiek.",
+            "trend": "Legacy acts als spontane performance-culture",
+            "summary": "Springsteen, Jagger, Stipe en Smith voerden een onverwachte gezamenlijke set op in een klein NYC-clubje, gevolgd door Jagger's SNL-cameo. Dit signaleert een groeiende trend waarbij rock-iconen afstappen van traditionele touring voor guerrilla-achtige, intimistische optredens.",
+            "why_it_matters": "Dit weerspiegelt een fundamentele verschuiving in hoe legacy-acts relevantie behouden: niet via stadiums en albums, maar via culturele surprises die viraliteit en exclusiviteit combineren, een model dat jonge artiesten imiteren.",
+            "strategic_signal": "Merk-partnerschappen met legacy acts gaan voorbij traditionele sponsorship: zoek naar micro-moments waarin deze artiesten onverwachts verschijnen, en positioneer je merk als 'ontdekker' of 'insider' van die exclusiviteit.",
             "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "Pitchfork News",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Jean Bousquet, Founder of Cacharel, Dies at 94",
+                "url": "https://wwd.com/fashion-news/fashion-features/jean-bousquet-cacharel-founder-dies-at-94-1239493411/",
+                "source": "WWD",
+                "published": "2026-12-13T20:45:41.000Z"
+              },
+              {
+                "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+                "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
+                "source": "Billboard",
+                "published": "2026-12-13T19:20:56.000Z"
+              },
+              {
+                "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+                "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+                "source": "Pitchfork News",
+                "published": "2026-12-13T18:57:28.000Z"
+              },
+              {
+                "title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+                "url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+                "source": "Consequence",
+                "published": "2026-12-13T18:28:09.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Pop-crossover als SNL-cultural legitimacy",
+            "summary": "Slayyyter maakte haar SNL-debuut met twee hits ('Crank', 'Brand New Chanel$'), terwijl dezelfde aflevering Mick Jagger in drag presenteerde. Dit positioneert pop-experimentalisme (Slayyyter's hyperpop-esthetiek) naast legacy-rock als gelijkwaardige culturele statements.",
+            "why_it_matters": "SNL fungeert hier niet als launchpad maar als canonisering. Slayyyter wordt erkend als 'groot genoeg voor mainstream media', wat traditionele pop/rock-hiërarchies verstoort en hyperpop uit niche naar mainstream tilt.",
+            "strategic_signal": "Volg welke niche/genre-artiesten SNL boeken: dit is een leading indicator van welke sonic universes mainstream brands kunnen annexeren zonder credibility-verlies over 6-12 maanden.",
+            "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
               "Billboard",
               "Consequence",
-              "Deadline",
+              "Pitchfork News",
+              "The Hollywood Reporter",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Azealia Banks Concert ‘Postponed’ Following Outrage Over Racist Remarks About Murdered Chinese Chef Jack Liang",
-                "url": "https://variety.com/2026/music/news/azealia-banks-concert-postponed-racist-comments-jack-liang-1236973136/",
+                "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+                "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+                "source": "Pitchfork News",
+                "published": "2026-12-13T17:04:48.000Z"
+              },
+              {
+                "title": "Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review",
+                "url": "https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/",
                 "source": "Variety",
-                "published": "2026-12-12T18:01:36.000Z"
+                "published": "2026-12-13T16:28:36.000Z"
               },
               {
-                "title": "Azealia Banks NYC Concert “Postponed” Amidst Controversy Over Rapper’s Racist Comments About Slain Chinese Chef Jacky Liang",
-                "url": "https://deadline.com/2026/12/azealia-banks-jacky-liang-1237248907/",
-                "source": "Deadline",
-                "published": "2026-12-12T14:53:38.000Z"
-              },
-              {
-                "title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
-                "url": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
-                "source": "Consequence",
-                "published": "2026-12-12T15:25:51.000Z"
-              },
-              {
-                "title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
-                "url": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/",
+                "title": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
+                "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
                 "source": "Billboard",
-                "published": "2026-12-12T05:58:20.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "film",
-        "label": "Film & TV",
-        "insights": [
-          {
-            "trend": "80s-villaingeneratie als cultureel moment",
-            "summary": "Drie onafhankelijke bronnen (Consequence, Deadline, Variety) coveren Al Leong's overlijden met nadruk op zijn iconische rol in Die Hard en Lethal Weapon, positionerend hem als prototype van de '80s action-film-antagonist.",
-            "why_it_matters": "Dit markeert het einde van een generatie typecast-acteurs en reflecteert nostalgia naar een era waarin 'bad guys' fysiek herkenbaar en duidelijk waren — tegenovergesteld aan vandaag's morele grijstinten in storytelling.",
-            "strategic_signal": "Voor retro/revival-merken: de '80s-villaingeneratie is nu 'passing cultural icon'-materiaal — licentieer of referentieer deze archetypes in limited editions of campagnes; de sentimentaliteit is authentiek en de audience groeit met deze generatie mee.",
-            "trajectory": "afbouwend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Consequence",
-              "Deadline",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
-                "url": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-                "source": "Variety",
-                "published": "2026-12-12T21:23:21.000Z"
+                "published": "2026-12-13T13:24:41.000Z"
               },
               {
-                "title": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
-                "url": "https://deadline.com/2026/12/al-leong-dead-1237248926/",
-                "source": "Deadline",
-                "published": "2026-12-12T17:32:42.000Z"
-              },
-              {
-                "title": "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
-                "url": "https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/",
+                "title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+                "url": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
                 "source": "Consequence",
-                "published": "2026-12-12T16:48:27.000Z"
+                "published": "2026-12-13T14:33:20.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "gaming",
-        "label": "Gaming",
+        "id": "trends",
+        "label": "Trends",
         "insights": [
           {
-            "trend": "Modders als gecrediteerde creatieven in officiële canon",
-            "summary": "CD Projekt Red voerde 18 modders in de officiële game-credits van Cyberpunk 2077 in, erkennend dat community-creators deel zijn van de game's evolutie. Dit is gedekt door Eurogamer en volgt een patroon van studios die modding-arbeid legitimeren.",
-            "why_it_matters": "Dit normaliseert dat professionele game-waarde niet langer louter bij studios ligt, maar verdeeld is met onbetaalde/low-pay creatieven — een precedent dat arbeidsmodellen in creative industries herdefiniëert.",
-            "strategic_signal": "Merk-partnerschappen met game-studios: onderhandel niet alleen om in-game plaatsing, maar vraag naar formele community-crediting-programma's — dit geeft authenticiteit en tilt je merkcampagne naar 'supporter van creatieven' in plaats van pure adverteerder.",
+            "trend": "True crime als familiale controle-strijd",
+            "summary": "De Ramsey-familie distantieert zich expliciet van Netflix's true crime-serie, stelt dat ze niet geconsulteerd werden en hun verzoek om voorafgaande review werd afgewezen. Dit vertegenwoordigt een groeiende juridische en ethische confrontatie tussen true crime-producenten en betrokken families.",
+            "why_it_matters": "Dit signaleert een machtsverschuiving: families ontdekken dat ze hun eigen narratief kunnen claimen via publieke statements, waardoor streamers onder druk komen te staan. Dit zal andere true crime-franchises onder dezelfde scrutiny brengen.",
+            "strategic_signal": "Voor merken die true crime-content sponsoren: controleer of families en primaire betrokkenen publiek hun medewerking hebben bevestigd; onbetwiste 'dramatisering' wordt steeds vaker als brand-risk gezien.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Eurogamer",
-              "Google News BE Gaming",
               "Variety",
-              "Wikipedia Trending EN"
+              "Wikipedia Trending EN",
+              "Wikipedia Trending NL"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "The Game Awards",
-                "url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+                "title": "Moord op JonBenét Ramsey",
+                "url": "https://nl.wikipedia.org/wiki/Moord_op_JonBenét_Ramsey",
+                "source": "Wikipedia Trending NL",
+                "published": "2026-12-13T21:07:31.568Z"
+              },
+              {
+                "title": "Killing of JonBenét Ramsey",
+                "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-12T21:50:46.141Z"
+                "published": "2026-12-13T21:07:31.447Z"
               },
               {
-                "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-                "url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
-                "source": "Variety",
-                "published": "2026-12-12T21:27:28.000Z"
+                "title": "Patsy Ramsey",
+                "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-13T21:07:31.447Z"
               },
               {
-                "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-                "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-                "source": "Eurogamer",
-                "published": "2026-12-12T18:59:20.000Z"
-              },
-              {
-                "title": "Hazelight onthult vervolg op populaire game 'It Takes Two' - HLN",
-                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWJhMjREeGhTeEg5VE82Y2NUVjBmUC1EYm5LSW4tS2pmd3hRTFA2VnhfYTUxQVdDUGF5Z292VkdBV3k0dkxmTUMyMTZUejJXNWdjLUVqNDVZbjhBakhiT2MzUEFmTEpyVEdJcDZYbTd5T3NOUEJ0Wk54cFBXYmhxdlpMZTlxTmppb3FWcWRiOG8tZ3Ff?oc=5",
-                "source": "Google News BE Gaming",
-                "published": "2026-12-12T05:30:13.000Z"
+                "title": "John Bennett Ramsey",
+                "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-13T21:07:31.447Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-12T21:51:08.600Z",
-    "megaTrends": [
-      {
-        "trend": "Autoriteit wordt onderhandeld door rand-actoren",
-        "summary": "In muziek zien we platforms die morele oordelen vellen over artiesten, in gaming worden modders officieel erkend als canon-scheppers, en in politiek wordt regeringsval uitgespeeld als communicatietheater. Overal verschuift macht van traditionele instituten naar decentrale of alternatieve stemmen.",
-        "why_it_matters": "Dit signaleert een fundamentele erosie van top-down autoriteit: wie bepaalt wat 'geldig' is (moreel, creatief, politiek) wordt constant ter discussie gesteld door niet-officiële actoren.",
-        "categories": [
-          "music",
-          "gaming",
-          "lokaal"
-        ],
-        "strength": "matig"
       }
     ]
   },

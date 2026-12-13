@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-13",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-13T21:07:47.924Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy acts als spontane performance-culture",
+            "summary": "Springsteen, Jagger, Stipe en Smith voerden een onverwachte gezamenlijke set op in een klein NYC-clubje, gevolgd door Jagger's SNL-cameo. Dit signaleert een groeiende trend waarbij rock-iconen afstappen van traditionele touring voor guerrilla-achtige, intimistische optredens.",
+            "why_it_matters": "Dit weerspiegelt een fundamentele verschuiving in hoe legacy-acts relevantie behouden: niet via stadiums en albums, maar via culturele surprises die viraliteit en exclusiviteit combineren, een model dat jonge artiesten imiteren.",
+            "strategic_signal": "Merk-partnerschappen met legacy acts gaan voorbij traditionele sponsorship: zoek naar micro-moments waarin deze artiesten onverwachts verschijnen, en positioneer je merk als 'ontdekker' of 'insider' van die exclusiviteit.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "Pitchfork News",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Jean Bousquet, Founder of Cacharel, Dies at 94",
+                "url": "https://wwd.com/fashion-news/fashion-features/jean-bousquet-cacharel-founder-dies-at-94-1239493411/",
+                "source": "WWD",
+                "published": "2026-12-13T20:45:41.000Z"
+              },
+              {
+                "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+                "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
+                "source": "Billboard",
+                "published": "2026-12-13T19:20:56.000Z"
+              },
+              {
+                "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+                "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+                "source": "Pitchfork News",
+                "published": "2026-12-13T18:57:28.000Z"
+              },
+              {
+                "title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+                "url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+                "source": "Consequence",
+                "published": "2026-12-13T18:28:09.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Pop-crossover als SNL-cultural legitimacy",
+            "summary": "Slayyyter maakte haar SNL-debuut met twee hits ('Crank', 'Brand New Chanel$'), terwijl dezelfde aflevering Mick Jagger in drag presenteerde. Dit positioneert pop-experimentalisme (Slayyyter's hyperpop-esthetiek) naast legacy-rock als gelijkwaardige culturele statements.",
+            "why_it_matters": "SNL fungeert hier niet als launchpad maar als canonisering. Slayyyter wordt erkend als 'groot genoeg voor mainstream media', wat traditionele pop/rock-hiërarchies verstoort en hyperpop uit niche naar mainstream tilt.",
+            "strategic_signal": "Volg welke niche/genre-artiesten SNL boeken: dit is een leading indicator van welke sonic universes mainstream brands kunnen annexeren zonder credibility-verlies over 6-12 maanden.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Pitchfork News",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+                "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+                "source": "Pitchfork News",
+                "published": "2026-12-13T17:04:48.000Z"
+              },
+              {
+                "title": "Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review",
+                "url": "https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/",
+                "source": "Variety",
+                "published": "2026-12-13T16:28:36.000Z"
+              },
+              {
+                "title": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
+                "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
+                "source": "Billboard",
+                "published": "2026-12-13T13:24:41.000Z"
+              },
+              {
+                "title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+                "url": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
+                "source": "Consequence",
+                "published": "2026-12-13T14:33:20.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "True crime als familiale controle-strijd",
+            "summary": "De Ramsey-familie distantieert zich expliciet van Netflix's true crime-serie, stelt dat ze niet geconsulteerd werden en hun verzoek om voorafgaande review werd afgewezen. Dit vertegenwoordigt een groeiende juridische en ethische confrontatie tussen true crime-producenten en betrokken families.",
+            "why_it_matters": "Dit signaleert een machtsverschuiving: families ontdekken dat ze hun eigen narratief kunnen claimen via publieke statements, waardoor streamers onder druk komen te staan. Dit zal andere true crime-franchises onder dezelfde scrutiny brengen.",
+            "strategic_signal": "Voor merken die true crime-content sponsoren: controleer of families en primaire betrokkenen publiek hun medewerking hebben bevestigd; onbetwiste 'dramatisering' wordt steeds vaker als brand-risk gezien.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Variety",
+              "Wikipedia Trending EN",
+              "Wikipedia Trending NL"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Moord op JonBenét Ramsey",
+                "url": "https://nl.wikipedia.org/wiki/Moord_op_JonBenét_Ramsey",
+                "source": "Wikipedia Trending NL",
+                "published": "2026-12-13T21:07:31.568Z"
+              },
+              {
+                "title": "Killing of JonBenét Ramsey",
+                "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-13T21:07:31.447Z"
+              },
+              {
+                "title": "Patsy Ramsey",
+                "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-13T21:07:31.447Z"
+              },
+              {
+                "title": "John Bennett Ramsey",
+                "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-13T21:07:31.447Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-10T11:44:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Film fans' diaries become media assets",
+        "category": "internet",
+        "what_is_happening": "The New York Times is buying Letterboxd, the film-logging app with a reported 30 million users, for $330 million, with the deal expected to close in early 2027, Aftermath and The Verge report. Founder Matthew Buchanan says it will stay free to use with subscription options and run as a standalone product, alongside Times brands such as Wirecutter, The Athletic and Wordle.",
+        "why_it_matters_for_brands": "Communities built on personal taste and reviews are now valued like media brands, so the places where fans log and rate things deserve as much attention as reach.",
+        "what_brands_can_do": [
+          "Map the taste platforms your audience uses, from Letterboxd to Goodreads, and track how they talk about your category there.",
+          "Build lists, reviews or curated collections on those platforms in your brand's own voice instead of buying banner space next to them.",
+          "Read fan reviews monthly as a research source for the language people use about quality and taste."
+        ]
+      },
+      {
+        "trend": "Analogue becomes the premium proof",
+        "category": "trends",
+        "what_is_happening": "IndieWire reports that sound designer Ren Klyce gave 'Cliff Booth' an old-school, analogue sound to bring the 1970s back to life, while Ars Technica covers Kodak reviving microfilm production as a backup with a 500-year shelf life. The Verge highlights Analogue's new DAC that puts the Game Boy on a CRT, and WWD covers the Levi Strauss Museum's 'A Life in Denim' with Long John's Wouter Munnichs.",
+        "why_it_matters_for_brands": "When anything can be generated, a visible physical process becomes the easiest way to prove a product was made with intent.",
+        "what_brands_can_do": [
+          "Show the physical steps behind one hero product, filmed in the workshop or studio, rather than finished renders.",
+          "Partner with an archive, museum or repair specialist to give your heritage a public, hands-on setting.",
+          "Offer an analogue edition, such as print, vinyl or film, of a digital product for your most loyal customers."
+        ]
+      },
+      {
+        "trend": "Ralph Lauren runs like a studio",
+        "category": "fashion",
+        "what_is_happening": "In Fast Company, chief branding and innovation officer David Lauren says Ralph Lauren is \"not really a fashion company\": every year it is \"creating movies\", with stores built \"like stage sets\". Its PoloFest in Tokyo drew more than 10,000 vintage collectors, and Maggie Rogers went from wearing her mother's vintage Ralph Lauren to buying Polo Women's.",
+        "why_it_matters_for_brands": "When a brand treats every store, campaign and season as a production, its fans start collecting the story as well as the clothes.",
+        "what_brands_can_do": [
+          "Design one store or pop-up as a stage set with a clear story, and change the scene each season.",
+          "Host a gathering for collectors of your older products, and let their archive pieces take centre stage.",
+          "Keep seasonal codes familiar yet new, so customers recognise the brand moment but still find something fresh each year."
+        ]
+      }
+    ]
+  }
+}
