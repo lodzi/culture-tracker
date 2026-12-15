@@ -1,150 +1,154 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-13T21:07:47.924Z",
-    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "generatedAt": "2026-12-15T01:04:10.013Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
     "categories": [
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Legacy acts als spontane performance-culture",
-            "summary": "Springsteen, Jagger, Stipe en Smith voerden een onverwachte gezamenlijke set op in een klein NYC-clubje, gevolgd door Jagger's SNL-cameo. Dit signaleert een groeiende trend waarbij rock-iconen afstappen van traditionele touring voor guerrilla-achtige, intimistische optredens.",
-            "why_it_matters": "Dit weerspiegelt een fundamentele verschuiving in hoe legacy-acts relevantie behouden: niet via stadiums en albums, maar via culturele surprises die viraliteit en exclusiviteit combineren, een model dat jonge artiesten imiteren.",
-            "strategic_signal": "Merk-partnerschappen met legacy acts gaan voorbij traditionele sponsorship: zoek naar micro-moments waarin deze artiesten onverwachts verschijnen, en positioneer je merk als 'ontdekker' of 'insider' van die exclusiviteit.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Billboard",
-              "Consequence",
-              "Deadline",
-              "Pitchfork News",
-              "The Hollywood Reporter",
-              "Variety",
-              "WWD"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Jean Bousquet, Founder of Cacharel, Dies at 94",
-                "url": "https://wwd.com/fashion-news/fashion-features/jean-bousquet-cacharel-founder-dies-at-94-1239493411/",
-                "source": "WWD",
-                "published": "2026-12-13T20:45:41.000Z"
-              },
-              {
-                "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
-                "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
-                "source": "Billboard",
-                "published": "2026-12-13T19:20:56.000Z"
-              },
-              {
-                "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
-                "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
-                "source": "Pitchfork News",
-                "published": "2026-12-13T18:57:28.000Z"
-              },
-              {
-                "title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
-                "url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
-                "source": "Consequence",
-                "published": "2026-12-13T18:28:09.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Pop-crossover als SNL-cultural legitimacy",
-            "summary": "Slayyyter maakte haar SNL-debuut met twee hits ('Crank', 'Brand New Chanel$'), terwijl dezelfde aflevering Mick Jagger in drag presenteerde. Dit positioneert pop-experimentalisme (Slayyyter's hyperpop-esthetiek) naast legacy-rock als gelijkwaardige culturele statements.",
-            "why_it_matters": "SNL fungeert hier niet als launchpad maar als canonisering. Slayyyter wordt erkend als 'groot genoeg voor mainstream media', wat traditionele pop/rock-hiërarchies verstoort en hyperpop uit niche naar mainstream tilt.",
-            "strategic_signal": "Volg welke niche/genre-artiesten SNL boeken: dit is een leading indicator van welke sonic universes mainstream brands kunnen annexeren zonder credibility-verlies over 6-12 maanden.",
+            "trend": "Experimentele artiesten als film-componisten",
+            "summary": "Elektronische muziekmakers en avant-garde kunstenaars (Shygirl, Rosalía) stappen over naar filmscoring, waarbij hun artistieke identiteit intact blijft maar nieuwe platforms bereiken. Dit markeert een versnelling van cross-disciplinaire creatieve partnerships buiten traditionele studio-hierarchieën.",
+            "why_it_matters": "Dit signaleert dat filmscoring niet langer exclusief territorium is van klassiek-geschoolde componisten, de culturele waarde verschuift naar authentieke artistieke visie en experimentele geluid als draagvlak voor narratieve films.",
+            "strategic_signal": "Voor merken die muzikale identiteit als kernwaarde gebruiken (luxe, tech, fashion): maak partnerships met artiesten die al cross-media werken, niet na. Hun filmwork geeft precedent voor jouw brand-integrations.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Billboard",
-              "Consequence",
+              "AnOther Magazine",
+              "Colossal",
+              "GQ",
               "Pitchfork News",
-              "The Hollywood Reporter",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
-                "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
-                "source": "Pitchfork News",
-                "published": "2026-12-13T17:04:48.000Z"
+                "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
+                "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+                "source": "Colossal",
+                "published": "2026-12-14T22:48:00.000Z"
               },
               {
-                "title": "Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review",
-                "url": "https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/",
+                "title": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) – Film News in Brief",
+                "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
                 "source": "Variety",
-                "published": "2026-12-13T16:28:36.000Z"
+                "published": "2026-12-14T21:59:33.000Z"
               },
               {
-                "title": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
-                "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
-                "source": "Billboard",
-                "published": "2026-12-13T13:24:41.000Z"
+                "title": "Shygirl Lands First Film Score",
+                "url": "https://pitchfork.com/story/shygirl-lands-first-film-score/",
+                "source": "Pitchfork News",
+                "published": "2026-12-14T18:29:26.000Z"
               },
               {
-                "title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
-                "url": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
-                "source": "Consequence",
-                "published": "2026-12-13T14:33:20.000Z"
+                "title": "Don’t Ask Mike Leigh If ‘Tender Loving Care’ Is His Final Film",
+                "url": "https://www.gq.com/story/mike-leigh-tender-loving-care-profile",
+                "source": "GQ",
+                "published": "2026-12-14T17:13:45.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "trends",
-        "label": "Trends",
+        "id": "art",
+        "label": "Art & Design",
         "insights": [
           {
-            "trend": "True crime als familiale controle-strijd",
-            "summary": "De Ramsey-familie distantieert zich expliciet van Netflix's true crime-serie, stelt dat ze niet geconsulteerd werden en hun verzoek om voorafgaande review werd afgewezen. Dit vertegenwoordigt een groeiende juridische en ethische confrontatie tussen true crime-producenten en betrokken families.",
-            "why_it_matters": "Dit signaleert een machtsverschuiving: families ontdekken dat ze hun eigen narratief kunnen claimen via publieke statements, waardoor streamers onder druk komen te staan. Dit zal andere true crime-franchises onder dezelfde scrutiny brengen.",
-            "strategic_signal": "Voor merken die true crime-content sponsoren: controleer of families en primaire betrokkenen publiek hun medewerking hebben bevestigd; onbetwiste 'dramatisering' wordt steeds vaker als brand-risk gezien.",
+            "trend": "Folklore & ecologie als AI-design-antwoord",
+            "summary": "Design-studios (BGGB) en modemerken (Longchamp) integreren middeleeuwse folklore, natuurlijke groei en pre-digitale esthetiek in collecties als tegenbeweging tegen algoritmische ontwerpen. Dit is zichtbaar in textiel, meubels en styling.",
+            "why_it_matters": "Dit markeert een cultuurschuif: 'handmade ecologies' en 'wildness over polish' worden luxury-markers, precies wanneer AI-ontwerp tot mainstream norm wordt. Ambiguïteit en imperfectie worden onderscheidingsfeatures.",
+            "strategic_signal": "Voor luxury/craft-merken: positioneer 'medieval-inspired' of 'digitaal-resistant' design niet als nostalgisch maar als gegenereerd door andere soort intelligentie (natuur, folklore, generatie). Dit onderscheidt van AI-output.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Variety",
-              "Wikipedia Trending EN",
-              "Wikipedia Trending NL"
+              "Dazed",
+              "Design Boom",
+              "Dezeen",
+              "Hypebeast"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Moord op JonBenét Ramsey",
-                "url": "https://nl.wikipedia.org/wiki/Moord_op_JonBenét_Ramsey",
-                "source": "Wikipedia Trending NL",
-                "published": "2026-12-13T21:07:31.568Z"
+                "title": "medieval folklore and ecologies of AI inspire BGGB studio’s furniture and textile collection",
+                "url": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
+                "source": "Design Boom",
+                "published": "2026-12-14T19:10:42.000Z"
               },
               {
-                "title": "Killing of JonBenét Ramsey",
-                "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-13T21:07:31.447Z"
+                "title": "Photographer Elizaveta Porodina shoots Longchamp’s arthouse SS27 collection",
+                "url": "https://www.dazeddigital.com/fashion/article/71504/1/photographer-elizaveta-porodina-shoots-longchamp-arthouse-ss27-collection?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photographer-elizaveta-porodina-shoots-longchamp-s-arthouse-ss27-collection",
+                "source": "Dazed",
+                "published": "2026-12-14T14:05:00.000Z"
               },
               {
-                "title": "Patsy Ramsey",
-                "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-13T21:07:31.447Z"
+                "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
+                "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-14T10:05:26.000Z"
               },
               {
-                "title": "John Bennett Ramsey",
-                "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-13T21:07:31.447Z"
+                "title": "Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection",
+                "url": "https://www.dezeen.com/2026/12/14/fisher-paykel-minimal-style-fabric-care-collection/",
+                "source": "Dezeen",
+                "published": "2026-12-14T05:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "Apple's verzet tegen 'onaangekondigd luisteren'",
+            "summary": "Apple vertraagt Siri Recap en Live Rewind-functies na publieke kritiek dat deze features ongemerkt persoonlijke gesprekken opnamen en analyseerden. Dit markeert een zeldzame terugtrap van AI-feature-momentum wegens privacy-bezorgdheid.",
+            "why_it_matters": "Dit onthult een culturele grens: AI-agentiviteit botst hard op verwachtingen van menselijke controle en toestemming. Merken kunnen niet langer 'stealth-dataing' normaliseren zonder reputatierisico.",
+            "strategic_signal": "Communicatieprofessionals: AI-implementaties zonder expliciete toestemming-narratief zijn nu PR-liabilities. Bouw trust via transparantie over wat je AI verzamelt, niet via feature-verbeteringen.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "404 Media",
+              "Ars Technica",
+              "The Verge",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+                "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+                "source": "Variety",
+                "published": "2026-12-14T21:30:00.000Z"
+              },
+              {
+                "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+                "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+                "source": "404 Media",
+                "published": "2026-12-14T21:28:01.000Z"
+              },
+              {
+                "title": "Apple’s iOS 27.3 update expands Siri AI",
+                "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+                "source": "The Verge",
+                "published": "2026-12-14T18:32:19.000Z"
+              },
+              {
+                "title": "Apple is delaying Siri Recap and Live Rewind",
+                "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+                "source": "The Verge",
+                "published": "2026-12-14T18:16:12.000Z"
               }
             ]
           }
