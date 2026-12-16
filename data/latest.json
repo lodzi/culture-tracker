@@ -1,58 +1,160 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-15T01:04:10.013Z",
-    "intro": "3 categorieën · 3 trends · laatste 24u",
+    "generatedAt": "2026-12-16T02:04:37.664Z",
+    "intro": "4 categorieën · 5 trends · laatste 24u",
     "categories": [
+      {
+        "id": "lokaal",
+        "label": "Lokaal",
+        "insights": [
+          {
+            "trend": "Belgian Auteur Cinema Breaks Into Global Prestige Pipeline",
+            "summary": "'Coward' van Lukas Dhont maakt Oscar-shortlist voor beste internationale film, bevestigend dat Belgische artisanale filmmaking (na vorige jaren ook Dardenne-broeders, Delvaux) nu regelmatig in deze prestige-race vertegenwoordigd is. Dit is geen anomalie meer maar patroon.",
+            "why_it_matters": "Dit signaleert dat klein-scale, lokaal-verankerde Europese cinema eindelijk institutioneel erkend wordt op Academy-niveau, niet als 'European arthouse' maar als peer van Amerikaans prestige-cinema.",
+            "strategic_signal": "Belgische culturele organisaties en merken kunnen dit momentum gebruiken: positioneer 'Belgian cinema' als brand-asset voor European prestige content (festivals, streaming partnerships, residencies), niet slechts als lokale trots.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Consequence",
+              "De Tijd Cultuur",
+              "Deadline",
+              "VRT NWS"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Oscars Crafts Shortlists: ‘Digger’ Comeback, ‘Wildwood’ Marks Animated History & ‘Spider-Man: Brand New Day’ Swings Into The Race",
+                "url": "https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/",
+                "source": "Deadline",
+                "published": "2026-12-15T23:10:09.000Z"
+              },
+              {
+                "title": "‘Coward’ van Lukas Dhont op shortlist voor Oscars",
+                "url": "https://www.tijd.be/r/t/1/id/10709605",
+                "source": "De Tijd Cultuur",
+                "published": "2026-12-15T21:34:13.000Z"
+              },
+              {
+                "title": "Nathan Fielder’s You Can See Everything Makes Oscars Documentary Shortlist",
+                "url": "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/",
+                "source": "Consequence",
+                "published": "2026-12-15T20:24:27.000Z"
+              },
+              {
+                "title": "Oorlogsfilm 'Coward' van Lukas Dhont op shortlist van Oscars voor beste buitenlandse film",
+                "url": "https://vrtnws.be/p.43pDpkaVv",
+                "source": "VRT NWS",
+                "published": "2026-12-15T19:37:58.000Z"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Experimentele artiesten als film-componisten",
-            "summary": "Elektronische muziekmakers en avant-garde kunstenaars (Shygirl, Rosalía) stappen over naar filmscoring, waarbij hun artistieke identiteit intact blijft maar nieuwe platforms bereiken. Dit markeert een versnelling van cross-disciplinaire creatieve partnerships buiten traditionele studio-hierarchieën.",
-            "why_it_matters": "Dit signaleert dat filmscoring niet langer exclusief territorium is van klassiek-geschoolde componisten, de culturele waarde verschuift naar authentieke artistieke visie en experimentele geluid als draagvlak voor narratieve films.",
-            "strategic_signal": "Voor merken die muzikale identiteit als kernwaarde gebruiken (luxe, tech, fashion): maak partnerships met artiesten die al cross-media werken, niet na. Hun filmwork geeft precedent voor jouw brand-integrations.",
-            "trajectory": "opkomend",
+            "trend": "Pop Stars as Oscar-Bait Composers",
+            "summary": "Charli XCX, Taylor Swift, Damon Albarn en Lady Gaga zitten allemaal op de 2027 Oscars Best Original Song shortlist, een verschuiving waarbij pop-artiesten niet langer 'mainstream-outsiders' zijn maar direct concurreren in prestige-categorieën. Dit volgt de trend van gisteren (Apple's verzet tegen 'onaangekondigd luisteren') en versterkt de erosie van genre-barrières.",
+            "why_it_matters": "Dit betekent dat pop-legitimiteit nu institutioneel erkend is, wat voorheen 'light entertainment' was, is nu kunst-waarde geworden; de Academy volgt culturele verschuiving in plaats van deze te definiëren.",
+            "strategic_signal": "Merken kunnen pop-collaboraties nu rechtstreeks als 'prestige'-moves positioneren; het reputatierisico van 'sell-out' is grotendeels verdwenen als de artist zelf Oscars-niveaus van recognition heeft.",
+            "trajectory": "piekend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "AnOther Magazine",
-              "Colossal",
-              "GQ",
+              "Bruzz",
+              "Consequence",
+              "Dazed",
+              "IndieWire",
+              "NME",
               "Pitchfork News",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
-                "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
-                "source": "Colossal",
-                "published": "2026-12-14T22:48:00.000Z"
-              },
-              {
-                "title": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) – Film News in Brief",
-                "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
+                "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
+                "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
                 "source": "Variety",
-                "published": "2026-12-14T21:59:33.000Z"
+                "published": "2026-12-15T22:27:47.000Z"
               },
               {
-                "title": "Shygirl Lands First Film Score",
-                "url": "https://pitchfork.com/story/shygirl-lands-first-film-score/",
+                "title": "Charli XCX Shortlisted for 2027 Oscars",
+                "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
                 "source": "Pitchfork News",
-                "published": "2026-12-14T18:29:26.000Z"
+                "published": "2026-12-15T21:12:08.000Z"
               },
               {
-                "title": "Don’t Ask Mike Leigh If ‘Tender Loving Care’ Is His Final Film",
-                "url": "https://www.gq.com/story/mike-leigh-tender-loving-care-profile",
+                "title": "2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Albarn, Charli XCX, Noah Kahan & More",
+                "url": "https://consequence.net/2026/12/2027-oscars-shortlist-song-taylor-swift-damon-albarn/",
+                "source": "Consequence",
+                "published": "2026-12-15T19:29:38.000Z"
+              },
+              {
+                "title": "Oscars Shortlists 2027 Revealed: International Films, Docs, and Crafts Races Advance",
+                "url": "https://www.indiewire.com/awards/results/oscars-shortlists-2027-revealed-international-docs-1235236566/",
+                "source": "IndieWire",
+                "published": "2026-12-15T19:06:51.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Superhero Franchise Fatigue Hits Critical Mass",
+            "summary": "Avengers: Doomsday krijgt massaal negatieve kritieken ondanks Hollywood blockbuster-schaal (premiere in 18.000-seats stadion), met consensus dat de MCU 'rock bottom' heeft bereikt en zelfs fans wensen dat de schurk wint. Dit markeert een keerpunt: het franchise-model kan spectaculair falen ondanks budgetten en castingstar power.",
+            "why_it_matters": "Dit signaleert dat pure franchise-loyaliteit niet langer voldoende is; audiences eisen coherent storytelling en artistieke integriteit, ook in commerciële tentpoles, een fundamentele verschuiving in wat 'mainstream blockbuster' mag zijn.",
+            "strategic_signal": "Merken die superhero-IP licenseren moeten voorzichtig zijn met automatische brand-extensies; het publiek tolereert niet langer 'just because we can' sequels. Focus op storytelling en auteur-visie, niet cast-aggregatie, is de nieuwe voorwaarde.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Consequence",
+              "Deadline",
+              "GQ",
+              "Hypebeast",
+              "IndieWire",
+              "The Hollywood Reporter",
+              "The Verge",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Epic",
+                "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
+                "source": "Deadline",
+                "published": "2026-12-15T23:00:14.000Z"
+              },
+              {
+                "title": "'Avengers: Doomsday' Tries, and Fails, to Coast on Aura Alone",
+                "url": "https://www.gq.com/story/avengers-doomsday-review",
                 "source": "GQ",
-                "published": "2026-12-14T17:13:45.000Z"
+                "published": "2026-12-15T23:00:00.000Z"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+                "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+                "source": "IndieWire",
+                "published": "2026-12-15T23:00:00.000Z"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service",
+                "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+                "source": "Variety",
+                "published": "2026-12-15T23:00:00.000Z"
               }
             ]
           }
@@ -63,96 +165,108 @@
         "label": "Art & Design",
         "insights": [
           {
-            "trend": "Folklore & ecologie als AI-design-antwoord",
-            "summary": "Design-studios (BGGB) en modemerken (Longchamp) integreren middeleeuwse folklore, natuurlijke groei en pre-digitale esthetiek in collecties als tegenbeweging tegen algoritmische ontwerpen. Dit is zichtbaar in textiel, meubels en styling.",
-            "why_it_matters": "Dit markeert een cultuurschuif: 'handmade ecologies' en 'wildness over polish' worden luxury-markers, precies wanneer AI-ontwerp tot mainstream norm wordt. Ambiguïteit en imperfectie worden onderscheidingsfeatures.",
-            "strategic_signal": "Voor luxury/craft-merken: positioneer 'medieval-inspired' of 'digitaal-resistant' design niet als nostalgisch maar als gegenereerd door andere soort intelligentie (natuur, folklore, generatie). Dit onderscheidt van AI-output.",
+            "trend": "Immersive Brand Worlds Replace Traditional Exhibitions",
+            "summary": "Gorillaz opent 'House of Kong' immersive experience in Mexico City als twee-maands residency, terwijl Sex Pistols' voormalige flat omgebouwd wordt tot Pistol House recording studio. Beiden transformeren historisch/artistiek erfgoed in participatieve omgevingen in plaats van statische tentoonstellingen. Dit sluit aan bij legacy acts als spontane performance-culture (van 3 dagen geleden).",
+            "why_it_matters": "Dit weerspiegelt een diepere verschuiving: audiences willen brand/artist-universes *ervaren* en eraan *bijdragen*, niet passief consumeren; de grens tussen museum, studio en social-media-activatie vervaagt.",
+            "strategic_signal": "Voor culturele merken: bouw 'huizen' of 'residencies' in plaats van pop-ups; maak permanentie en repetitie mogelijk zodat communities zich kunnen vormen, niet zoekerij naar Instagram-moments.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
+              "Consequence",
               "Dazed",
-              "Design Boom",
-              "Dezeen",
-              "Hypebeast"
+              "Film Comment",
+              "NME",
+              "Yanko Design"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "medieval folklore and ecologies of AI inspire BGGB studio’s furniture and textile collection",
-                "url": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
-                "source": "Design Boom",
-                "published": "2026-12-14T19:10:42.000Z"
+                "title": "Cloud House Hides Two Homes Behind a Facade of Pink Arches",
+                "url": "https://www.yankodesign.com/2026/12/15/cloud-house-hides-two-homes-behind-a-facade-of-pink-arches/?utm_source=rss&utm_medium=rss&utm_campaign=cloud-house-hides-two-homes-behind-a-facade-of-pink-arches",
+                "source": "Yanko Design",
+                "published": "2026-12-15T20:25:38.000Z"
               },
               {
-                "title": "Photographer Elizaveta Porodina shoots Longchamp’s arthouse SS27 collection",
-                "url": "https://www.dazeddigital.com/fashion/article/71504/1/photographer-elizaveta-porodina-shoots-longchamp-arthouse-ss27-collection?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photographer-elizaveta-porodina-shoots-longchamp-s-arthouse-ss27-collection",
-                "source": "Dazed",
-                "published": "2026-12-14T14:05:00.000Z"
+                "title": "The Texas Flag in This Tiny House Folds Down Into a Guest Bed",
+                "url": "https://www.yankodesign.com/2026/12/15/the-texas-flag-in-this-tiny-house-folds-down-into-a-guest-bed/?utm_source=rss&utm_medium=rss&utm_campaign=the-texas-flag-in-this-tiny-house-folds-down-into-a-guest-bed",
+                "source": "Yanko Design",
+                "published": "2026-12-16T01:30:51.000Z"
               },
               {
-                "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
-                "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
-                "source": "Hypebeast",
-                "published": "2026-12-14T10:05:26.000Z"
+                "title": "The Film Comment Podcast: J. Hoberman on Gabriel Over the White House",
+                "url": "https://www.filmcomment.com/the-film-comment-podcast-j-hoberman-on-gabriel-over-the-white-house/",
+                "source": "Film Comment",
+                "published": "2026-12-15T19:47:54.000Z"
               },
               {
-                "title": "Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection",
-                "url": "https://www.dezeen.com/2026/12/14/fisher-paykel-minimal-style-fabric-care-collection/",
-                "source": "Dezeen",
-                "published": "2026-12-14T05:00:00.000Z"
+                "title": "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
+                "url": "https://consequence.net/2026/12/gorillaz-house-of-kong-mexico-residency/",
+                "source": "Consequence",
+                "published": "2026-12-15T19:13:46.000Z"
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "internet",
-        "label": "Internet",
-        "insights": [
+          },
           {
-            "trend": "Apple's verzet tegen 'onaangekondigd luisteren'",
-            "summary": "Apple vertraagt Siri Recap en Live Rewind-functies na publieke kritiek dat deze features ongemerkt persoonlijke gesprekken opnamen en analyseerden. Dit markeert een zeldzame terugtrap van AI-feature-momentum wegens privacy-bezorgdheid.",
-            "why_it_matters": "Dit onthult een culturele grens: AI-agentiviteit botst hard op verwachtingen van menselijke controle en toestemming. Merken kunnen niet langer 'stealth-dataing' normaliseren zonder reputatierisico.",
-            "strategic_signal": "Communicatieprofessionals: AI-implementaties zonder expliciete toestemming-narratief zijn nu PR-liabilities. Bouw trust via transparantie over wat je AI verzamelt, niet via feature-verbeteringen.",
+            "trend": "Apple's AI Privacy Resistance as Cultural Symbol",
+            "summary": "Apple vertraagt 'always listening' AI-features na media-scepsis (404 Media-berichtgeving), terwijl CEO John Ternus benadrukt dat Apple's voordeel ligt in 'hardware-software artistry' niet AI-oppermacht. Dit is een directe voortzetting van gisteren (Apple's verzet tegen 'onaangekondigd luisteren').",
+            "why_it_matters": "Dit toont dat privacy en 'menselijkheid' nu competitieve voordelen zijn tegen tech-giganten die puur op AI-capaciteit gokken; Apple positioneert zich als defender van intentionaliteit en consent in een surveillance-tech-wereld.",
+            "strategic_signal": "Merken die high-touch of vertrouwensgebaseerde relaties hebben, kunnen Apple's framing volgen: *niet* meer data/AI, maar minder invasief en meer respectvol design; dit spreekt luid tot audiences die AI-burnout ervaren.",
             "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
               "404 Media",
-              "Ars Technica",
-              "The Verge",
-              "Variety"
+              "Dezeen",
+              "Fast Company",
+              "Yanko Design"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
-                "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
-                "source": "Variety",
-                "published": "2026-12-14T21:30:00.000Z"
+                "title": "The Huawei Pura X Max beat Apple and Samsung to the wide foldable. Now it’s going global",
+                "url": "https://www.yankodesign.com/2026/12/15/the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global/?utm_source=rss&utm_medium=rss&utm_campaign=the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global",
+                "source": "Yanko Design",
+                "published": "2026-12-15T22:30:00.000Z"
               },
               {
-                "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
-                "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+                "title": "Did OpenAI just eat Apple’s lunch?",
+                "url": "https://www.fastcompany.com/91658591/did-openai-just-eat-apples-lunch",
+                "source": "Fast Company",
+                "published": "2026-12-15T21:52:39.000Z"
+              },
+              {
+                "title": "Impact: Apple Delays AI Always Listening Features",
+                "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
                 "source": "404 Media",
-                "published": "2026-12-14T21:28:01.000Z"
+                "published": "2026-12-15T14:47:00.000Z"
               },
               {
-                "title": "Apple’s iOS 27.3 update expands Siri AI",
-                "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-                "source": "The Verge",
-                "published": "2026-12-14T18:32:19.000Z"
-              },
-              {
-                "title": "Apple is delaying Siri Recap and Live Rewind",
-                "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-                "source": "The Verge",
-                "published": "2026-12-14T18:16:12.000Z"
+                "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
+                "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
+                "source": "Dezeen",
+                "published": "2026-12-15T11:00:00.000Z"
               }
             ]
           }
         ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-16T02:04:40.425Z",
+    "megaTrends": [
+      {
+        "trend": "Prestige Crossover: Entertainment Seeks Artistic Legitimacy",
+        "summary": "Pop stars komponeren voor Oscars, Belgische auteurs doorbreken naar globale filmfestivals, en immersieve ervaringen vervangen traditionele kunstexposities. Dit signaleert een algemene shift waar entertainmentindustrie en kunstwereld elkaar ontmoeten en legitimiteit zoeken via elkaars kanalen.",
+        "why_it_matters": "Dit onthult dat culturele hiërarchieën tussen 'hoge kunst' en 'populaire cultuur' oplossen; wat telt is authentieke auteurschap en immersieve ervaring, ongeacht het medium.",
+        "categories": [
+          "music",
+          "film",
+          "lokaal",
+          "art"
+        ],
+        "strength": "sterk"
       }
     ]
   },
