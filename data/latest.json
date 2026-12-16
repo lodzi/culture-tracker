@@ -6,74 +6,23 @@
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-16T02:04:37.664Z",
-    "intro": "4 categorieën · 5 trends · laatste 24u",
+    "generatedAt": "2026-12-16T16:54:19.575Z",
+    "intro": "4 categorieën · 6 trends · laatste 24u",
     "categories": [
-      {
-        "id": "lokaal",
-        "label": "Lokaal",
-        "insights": [
-          {
-            "trend": "Belgian Auteur Cinema Breaks Into Global Prestige Pipeline",
-            "summary": "'Coward' van Lukas Dhont maakt Oscar-shortlist voor beste internationale film, bevestigend dat Belgische artisanale filmmaking (na vorige jaren ook Dardenne-broeders, Delvaux) nu regelmatig in deze prestige-race vertegenwoordigd is. Dit is geen anomalie meer maar patroon.",
-            "why_it_matters": "Dit signaleert dat klein-scale, lokaal-verankerde Europese cinema eindelijk institutioneel erkend wordt op Academy-niveau, niet als 'European arthouse' maar als peer van Amerikaans prestige-cinema.",
-            "strategic_signal": "Belgische culturele organisaties en merken kunnen dit momentum gebruiken: positioneer 'Belgian cinema' als brand-asset voor European prestige content (festivals, streaming partnerships, residencies), niet slechts als lokale trots.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Consequence",
-              "De Tijd Cultuur",
-              "Deadline",
-              "VRT NWS"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Oscars Crafts Shortlists: ‘Digger’ Comeback, ‘Wildwood’ Marks Animated History & ‘Spider-Man: Brand New Day’ Swings Into The Race",
-                "url": "https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/",
-                "source": "Deadline",
-                "published": "2026-12-15T23:10:09.000Z"
-              },
-              {
-                "title": "‘Coward’ van Lukas Dhont op shortlist voor Oscars",
-                "url": "https://www.tijd.be/r/t/1/id/10709605",
-                "source": "De Tijd Cultuur",
-                "published": "2026-12-15T21:34:13.000Z"
-              },
-              {
-                "title": "Nathan Fielder’s You Can See Everything Makes Oscars Documentary Shortlist",
-                "url": "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/",
-                "source": "Consequence",
-                "published": "2026-12-15T20:24:27.000Z"
-              },
-              {
-                "title": "Oorlogsfilm 'Coward' van Lukas Dhont op shortlist van Oscars voor beste buitenlandse film",
-                "url": "https://vrtnws.be/p.43pDpkaVv",
-                "source": "VRT NWS",
-                "published": "2026-12-15T19:37:58.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Pop Stars as Oscar-Bait Composers",
-            "summary": "Charli XCX, Taylor Swift, Damon Albarn en Lady Gaga zitten allemaal op de 2027 Oscars Best Original Song shortlist, een verschuiving waarbij pop-artiesten niet langer 'mainstream-outsiders' zijn maar direct concurreren in prestige-categorieën. Dit volgt de trend van gisteren (Apple's verzet tegen 'onaangekondigd luisteren') en versterkt de erosie van genre-barrières.",
-            "why_it_matters": "Dit betekent dat pop-legitimiteit nu institutioneel erkend is, wat voorheen 'light entertainment' was, is nu kunst-waarde geworden; de Academy volgt culturele verschuiving in plaats van deze te definiëren.",
-            "strategic_signal": "Merken kunnen pop-collaboraties nu rechtstreeks als 'prestige'-moves positioneren; het reputatierisico van 'sell-out' is grotendeels verdwenen als de artist zelf Oscars-niveaus van recognition heeft.",
+            "trend": "Legacy-acts als fragiel totem van culturele continuïteit",
+            "summary": "Sex Pistols annuleren toernee na Steve Jones' hartinfarct; Slipknot's identiteit-swap (Craig Jones vervanger blijft anoniem als 'Samples') toont hoe nostalgie-acts fragiel zijn geworden en banddenheid primair via medische/HR-crisis wordt bepaald. Beide verhalen domineren dezelfde nieuwscyclus (Consequence, NME, Variety).",
+            "why_it_matters": "Legacy-acts verliezen controle over eigen verhaal: hun body's gezondheid wordt publiek eigendom, en vervangingen worden cultureel theater in plaats van musicale ervaring. Dit voorspelt dat 'echte reunions' (originele leden) premium-status krijgen.",
+            "strategic_signal": "Merk-partnerships met legacy-acts moeten exit-strategieën includeren voor gezondheids- en vervangingsscenario's; nostalgia-marketing is nu afhankelijk van fysieke beschikbaarheid van specifieke mensen, niet van catalog.",
             "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
+            "daysActive": 2,
+            "isNew": false,
             "sources": [
-              "Bruzz",
               "Consequence",
-              "Dazed",
-              "IndieWire",
               "NME",
               "Pitchfork News",
               "Variety"
@@ -81,28 +30,28 @@
             "trending": true,
             "articles": [
               {
-                "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
-                "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
+                "title": "Sex Pistols Cancel Concerts After Guitarist Steve Jones Is Rushed to Hospital",
+                "url": "https://variety.com/2026/music/news/sex-pistols-cancel-concerts-steve-jones-rushed-to-hospital-1236976593/",
                 "source": "Variety",
-                "published": "2026-12-15T22:27:47.000Z"
+                "published": "2026-12-16T15:46:12.000Z"
               },
               {
-                "title": "Charli XCX Shortlisted for 2027 Oscars",
-                "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+                "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+                "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
                 "source": "Pitchfork News",
-                "published": "2026-12-15T21:12:08.000Z"
+                "published": "2026-12-16T14:48:05.000Z"
               },
               {
-                "title": "2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Albarn, Charli XCX, Noah Kahan & More",
-                "url": "https://consequence.net/2026/12/2027-oscars-shortlist-song-taylor-swift-damon-albarn/",
+                "title": "Sex Pistols’ Steve Jones Rushed to Hospital Minutes Before Show",
+                "url": "https://consequence.net/2026/12/sex-pistols-steve-jones-rushed-to-hospital/",
                 "source": "Consequence",
-                "published": "2026-12-15T19:29:38.000Z"
+                "published": "2026-12-16T14:32:58.000Z"
               },
               {
-                "title": "Oscars Shortlists 2027 Revealed: International Films, Docs, and Crafts Races Advance",
-                "url": "https://www.indiewire.com/awards/results/oscars-shortlists-2027-revealed-international-docs-1235236566/",
-                "source": "IndieWire",
-                "published": "2026-12-15T19:06:51.000Z"
+                "title": "Sex Pistols feat Frank Carter cancel shows after Steve Jones hospitalised: “I’m gutted for all of us”",
+                "url": "https://www.nme.com/news/music/sex-pistols-frank-carter-cancel-shows-after-steve-jones-hospitalised-3979087",
+                "source": "NME",
+                "published": "2026-12-16T12:39:44.000Z"
               }
             ]
           }
@@ -113,139 +62,232 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Superhero Franchise Fatigue Hits Critical Mass",
-            "summary": "Avengers: Doomsday krijgt massaal negatieve kritieken ondanks Hollywood blockbuster-schaal (premiere in 18.000-seats stadion), met consensus dat de MCU 'rock bottom' heeft bereikt en zelfs fans wensen dat de schurk wint. Dit markeert een keerpunt: het franchise-model kan spectaculair falen ondanks budgetten en castingstar power.",
-            "why_it_matters": "Dit signaleert dat pure franchise-loyaliteit niet langer voldoende is; audiences eisen coherent storytelling en artistieke integriteit, ook in commerciële tentpoles, een fundamentele verschuiving in wat 'mainstream blockbuster' mag zijn.",
-            "strategic_signal": "Merken die superhero-IP licenseren moeten voorzichtig zijn met automatische brand-extensies; het publiek tolereert niet langer 'just because we can' sequels. Focus op storytelling en auteur-visie, niet cast-aggregatie, is de nieuwe voorwaarde.",
+            "trend": "Superhero-franchise fatigue als kritisch roulette",
+            "summary": "Avengers: Doomsday haalt de laagste Rotten Tomatoes-scores van alle MCU-films ooit, met gevestigde media (Consequence, IndieWire, GQ) die unisono 'overstuffed' en 'baffling' noemen. Wall Street-analisten signaleren dat ongewijzigde budgetten en A-lijst talent niet langer garantie bieden voor kwaliteit of publiekswaardering.",
+            "why_it_matters": "Dit markeert het einde van blinde franchise-loyaliteit: tent-pole-films moeten nu narratieve coherentie en artistieke visie rechtvaardigen, niet alleen spectakel, om kritici en investeerders mee te krijgen.",
+            "strategic_signal": "Merk-partnerships met blockbusters moeten voortaan risico-audit doen op critical reception voor deal-signing; reputatie-bleed is reëel (zie Wall Street's publieke kritiek).",
             "trajectory": "piekend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
+              "Adweek",
               "Consequence",
               "Deadline",
-              "GQ",
-              "Hypebeast",
+              "GamesIndustry.biz",
               "IndieWire",
+              "Pitchfork News",
+              "Sneaker News",
               "The Hollywood Reporter",
-              "The Verge",
+              "VRT NWS",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "2027 PDC World Darts Championship",
+                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-16T16:53:51.042Z"
+              },
+              {
+                "title": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run",
+                "url": "https://deadline.com/2026/12/south-park-season-30-2027-episode-count-title-change-back-1237252087/",
+                "source": "Deadline",
+                "published": "2026-12-16T16:34:56.000Z"
+              },
+              {
+                "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
+                "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
+                "source": "Variety",
+                "published": "2026-12-16T16:30:50.000Z"
+              },
+              {
+                "title": "Claire Dix’s ‘Into Thin Air’ & ‘The Last Days Of Rabbit Hayes’ Set For 2027 Dublin International Film Festival",
+                "url": "https://deadline.com/2026/12/into-thin-air-the-last-days-of-rabbit-hayes-dublin-1237252139/",
+                "source": "Deadline",
+                "published": "2026-12-16T16:26:20.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Immersive documentaire via spatial computing",
+            "summary": "CNN en Apple werken samen aan Bill Weir's Arctic-documentaire speciaal voor Vision Pro-headsets, waarin de immersieve ervaring centraal staat in plaats van traditionele broadcast. Dit geeft lange-form journalistiek een native platform buiten tv/streaming.",
+            "why_it_matters": "Documentary wordt een spatial-medium: empathie en place-based storytelling krijgen technologische nieuwe dimensie, wat ook niche-niche-inhoud (klimaat, exploratie) premium-positioning geeft.",
+            "strategic_signal": "Merk-documentaires en branded content-teams moeten nu spatial-first optie overwegen voor emotioneel-intensieve verhalen waar 'presence' centraal staat (bijvoorbeeld duurzaamheid, lokale verhalen).",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Deadline",
+              "Quartz",
+              "The Hollywood Reporter",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Epic",
-                "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-                "source": "Deadline",
-                "published": "2026-12-15T23:00:14.000Z"
-              },
-              {
-                "title": "'Avengers: Doomsday' Tries, and Fails, to Coast on Aura Alone",
-                "url": "https://www.gq.com/story/avengers-doomsday-review",
-                "source": "GQ",
-                "published": "2026-12-15T23:00:00.000Z"
-              },
-              {
-                "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-                "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-                "source": "IndieWire",
-                "published": "2026-12-15T23:00:00.000Z"
-              },
-              {
-                "title": "‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service",
-                "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+                "title": "CNN, Apple Team Up to Put Bill Weir’s Arctic Documentary on Vision Pro Headsets (EXCLUSIVE)",
+                "url": "https://variety.com/2026/tv/news/cnn-apple-vision-pro-bill-weir-arctic-documentary-1236976011/",
                 "source": "Variety",
-                "published": "2026-12-15T23:00:00.000Z"
+                "published": "2026-12-16T16:00:00.000Z"
+              },
+              {
+                "title": "Apple's $250 million settlement nears its Dec. 21 claim deadline after AI ad dispute",
+                "url": "https://qz.com/how-apple-siri-and-apple-intelligence-promises-ended-250-million",
+                "source": "Quartz",
+                "published": "2026-12-16T15:51:17.000Z"
+              },
+              {
+                "title": "Up to $95 per iPhone: what Apple's Siri settlement could pay eligible owners",
+                "url": "https://qz.com/what-iphone-owners-need-to-do-to-claim-the-siri-settlement-by-dec-21",
+                "source": "Quartz",
+                "published": "2026-12-16T15:50:40.000Z"
+              },
+              {
+                "title": "Apple TV’s ‘Stick’ Scores Season 3 Renewal",
+                "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+                "source": "Deadline",
+                "published": "2026-12-16T15:00:00.000Z"
               }
             ]
           }
         ]
       },
       {
-        "id": "art",
-        "label": "Art & Design",
+        "id": "gaming",
+        "label": "Gaming",
         "insights": [
           {
-            "trend": "Immersive Brand Worlds Replace Traditional Exhibitions",
-            "summary": "Gorillaz opent 'House of Kong' immersive experience in Mexico City als twee-maands residency, terwijl Sex Pistols' voormalige flat omgebouwd wordt tot Pistol House recording studio. Beiden transformeren historisch/artistiek erfgoed in participatieve omgevingen in plaats van statische tentoonstellingen. Dit sluit aan bij legacy acts als spontane performance-culture (van 3 dagen geleden).",
-            "why_it_matters": "Dit weerspiegelt een diepere verschuiving: audiences willen brand/artist-universes *ervaren* en eraan *bijdragen*, niet passief consumeren; de grens tussen museum, studio en social-media-activatie vervaagt.",
-            "strategic_signal": "Voor culturele merken: bouw 'huizen' of 'residencies' in plaats van pop-ups; maak permanentie en repetitie mogelijk zodat communities zich kunnen vormen, niet zoekerij naar Instagram-moments.",
+            "trend": "Indie-ontwikkelaars in existentiële crisis, maar kapitaal keert terug",
+            "summary": "1047 Games vermeed sluiting door oorspronkelijke Splitgate-investeerders terug aan tafel te krijgen; tegelijk kiest nWay (Power Rangers multiplayer-specialist) voor shutdown na 15 jaar. Kapitaalverschuiving toont: studios met één IP of onvoldoende diversificatie zijn kwetsbaar, maar seed-investeerders blijven geloven in rescue.",
+            "why_it_matters": "Dit signaleert dat indie-gaming consolidatie verder versnelt: alleen studios met meerdere revenue-streams of sterke backer-relaties overleven; pure-play ontwikkelaars verdwijnen of worden opnieuw gecapitaliseerd.",
+            "strategic_signal": "Publishers en merk-partners moeten dev-team's financiële gezondheid proactief monitoren (Series funding, revenue diversificatie) voordat je mid-project een partner kwijtraakt.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Dazed",
+              "Digiday",
+              "GamesIndustry.biz",
+              "Rock Paper Shotgun",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "How ‘Tangles’ Director Leah Nelson Turned a Years-Long Passion Project About Alzheimer’s Into an Awards Contender",
+                "url": "https://www.hollywoodreporter.com/movies/movie-features/tangles-alzheimer-dark-comedy-animated-awards-contender-1236776939/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-16T16:15:00.000Z"
+              },
+              {
+                "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
+                "url": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+                "source": "Digiday",
+                "published": "2026-12-16T14:28:59.000Z"
+              },
+              {
+                "title": "10 years of Kiko Kostadinov: ‘Chasing acknowledgement is very risky’",
+                "url": "https://www.dazeddigital.com/fashion/article/71544/1/kiko-kostadinov-laura-deanna-fanning-10-year-anniversary-winter-2026-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-years-of-kiko-kostadinov-chasing-acknowledgement-is-very-risky",
+                "source": "Dazed",
+                "published": "2026-12-16T11:54:00.000Z"
+              },
+              {
+                "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
+                "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+                "source": "GamesIndustry.biz",
+                "published": "2026-12-16T11:30:40.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "AI-generated content erodeert vertrouwen in AAA-tuning",
+            "summary": "Crusader Kings 3's director gebruikte AI om merchant-event-trees samen te stellen; speelers reageren met wantrouwen zelfs nadat updates handcrafted-versies terugbrachten. Dezelfde onrust zag je met Apple's Siri-claims; AI-shortcuts worden als moreel compromis gezien, niet als innovatie.",
+            "why_it_matters": "Spelers (en nu ook publiek) maken onderscheid tussen 'AI-assisted' (acceptabel) en 'AI-lazy' (ondergraving van vakmanschap). Dit wordt een kwaliteitssignaalmerk: handcrafted is nu status-marker, niet standaard.",
+            "strategic_signal": "Game-marketing moet voortaan expliciet communiceren welke onderdelen door creatieven zijn gebouwd versus AI-ondersteuning; transparantie voorkomt reputatie-schade die Crusader Kings nu ervaart.",
+            "trajectory": "opkomend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "GamesIndustry.biz",
+              "Rock Paper Shotgun",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Riley Green to Headline NHL Stadium Series Outdoor Game in Texas",
+                "url": "https://www.billboard.com/music/country/riley-green-headline-nhl-stadium-series-outdoor-game-texas-1236407760/",
+                "source": "Billboard",
+                "published": "2026-12-16T16:00:00.000Z"
+              },
+              {
+                "title": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
+                "url": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
+                "source": "Variety",
+                "published": "2026-12-16T16:00:00.000Z"
+              },
+              {
+                "title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
+                "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
+                "source": "GamesIndustry.biz",
+                "published": "2026-12-16T14:40:10.000Z"
+              },
+              {
+                "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+                "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-12-16T13:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Denis Villeneuve's 'Dune: Part Three' als maximalist-tentpole standaard",
+            "summary": "Hans Zimmer's live-performance van 'Desert Chant' op Fallon (Consequence, Variety) viert de Dune-trilogie als totaal-kunstwerk met soundtrack als primair medium. Wikipedia-traffic (#14 trending) bevestigt culturele penetratie buiten filmfandom.",
+            "why_it_matters": "Dit markeert shift van tentpole-als-pure-spectakel naar tentpole-als-auteur-statement: Villeneuve's visie + Zimmer's sonic-design worden samen het cultural moment, niet apart. Film-als-concert-event wordt normaliseerd.",
+            "strategic_signal": "Audio-branding en soundtrack-first campaigns krijgen nu primaire positionering voor sci-fi/prestige-tentpoles; partner-merken kunnen via sonic-integration (niet trailer-placement) maximum cultural resonance halen.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
               "Consequence",
-              "Dazed",
-              "Film Comment",
-              "NME",
-              "Yanko Design"
+              "GamesIndustry.biz",
+              "Quartz",
+              "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Cloud House Hides Two Homes Behind a Facade of Pink Arches",
-                "url": "https://www.yankodesign.com/2026/12/15/cloud-house-hides-two-homes-behind-a-facade-of-pink-arches/?utm_source=rss&utm_medium=rss&utm_campaign=cloud-house-hides-two-homes-behind-a-facade-of-pink-arches",
-                "source": "Yanko Design",
-                "published": "2026-12-15T20:25:38.000Z"
+                "title": "Dune: Part Three",
+                "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-16T16:53:51.042Z"
               },
               {
-                "title": "The Texas Flag in This Tiny House Folds Down Into a Guest Bed",
-                "url": "https://www.yankodesign.com/2026/12/15/the-texas-flag-in-this-tiny-house-folds-down-into-a-guest-bed/?utm_source=rss&utm_medium=rss&utm_campaign=the-texas-flag-in-this-tiny-house-folds-down-into-a-guest-bed",
-                "source": "Yanko Design",
-                "published": "2026-12-16T01:30:51.000Z"
+                "title": "What to do if your bread is part of the Flowers Foods aluminum recall",
+                "url": "https://qz.com/what-to-do-if-your-bread-is-part-of-the-flowers-foods-aluminum-recall",
+                "source": "Quartz",
+                "published": "2026-12-16T16:40:05.000Z"
               },
               {
-                "title": "The Film Comment Podcast: J. Hoberman on Gabriel Over the White House",
-                "url": "https://www.filmcomment.com/the-film-comment-podcast-j-hoberman-on-gabriel-over-the-white-house/",
-                "source": "Film Comment",
-                "published": "2026-12-15T19:47:54.000Z"
+                "title": "Electronic Arts to become part of Savvy Entertainment",
+                "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+                "source": "GamesIndustry.biz",
+                "published": "2026-12-16T16:05:00.000Z"
               },
               {
-                "title": "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
-                "url": "https://consequence.net/2026/12/gorillaz-house-of-kong-mexico-residency/",
+                "title": "Hans Zimmer Leads Epic Performance of “Desert Chant” from Dune: Part Three on Fallon: Watch",
+                "url": "https://consequence.net/2026/12/hans-zimmer-desert-chant-dune-part-three-tonight-show-fallon/",
                 "source": "Consequence",
-                "published": "2026-12-15T19:13:46.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Apple's AI Privacy Resistance as Cultural Symbol",
-            "summary": "Apple vertraagt 'always listening' AI-features na media-scepsis (404 Media-berichtgeving), terwijl CEO John Ternus benadrukt dat Apple's voordeel ligt in 'hardware-software artistry' niet AI-oppermacht. Dit is een directe voortzetting van gisteren (Apple's verzet tegen 'onaangekondigd luisteren').",
-            "why_it_matters": "Dit toont dat privacy en 'menselijkheid' nu competitieve voordelen zijn tegen tech-giganten die puur op AI-capaciteit gokken; Apple positioneert zich als defender van intentionaliteit en consent in een surveillance-tech-wereld.",
-            "strategic_signal": "Merken die high-touch of vertrouwensgebaseerde relaties hebben, kunnen Apple's framing volgen: *niet* meer data/AI, maar minder invasief en meer respectvol design; dit spreekt luid tot audiences die AI-burnout ervaren.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "404 Media",
-              "Dezeen",
-              "Fast Company",
-              "Yanko Design"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "The Huawei Pura X Max beat Apple and Samsung to the wide foldable. Now it’s going global",
-                "url": "https://www.yankodesign.com/2026/12/15/the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global/?utm_source=rss&utm_medium=rss&utm_campaign=the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global",
-                "source": "Yanko Design",
-                "published": "2026-12-15T22:30:00.000Z"
-              },
-              {
-                "title": "Did OpenAI just eat Apple’s lunch?",
-                "url": "https://www.fastcompany.com/91658591/did-openai-just-eat-apples-lunch",
-                "source": "Fast Company",
-                "published": "2026-12-15T21:52:39.000Z"
-              },
-              {
-                "title": "Impact: Apple Delays AI Always Listening Features",
-                "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
-                "source": "404 Media",
-                "published": "2026-12-15T14:47:00.000Z"
-              },
-              {
-                "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
-                "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
-                "source": "Dezeen",
-                "published": "2026-12-15T11:00:00.000Z"
+                "published": "2026-12-16T15:47:49.000Z"
               }
             ]
           }
@@ -254,56 +296,56 @@
     ]
   },
   "crossCategory": {
-    "generatedAt": "2026-12-16T02:04:40.425Z",
+    "generatedAt": "2026-12-16T16:54:22.475Z",
     "megaTrends": [
       {
-        "trend": "Prestige Crossover: Entertainment Seeks Artistic Legitimacy",
-        "summary": "Pop stars komponeren voor Oscars, Belgische auteurs doorbreken naar globale filmfestivals, en immersieve ervaringen vervangen traditionele kunstexposities. Dit signaleert een algemene shift waar entertainmentindustrie en kunstwereld elkaar ontmoeten en legitimiteit zoeken via elkaars kanalen.",
-        "why_it_matters": "Dit onthult dat culturele hiërarchieën tussen 'hoge kunst' en 'populaire cultuur' oplossen; wat telt is authentieke auteurschap en immersieve ervaring, ongeacht het medium.",
+        "trend": "Authenticiteit versus schaal in blockbuster-economie",
+        "summary": "Waar franchises en AAA-productie op schaal faleren (superhero fatigue, AI-eroded trust), winnen legacy-acts en indie-ontwikkelaars aan cultureel gewicht door echtheid. Villeneuve's maximalistisch 'Dune' slaagt juist omdat het zich tegen algoritme-gefaciliteerde productie verzet.",
+        "why_it_matters": "Dit signaleert een fundamentele publieke weerstand tegen onpersoonlijke, gegenereerde content en een honger naar vakmanschap met intentie.",
         "categories": [
           "music",
+          "gaming",
           "film",
-          "lokaal",
-          "art"
+          "trends"
         ],
         "strength": "sterk"
       }
     ]
   },
   "weeklyBrandSignals": {
-    "generatedAt": "2026-12-10T11:44:36.000Z",
+    "generatedAt": "2026-12-16T16:56:13.652Z",
     "weeklyBrandSignals": [
       {
-        "trend": "Film fans' diaries become media assets",
-        "category": "internet",
-        "what_is_happening": "The New York Times is buying Letterboxd, the film-logging app with a reported 30 million users, for $330 million, with the deal expected to close in early 2027, Aftermath and The Verge report. Founder Matthew Buchanan says it will stay free to use with subscription options and run as a standalone product, alongside Times brands such as Wirecutter, The Athletic and Wordle.",
-        "why_it_matters_for_brands": "Communities built on personal taste and reviews are now valued like media brands, so the places where fans log and rate things deserve as much attention as reach.",
+        "trend": "Legacy Acts as Fragile Cultural Totems",
+        "category": "music",
+        "what_is_happening": "The Sex Pistols have cancelled their tour following Steve Jones's heart attack, while Slipknot's anonymous replacement member 'Samples' has turned a personnel crisis into a kind of cultural theatre. Both stories dominated the same news cycle simultaneously, exposing how the health and continuity of ageing artists have become public property rather than private matters.",
+        "why_it_matters_for_brands": "Brands partnering with legacy acts or heritage properties must now factor in physical and institutional fragility as a genuine strategic risk, not an afterthought.",
         "what_brands_can_do": [
-          "Map the taste platforms your audience uses, from Letterboxd to Goodreads, and track how they talk about your category there.",
-          "Build lists, reviews or curated collections on those platforms in your brand's own voice instead of buying banner space next to them.",
-          "Read fan reviews monthly as a research source for the language people use about quality and taste."
+          "Audit all legacy talent partnerships for succession and contingency plans before signing or renewing contracts.",
+          "Position original-lineup or founding-era associations as premium, scarcity-driven signals rather than standard sponsorship inventory.",
+          "Design campaigns around the catalogue or cultural legacy itself, reducing dependency on any single member's presence or availability."
         ]
       },
       {
-        "trend": "Analogue becomes the premium proof",
+        "trend": "Handcrafted Quality as Competitive Signal",
+        "category": "gaming",
+        "what_is_happening": "Crusader Kings 3's director used AI tools to generate in-game event content, triggering player backlash even after handcrafted replacements were released. Separately, studio closures and rescue recapitalisations are accelerating across the indie sector, with only those holding strong backer relationships or multiple revenue streams surviving.",
+        "why_it_matters_for_brands": "Audiences across categories are actively distinguishing between assisted craft and lazy automation, meaning visible human effort is becoming a trust signal brands can no longer afford to neglect.",
+        "what_brands_can_do": [
+          "Make craft and human authorship visible in production credits, behind-the-scenes content and packaging where AI tools were deliberately not used.",
+          "Develop tiered content strategies where AI handles logistics and distribution while human specialists lead all creative output facing the public.",
+          "Partner with studios or creators who can demonstrate independent, handcrafted output as a proof point for quality-conscious audiences."
+        ]
+      },
+      {
+        "trend": "Scale Without Vision Loses Audiences",
         "category": "trends",
-        "what_is_happening": "IndieWire reports that sound designer Ren Klyce gave 'Cliff Booth' an old-school, analogue sound to bring the 1970s back to life, while Ars Technica covers Kodak reviving microfilm production as a backup with a 500-year shelf life. The Verge highlights Analogue's new DAC that puts the Game Boy on a CRT, and WWD covers the Levi Strauss Museum's 'A Life in Denim' with Long John's Wouter Munnichs.",
-        "why_it_matters_for_brands": "When anything can be generated, a visible physical process becomes the easiest way to prove a product was made with intent.",
+        "what_is_happening": "Avengers: Doomsday has received the lowest critical scores in MCU history, with established media outlets converging on terms like 'overstuffed' and 'baffling', while Dune's Villeneuve model, combining directorial coherence with Zimmer's live sonic experience, is gaining traction as a counter-example. The pattern holds across music, gaming and film: productions built on scale and IP alone are losing ground to those built around a clear, singular point of view.",
+        "why_it_matters_for_brands": "Volume and spectacle no longer compensate for the absence of coherent vision, and brands that prioritise reach over intentionality risk the same critical and commercial erosion now visible in blockbuster cinema.",
         "what_brands_can_do": [
-          "Show the physical steps behind one hero product, filmed in the workshop or studio, rather than finished renders.",
-          "Partner with an archive, museum or repair specialist to give your heritage a public, hands-on setting.",
-          "Offer an analogue edition, such as print, vinyl or film, of a digital product for your most loyal customers."
-        ]
-      },
-      {
-        "trend": "Ralph Lauren runs like a studio",
-        "category": "fashion",
-        "what_is_happening": "In Fast Company, chief branding and innovation officer David Lauren says Ralph Lauren is \"not really a fashion company\": every year it is \"creating movies\", with stores built \"like stage sets\". Its PoloFest in Tokyo drew more than 10,000 vintage collectors, and Maggie Rogers went from wearing her mother's vintage Ralph Lauren to buying Polo Women's.",
-        "why_it_matters_for_brands": "When a brand treats every store, campaign and season as a production, its fans start collecting the story as well as the clothes.",
-        "what_brands_can_do": [
-          "Design one store or pop-up as a stage set with a clear story, and change the scene each season.",
-          "Host a gathering for collectors of your older products, and let their archive pieces take centre stage.",
-          "Keep seasonal codes familiar yet new, so customers recognise the brand moment but still find something fresh each year."
+          "Reduce the number of simultaneous campaign activations and concentrate creative resources on fewer, more coherent brand expressions.",
+          "Identify one or two creative voices internally or externally who can provide consistent artistic direction across all major outputs.",
+          "Treat live or experiential extensions of a campaign, such as events or performances, as core to the proposition rather than optional add-ons."
         ]
       }
     ]
