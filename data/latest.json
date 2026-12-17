@@ -1,84 +1,35 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-16T16:54:19.575Z",
-    "intro": "4 categorieën · 6 trends · laatste 24u",
+    "generatedAt": "2026-12-17T12:41:14.288Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
     "categories": [
-      {
-        "id": "music",
-        "label": "Muziek",
-        "insights": [
-          {
-            "trend": "Legacy-acts als fragiel totem van culturele continuïteit",
-            "summary": "Sex Pistols annuleren toernee na Steve Jones' hartinfarct; Slipknot's identiteit-swap (Craig Jones vervanger blijft anoniem als 'Samples') toont hoe nostalgie-acts fragiel zijn geworden en banddenheid primair via medische/HR-crisis wordt bepaald. Beide verhalen domineren dezelfde nieuwscyclus (Consequence, NME, Variety).",
-            "why_it_matters": "Legacy-acts verliezen controle over eigen verhaal: hun body's gezondheid wordt publiek eigendom, en vervangingen worden cultureel theater in plaats van musicale ervaring. Dit voorspelt dat 'echte reunions' (originele leden) premium-status krijgen.",
-            "strategic_signal": "Merk-partnerships met legacy-acts moeten exit-strategieën includeren voor gezondheids- en vervangingsscenario's; nostalgia-marketing is nu afhankelijk van fysieke beschikbaarheid van specifieke mensen, niet van catalog.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Consequence",
-              "NME",
-              "Pitchfork News",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Sex Pistols Cancel Concerts After Guitarist Steve Jones Is Rushed to Hospital",
-                "url": "https://variety.com/2026/music/news/sex-pistols-cancel-concerts-steve-jones-rushed-to-hospital-1236976593/",
-                "source": "Variety",
-                "published": "2026-12-16T15:46:12.000Z"
-              },
-              {
-                "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
-                "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-                "source": "Pitchfork News",
-                "published": "2026-12-16T14:48:05.000Z"
-              },
-              {
-                "title": "Sex Pistols’ Steve Jones Rushed to Hospital Minutes Before Show",
-                "url": "https://consequence.net/2026/12/sex-pistols-steve-jones-rushed-to-hospital/",
-                "source": "Consequence",
-                "published": "2026-12-16T14:32:58.000Z"
-              },
-              {
-                "title": "Sex Pistols feat Frank Carter cancel shows after Steve Jones hospitalised: “I’m gutted for all of us”",
-                "url": "https://www.nme.com/news/music/sex-pistols-frank-carter-cancel-shows-after-steve-jones-hospitalised-3979087",
-                "source": "NME",
-                "published": "2026-12-16T12:39:44.000Z"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "film",
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Superhero-franchise fatigue als kritisch roulette",
-            "summary": "Avengers: Doomsday haalt de laagste Rotten Tomatoes-scores van alle MCU-films ooit, met gevestigde media (Consequence, IndieWire, GQ) die unisono 'overstuffed' en 'baffling' noemen. Wall Street-analisten signaleren dat ongewijzigde budgetten en A-lijst talent niet langer garantie bieden voor kwaliteit of publiekswaardering.",
-            "why_it_matters": "Dit markeert het einde van blinde franchise-loyaliteit: tent-pole-films moeten nu narratieve coherentie en artistieke visie rechtvaardigen, niet alleen spectakel, om kritici en investeerders mee te krijgen.",
-            "strategic_signal": "Merk-partnerships met blockbusters moeten voortaan risico-audit doen op critical reception voor deal-signing; reputatie-bleed is reëel (zie Wall Street's publieke kritiek).",
+            "trend": "Denis Villeneuve als maximalist-tentpole architect",
+            "summary": "Dune: Part Three domineert filmdiscours als standaard voor ambitieuze blockbuster-cinema; Hans Zimmer's soundtrack en Zendaya's rol versterken dit als cultuurteken. De film wordt beschouwd als artistiek kader voor toekomstige tentpoles.",
+            "why_it_matters": "Dit signaleert dat filmische ambitie (niet franchise-veiligheid) opnieuw prestige oplevert in Hollywood; auteurs krijgen ruimte terug in blockbuster-ruimte.",
+            "strategic_signal": "Merken kunnen zich positioneren rond 'artistic vision in scale'. Dit resonateert sterker dan pure spectacle-marketing de komende maanden.",
             "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
+            "daysActive": 2,
+            "isNew": false,
             "sources": [
-              "Adweek",
-              "Consequence",
-              "Deadline",
+              "Billboard",
+              "Bruzz",
               "GamesIndustry.biz",
               "IndieWire",
               "Pitchfork News",
+              "Quartz",
               "Sneaker News",
               "The Hollywood Reporter",
-              "VRT NWS",
               "Variety",
               "Wikipedia Trending EN"
             ],
@@ -88,158 +39,68 @@
                 "title": "2027 PDC World Darts Championship",
                 "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-16T16:53:51.042Z"
+                "published": "2026-12-17T12:40:50.590Z"
               },
               {
-                "title": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run",
-                "url": "https://deadline.com/2026/12/south-park-season-30-2027-episode-count-title-change-back-1237252087/",
-                "source": "Deadline",
-                "published": "2026-12-16T16:34:56.000Z"
+                "title": "Anthropic cofounder tells everyone to rest up: 2027 will feel 10 times harder",
+                "url": "https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726",
+                "source": "Quartz",
+                "published": "2026-12-17T12:20:20.000Z"
               },
               {
-                "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
-                "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
+                "title": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
+                "url": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
                 "source": "Variety",
-                "published": "2026-12-16T16:30:50.000Z"
+                "published": "2026-12-17T11:12:04.000Z"
               },
               {
-                "title": "Claire Dix’s ‘Into Thin Air’ & ‘The Last Days Of Rabbit Hayes’ Set For 2027 Dublin International Film Festival",
-                "url": "https://deadline.com/2026/12/into-thin-air-the-last-days-of-rabbit-hayes-dublin-1237252139/",
-                "source": "Deadline",
-                "published": "2026-12-16T16:26:20.000Z"
+                "title": "‘Woman Unknown,’ ‘Coward’ Actors Among 2027 European Shooting Stars",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-17T10:59:46.000Z"
               }
             ]
           },
           {
-            "trend": "Immersive documentaire via spatial computing",
-            "summary": "CNN en Apple werken samen aan Bill Weir's Arctic-documentaire speciaal voor Vision Pro-headsets, waarin de immersieve ervaring centraal staat in plaats van traditionele broadcast. Dit geeft lange-form journalistiek een native platform buiten tv/streaming.",
-            "why_it_matters": "Documentary wordt een spatial-medium: empathie en place-based storytelling krijgen technologische nieuwe dimensie, wat ook niche-niche-inhoud (klimaat, exploratie) premium-positioning geeft.",
-            "strategic_signal": "Merk-documentaires en branded content-teams moeten nu spatial-first optie overwegen voor emotioneel-intensieve verhalen waar 'presence' centraal staat (bijvoorbeeld duurzaamheid, lokale verhalen).",
+            "trend": "Christopher Nolan als kritieker-favoriet van het moment",
+            "summary": "'The Odyssey' leidt de London Critics' Circle Film Awards nominaties; Nolan werkt actief met Britse filminstituten (BFI Q&A). Dit markeert een terugkeer van auteur-gerichte prestigefilm.",
+            "why_it_matters": "Kritische legitimiteit verschuift terug naar cinematic ambition; dit voorspelt dat prestige-marketing meer gewicht krijgt dan influencer-driven campaigns.",
+            "strategic_signal": "Voor culturele organisaties: positioneer 'authorial cinema' als antidotum tegen franchise-saturation. Dit spreekt nu aan bij pers en audiences.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
+              "Dazed",
               "Deadline",
-              "Quartz",
+              "IndieWire",
               "The Hollywood Reporter",
               "Variety"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "CNN, Apple Team Up to Put Bill Weir’s Arctic Documentary on Vision Pro Headsets (EXCLUSIVE)",
-                "url": "https://variety.com/2026/tv/news/cnn-apple-vision-pro-bill-weir-arctic-documentary-1236976011/",
+                "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+                "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
                 "source": "Variety",
-                "published": "2026-12-16T16:00:00.000Z"
+                "published": "2026-12-17T12:00:00.000Z"
               },
               {
-                "title": "Apple's $250 million settlement nears its Dec. 21 claim deadline after AI ad dispute",
-                "url": "https://qz.com/how-apple-siri-and-apple-intelligence-promises-ended-250-million",
-                "source": "Quartz",
-                "published": "2026-12-16T15:51:17.000Z"
-              },
-              {
-                "title": "Up to $95 per iPhone: what Apple's Siri settlement could pay eligible owners",
-                "url": "https://qz.com/what-iphone-owners-need-to-do-to-claim-the-siri-settlement-by-dec-21",
-                "source": "Quartz",
-                "published": "2026-12-16T15:50:40.000Z"
-              },
-              {
-                "title": "Apple TV’s ‘Stick’ Scores Season 3 Renewal",
-                "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-                "source": "Deadline",
-                "published": "2026-12-16T15:00:00.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "gaming",
-        "label": "Gaming",
-        "insights": [
-          {
-            "trend": "Indie-ontwikkelaars in existentiële crisis, maar kapitaal keert terug",
-            "summary": "1047 Games vermeed sluiting door oorspronkelijke Splitgate-investeerders terug aan tafel te krijgen; tegelijk kiest nWay (Power Rangers multiplayer-specialist) voor shutdown na 15 jaar. Kapitaalverschuiving toont: studios met één IP of onvoldoende diversificatie zijn kwetsbaar, maar seed-investeerders blijven geloven in rescue.",
-            "why_it_matters": "Dit signaleert dat indie-gaming consolidatie verder versnelt: alleen studios met meerdere revenue-streams of sterke backer-relaties overleven; pure-play ontwikkelaars verdwijnen of worden opnieuw gecapitaliseerd.",
-            "strategic_signal": "Publishers en merk-partners moeten dev-team's financiële gezondheid proactief monitoren (Series funding, revenue diversificatie) voordat je mid-project een partner kwijtraakt.",
-            "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Dazed",
-              "Digiday",
-              "GamesIndustry.biz",
-              "Rock Paper Shotgun",
-              "The Hollywood Reporter"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "How ‘Tangles’ Director Leah Nelson Turned a Years-Long Passion Project About Alzheimer’s Into an Awards Contender",
-                "url": "https://www.hollywoodreporter.com/movies/movie-features/tangles-alzheimer-dark-comedy-animated-awards-contender-1236776939/",
+                "title": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
                 "source": "The Hollywood Reporter",
-                "published": "2026-12-16T16:15:00.000Z"
+                "published": "2026-12-17T12:00:00.000Z"
               },
               {
-                "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
-                "url": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-                "source": "Digiday",
-                "published": "2026-12-16T14:28:59.000Z"
+                "title": "‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List",
+                "url": "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
+                "source": "Deadline",
+                "published": "2026-12-17T12:00:00.000Z"
               },
               {
-                "title": "10 years of Kiko Kostadinov: ‘Chasing acknowledgement is very risky’",
-                "url": "https://www.dazeddigital.com/fashion/article/71544/1/kiko-kostadinov-laura-deanna-fanning-10-year-anniversary-winter-2026-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-years-of-kiko-kostadinov-chasing-acknowledgement-is-very-risky",
-                "source": "Dazed",
-                "published": "2026-12-16T11:54:00.000Z"
-              },
-              {
-                "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
-                "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
-                "source": "GamesIndustry.biz",
-                "published": "2026-12-16T11:30:40.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "AI-generated content erodeert vertrouwen in AAA-tuning",
-            "summary": "Crusader Kings 3's director gebruikte AI om merchant-event-trees samen te stellen; speelers reageren met wantrouwen zelfs nadat updates handcrafted-versies terugbrachten. Dezelfde onrust zag je met Apple's Siri-claims; AI-shortcuts worden als moreel compromis gezien, niet als innovatie.",
-            "why_it_matters": "Spelers (en nu ook publiek) maken onderscheid tussen 'AI-assisted' (acceptabel) en 'AI-lazy' (ondergraving van vakmanschap). Dit wordt een kwaliteitssignaalmerk: handcrafted is nu status-marker, niet standaard.",
-            "strategic_signal": "Game-marketing moet voortaan expliciet communiceren welke onderdelen door creatieven zijn gebouwd versus AI-ondersteuning; transparantie voorkomt reputatie-schade die Crusader Kings nu ervaart.",
-            "trajectory": "opkomend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Billboard",
-              "GamesIndustry.biz",
-              "Rock Paper Shotgun",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Riley Green to Headline NHL Stadium Series Outdoor Game in Texas",
-                "url": "https://www.billboard.com/music/country/riley-green-headline-nhl-stadium-series-outdoor-game-texas-1236407760/",
-                "source": "Billboard",
-                "published": "2026-12-16T16:00:00.000Z"
-              },
-              {
-                "title": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
-                "url": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
-                "source": "Variety",
-                "published": "2026-12-16T16:00:00.000Z"
-              },
-              {
-                "title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
-                "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
-                "source": "GamesIndustry.biz",
-                "published": "2026-12-16T14:40:10.000Z"
-              },
-              {
-                "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
-                "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
-                "source": "Rock Paper Shotgun",
-                "published": "2026-12-16T13:00:00.000Z"
+                "title": "Christopher Nolan Talks British Film & His Relationship With The Local Industry At BFI Q&A",
+                "url": "https://deadline.com/2026/12/christopher-nolan-british-film-bfi-richard-curtis-1237252970/",
+                "source": "Deadline",
+                "published": "2026-12-17T09:13:41.000Z"
               }
             ]
           }
@@ -250,65 +111,48 @@
         "label": "Trends",
         "insights": [
           {
-            "trend": "Denis Villeneuve's 'Dune: Part Three' als maximalist-tentpole standaard",
-            "summary": "Hans Zimmer's live-performance van 'Desert Chant' op Fallon (Consequence, Variety) viert de Dune-trilogie als totaal-kunstwerk met soundtrack als primair medium. Wikipedia-traffic (#14 trending) bevestigt culturele penetratie buiten filmfandom.",
-            "why_it_matters": "Dit markeert shift van tentpole-als-pure-spectakel naar tentpole-als-auteur-statement: Villeneuve's visie + Zimmer's sonic-design worden samen het cultural moment, niet apart. Film-als-concert-event wordt normaliseerd.",
-            "strategic_signal": "Audio-branding en soundtrack-first campaigns krijgen nu primaire positionering voor sci-fi/prestige-tentpoles; partner-merken kunnen via sonic-integration (niet trailer-placement) maximum cultural resonance halen.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
+            "trend": "Superhero-franchise fatigue als kritische breekpunt",
+            "summary": "'Avengers: Doomsday' ontvangt laagste Marvel-reviews tot nu toe; Russo Brothers verdedigen 'risico' als artistieke keuze. Kritische consensus stelt dat superhero-formule repetitief en vermoeid is geworden.",
+            "why_it_matters": "Dit markeert einde van post-Infinity War-kredibiliteit; franchises moeten nu 'risicovolle' narratieven rechtvaardigen om prestige terug te winnen. Generieke spectacle volstaat niet meer.",
+            "strategic_signal": "Voor merken die superhero-IP gebruiken: frame campagnes rond 'subversie' en 'authorial risk' in plaats van traditionele spectacle-narratieven. Kritiek en publiek reageren hier op.",
+            "trajectory": "afbouwend",
+            "daysActive": 3,
+            "isNew": false,
             "sources": [
-              "Consequence",
-              "GamesIndustry.biz",
-              "Quartz",
+              "IndieWire",
+              "NME",
+              "The Verge",
               "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Dune: Part Three",
-                "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+                "title": "Avengers: Doomsday",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-16T16:53:51.042Z"
+                "published": "2026-12-17T12:40:50.590Z"
               },
               {
-                "title": "What to do if your bread is part of the Flowers Foods aluminum recall",
-                "url": "https://qz.com/what-to-do-if-your-bread-is-part-of-the-flowers-foods-aluminum-recall",
-                "source": "Quartz",
-                "published": "2026-12-16T16:40:05.000Z"
+                "title": "Avengers: Secret Wars",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-17T12:40:50.590Z"
               },
               {
-                "title": "Electronic Arts to become part of Savvy Entertainment",
-                "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-                "source": "GamesIndustry.biz",
-                "published": "2026-12-16T16:05:00.000Z"
+                "title": "Russo Brothers respond to ‘Avengers: Doomsday’ backlash: “We didn’t come back for safe”",
+                "url": "https://www.nme.com/news/film/russo-brothers-avengers-doomsday-backlash-secret-wars-3979156",
+                "source": "NME",
+                "published": "2026-12-17T10:02:54.000Z"
               },
               {
-                "title": "Hans Zimmer Leads Epic Performance of “Desert Chant” from Dune: Part Three on Fallon: Watch",
-                "url": "https://consequence.net/2026/12/hans-zimmer-desert-chant-dune-part-three-tonight-show-fallon/",
-                "source": "Consequence",
-                "published": "2026-12-16T15:47:49.000Z"
+                "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+                "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+                "source": "The Verge",
+                "published": "2026-12-16T19:45:40.000Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-16T16:54:22.475Z",
-    "megaTrends": [
-      {
-        "trend": "Authenticiteit versus schaal in blockbuster-economie",
-        "summary": "Waar franchises en AAA-productie op schaal faleren (superhero fatigue, AI-eroded trust), winnen legacy-acts en indie-ontwikkelaars aan cultureel gewicht door echtheid. Villeneuve's maximalistisch 'Dune' slaagt juist omdat het zich tegen algoritme-gefaciliteerde productie verzet.",
-        "why_it_matters": "Dit signaleert een fundamentele publieke weerstand tegen onpersoonlijke, gegenereerde content en een honger naar vakmanschap met intentie.",
-        "categories": [
-          "music",
-          "gaming",
-          "film",
-          "trends"
-        ],
-        "strength": "sterk"
       }
     ]
   },

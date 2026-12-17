@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-17",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-17T12:41:14.288Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Denis Villeneuve als maximalist-tentpole architect",
+            "summary": "Dune: Part Three domineert filmdiscours als standaard voor ambitieuze blockbuster-cinema; Hans Zimmer's soundtrack en Zendaya's rol versterken dit als cultuurteken. De film wordt beschouwd als artistiek kader voor toekomstige tentpoles.",
+            "why_it_matters": "Dit signaleert dat filmische ambitie (niet franchise-veiligheid) opnieuw prestige oplevert in Hollywood; auteurs krijgen ruimte terug in blockbuster-ruimte.",
+            "strategic_signal": "Merken kunnen zich positioneren rond 'artistic vision in scale'. Dit resonateert sterker dan pure spectacle-marketing de komende maanden.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Bruzz",
+              "GamesIndustry.biz",
+              "IndieWire",
+              "Pitchfork News",
+              "Quartz",
+              "Sneaker News",
+              "The Hollywood Reporter",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "2027 PDC World Darts Championship",
+                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-17T12:40:50.590Z"
+              },
+              {
+                "title": "Anthropic cofounder tells everyone to rest up: 2027 will feel 10 times harder",
+                "url": "https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726",
+                "source": "Quartz",
+                "published": "2026-12-17T12:20:20.000Z"
+              },
+              {
+                "title": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
+                "url": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
+                "source": "Variety",
+                "published": "2026-12-17T11:12:04.000Z"
+              },
+              {
+                "title": "‘Woman Unknown,’ ‘Coward’ Actors Among 2027 European Shooting Stars",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-17T10:59:46.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Christopher Nolan als kritieker-favoriet van het moment",
+            "summary": "'The Odyssey' leidt de London Critics' Circle Film Awards nominaties; Nolan werkt actief met Britse filminstituten (BFI Q&A). Dit markeert een terugkeer van auteur-gerichte prestigefilm.",
+            "why_it_matters": "Kritische legitimiteit verschuift terug naar cinematic ambition; dit voorspelt dat prestige-marketing meer gewicht krijgt dan influencer-driven campaigns.",
+            "strategic_signal": "Voor culturele organisaties: positioneer 'authorial cinema' als antidotum tegen franchise-saturation. Dit spreekt nu aan bij pers en audiences.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Dazed",
+              "Deadline",
+              "IndieWire",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+                "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+                "source": "Variety",
+                "published": "2026-12-17T12:00:00.000Z"
+              },
+              {
+                "title": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-17T12:00:00.000Z"
+              },
+              {
+                "title": "‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List",
+                "url": "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
+                "source": "Deadline",
+                "published": "2026-12-17T12:00:00.000Z"
+              },
+              {
+                "title": "Christopher Nolan Talks British Film & His Relationship With The Local Industry At BFI Q&A",
+                "url": "https://deadline.com/2026/12/christopher-nolan-british-film-bfi-richard-curtis-1237252970/",
+                "source": "Deadline",
+                "published": "2026-12-17T09:13:41.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Superhero-franchise fatigue als kritische breekpunt",
+            "summary": "'Avengers: Doomsday' ontvangt laagste Marvel-reviews tot nu toe; Russo Brothers verdedigen 'risico' als artistieke keuze. Kritische consensus stelt dat superhero-formule repetitief en vermoeid is geworden.",
+            "why_it_matters": "Dit markeert einde van post-Infinity War-kredibiliteit; franchises moeten nu 'risicovolle' narratieven rechtvaardigen om prestige terug te winnen. Generieke spectacle volstaat niet meer.",
+            "strategic_signal": "Voor merken die superhero-IP gebruiken: frame campagnes rond 'subversie' en 'authorial risk' in plaats van traditionele spectacle-narratieven. Kritiek en publiek reageren hier op.",
+            "trajectory": "afbouwend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "IndieWire",
+              "NME",
+              "The Verge",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Avengers: Doomsday",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-17T12:40:50.590Z"
+              },
+              {
+                "title": "Avengers: Secret Wars",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-17T12:40:50.590Z"
+              },
+              {
+                "title": "Russo Brothers respond to ‘Avengers: Doomsday’ backlash: “We didn’t come back for safe”",
+                "url": "https://www.nme.com/news/film/russo-brothers-avengers-doomsday-backlash-secret-wars-3979156",
+                "source": "NME",
+                "published": "2026-12-17T10:02:54.000Z"
+              },
+              {
+                "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+                "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+                "source": "The Verge",
+                "published": "2026-12-16T19:45:40.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-17T10:38:08.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Modders written into the credits",
+        "category": "gaming",
+        "what_is_happening": "CD Projekt Red's Cyberpunk 2077 patch 2.51 adds 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X, as reported by PC Gamer and Eurogamer. The same patch added more than 70 new mods to the game's cross-platform mod support.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
+        "what_brands_can_do": [
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
+        ]
+      },
+      {
+        "trend": "Medieval folklore meets modern design",
+        "category": "art",
+        "what_is_happening": "Milan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are using myth and craft to make the physical cost of AI visible, a lens brands can borrow to talk about their own technology honestly.",
+        "what_brands_can_do": [
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Palace and The North Face Purple Label release their third joint collection, a nine-piece line called \"The City with Purple Wind, Again\", on 19 December, only in Japan, through selected Palace, nanamica and The North Face stores and Dover Street Market Ginza. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
+        ]
+      }
+    ]
+  }
+}
