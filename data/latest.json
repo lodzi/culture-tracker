@@ -157,12 +157,12 @@
     ]
   },
   "weeklyBrandSignals": {
-    "generatedAt": "2026-12-17T10:38:08.000Z",
+    "generatedAt": "2026-12-17T15:48:36.000Z",
     "weeklyBrandSignals": [
       {
         "trend": "Modders written into the credits",
         "category": "gaming",
-        "what_is_happening": "CD Projekt Red's Cyberpunk 2077 patch 2.51 adds 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X, as reported by PC Gamer and Eurogamer. The same patch added more than 70 new mods to the game's cross-platform mod support.",
+        "what_is_happening": "Fellow gamers: remember Cyberpunk 2077's release? We sure do. There were a lot of bugs at first. A bunch of NPCs flying hundreds of metres into the sky after talking to them, the main character losing all of his/her clothes for no apparent reason and then showing up in the cutscene sack first. This is not a joke. This really happened.\n\nIn the past few years, those bugs and glitches got taken care of, and while the developers were busy fixing the game, the modding community was busy making it their own. CD Projekt Red, the game's developer, has now added 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X.\n\nAnd let's be real, that's a pretty big deal. Think about it: ten years ago, telling someone you were a video game modder probably conjured up a societal image of a guy with a somewhat impressive neckbeard, living in his parents' basement and named xX_Darklord420_Xx.\n\nNo shade, but that's not exactly the most glamorous reputation.\n\nBut times have changed. Modding has become a massive part of gaming culture, from communities who create tiny game improvements to communities who overhaul the entire product. They truly extend the lifespan of games, keep gamers engaged and sometimes even fix things developers haven't managed to do, or are not bothered to try.\n\nSeeing a major studio actually acknowledge these people in its official credits is pretty damn cool. CD Projekt Red is recognising the people who help make its games bigger, better and more alive. And that's something worth celebrating.",
         "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
         "what_brands_can_do": [
           "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
@@ -173,8 +173,8 @@
       {
         "trend": "Medieval folklore meets modern design",
         "category": "art",
-        "what_is_happening": "Milan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
-        "why_it_matters_for_brands": "Designers are using myth and craft to make the physical cost of AI visible, a lens brands can borrow to talk about their own technology honestly.",
+        "what_is_happening": "It's time we talk about the elephant in the room. And we're not talking about the scary rise of AI and the fact that we have pretty much entered the singularity. No. We're talking about medieval folklore! But without the diseases and relatively short lifespan.\n\nMilan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. Yes, that is a real sentence. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are turning to myth and craftsmanship to expose the physical impact of AI, offering brands a more honest way to talk about the technology they use.",
         "what_brands_can_do": [
           "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
           "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
@@ -184,7 +184,7 @@
       {
         "trend": "One-country drops build global desire",
         "category": "fashion",
-        "what_is_happening": "Palace and The North Face Purple Label release their third joint collection, a nine-piece line called \"The City with Purple Wind, Again\", on 19 December, only in Japan, through selected Palace, nanamica and The North Face stores and Dover Street Market Ginza. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.",
+        "what_is_happening": "Let's talk about the wonderful world of streetwear. Many brands still prefer to focus on limited pieces. And with the newest Palace and The North Face Purple Label collab (their third joint collection), it got even more limited. Their nine-piece limited line called \"The City with Purple Wind, Again\", releasing on the 19th of December, will only be available in select stores in Japan. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.\n\nThe game has changed! And when it comes to street- and sneakerwear, it already has for a while. Apparently, being able to buy something is no longer a requirement for wanting it. Because nothing says \"must-have\" quite like being geographically excluded from purchasing it. If you thought getting your hands on a limited drop was difficult, you should try being on the wrong continent. And even if you manage to make it to the right store, in the right country, on the right continent, better make sure you are in line five days before its release. Because that's the only way you'd be able to get your hands on it. Scarcity works! (Just not with my money. It's scarce and not at all working out for me.)",
         "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
         "what_brands_can_do": [
           "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
@@ -192,6 +192,7 @@
           "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
         ]
       }
-    ]
+    ],
+    "intro": "New week alert! And you already know what that means. More work, more bills, more coffee, less sleep and the ever-growing pile of things we promised ourselves we'd get done in the week prior. Classic. Might as well brighten the week with some quality trend insights. Thank us later! (We accept verbal compliments as well as cash payments and a pat on the back.)"
   }
 }

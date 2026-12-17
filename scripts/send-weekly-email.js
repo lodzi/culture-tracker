@@ -255,6 +255,10 @@ function buildHTML(brief) {
   const signals    = (brief.weeklyBrandSignals && Array.isArray(brief.weeklyBrandSignals.weeklyBrandSignals))
     ? brief.weeklyBrandSignals.weeklyBrandSignals : [];
   const week       = weekLabel();
+  // Optionele intro per editie (weeklyBrandSignals.intro); anders de standaardzin.
+  const DEFAULT_INTRO = "Three trends from different cultural domains, each with concrete actions for marketers and brand builders.";
+  const introText  = (brief.weeklyBrandSignals && typeof brief.weeklyBrandSignals.intro === "string" && brief.weeklyBrandSignals.intro.trim())
+    ? brief.weeklyBrandSignals.intro.trim() : DEFAULT_INTRO;
   const brand      = branding.brandName || "Zeitfeed Weekly";
   const logoUrl    = branding.logoUrl || "";
   const defiantUrl = branding.footerLinkUrl || "https://www.thisisdefiant.com";
@@ -292,7 +296,7 @@ function buildHTML(brief) {
                : '<span style="font-family:'+SERIF+';font-size:26px;font-weight:700;color:#111111;">'+esc(brand)+'</span>')
     + '</td></tr>\n'
     + '<tr><td colspan="2" style="padding:26px 28px ' + (hero ? 30 : 46) + 'px 28px;">\n'
-    + '  <p style="margin:0;font-family:'+SERIF+';font-size:21px;line-height:1.5;color:#111111;">Three trends from different cultural domains, each with concrete actions for marketers and brand builders.</p>\n'
+    + '  <p style="margin:0;font-family:'+SERIF+';font-size:21px;line-height:1.5;color:#111111;">' + esc(introText) + '</p>\n'
     + '  <p style="margin:10px 0 0;font-family:'+SANS+';font-size:13px;line-height:1.5;color:#6b6b66;">Zeitfeed Weekly, a free service from Defiant.</p>\n'
     + '</td></tr>\n'
     + heroRow;
@@ -302,7 +306,7 @@ function buildHTML(brief) {
       return `<tr><td valign="top" width="18" style="padding:9px 0 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="7" height="7" bgcolor="#fc000d" style="width:7px;height:7px;background:#fc000d;margin-top:9px;font-size:0;line-height:0;">&nbsp;</td></tr></table></td>\n<td style="padding:0 0 8px;font-family:${SERIF};font-size:16px;line-height:1.55;color:#111111;">${esc(a)}</td></tr>`;
     }).join('');
     return `<tr><td style="padding:0 0 0 14px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td colspan="3" width="14" valign="top" style="width:14px;font-size:1px;line-height:1px;mso-line-height-rule:exactly;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="14" height="14" bgcolor="#fc000d" style="width:14px;height:14px;background:#fc000d;border-radius:50%;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="top" class="cl" style="padding:0 28px 0 10px;"><p style="margin:0;font-family:${SANS};font-size:13px;line-height:14px;font-weight:700;color:#999999;">${esc(s.category||'')}</p></td></tr><tr><td width="6" style="width:6px;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">&nbsp;</td><td width="2" bgcolor="#fc000d" style="width:2px;background:#fc000d;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">&nbsp;</td><td width="6" style="width:6px;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">&nbsp;</td><td valign="top" class="c" style="padding:0 28px 54px 10px;"><h2 style="margin:8px 0 16px;font-family:${SERIF};font-size:29px;line-height:1.16;font-weight:700;letter-spacing:-0.012em;color:#111111;">${esc(s.trend||'')}</h2>
-  <p style="margin:0;font-family:${SERIF};font-size:17px;line-height:1.66;color:#26262a;">${esc(s.what_is_happening||'')}</p>
+  ${String(s.what_is_happening||'').split(/\n\s*\n/).map(t => t.trim()).filter(Boolean).map((t, i, arr) => `<p style="margin:0${i < arr.length - 1 ? ' 0 16px' : ''};font-family:${SERIF};font-size:17px;line-height:1.66;color:#26262a;">${esc(t)}</p>`).join('\n  ') || `<p style="margin:0;font-family:${SERIF};font-size:17px;line-height:1.66;color:#26262a;"></p>`}
   <p style="margin:24px 0 0;font-family:${SANS};font-size:13px;line-height:1.4;font-weight:700;color:#fc000d;">Why it matters for brands</p>
   <p style="margin:6px 0 0;font-family:${SERIF};font-size:17px;line-height:1.6;font-style:italic;color:#111111;">${esc(s.why_it_matters_for_brands||'')}</p>
   <p style="margin:24px 0 10px;font-family:${SANS};font-size:13px;line-height:1.4;font-weight:700;color:#111111;">What brands can do</p>
@@ -334,6 +338,10 @@ function buildText(brief) {
   lines.push((branding.brandName || "ZEITFEED WEEKLY").toUpperCase());
   lines.push("Week of " + weekLabel());
   lines.push("=".repeat(50));
+  if (brief.weeklyBrandSignals && typeof brief.weeklyBrandSignals.intro === "string" && brief.weeklyBrandSignals.intro.trim()) {
+    lines.push("");
+    lines.push(brief.weeklyBrandSignals.intro.trim());
+  }
 
   if (signals.length === 0) {
     lines.push("");
