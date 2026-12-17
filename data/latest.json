@@ -313,39 +313,39 @@
     ]
   },
   "weeklyBrandSignals": {
-    "generatedAt": "2026-12-16T16:56:13.652Z",
+    "generatedAt": "2026-12-17T10:38:08.000Z",
     "weeklyBrandSignals": [
       {
-        "trend": "Legacy Acts as Fragile Cultural Totems",
-        "category": "music",
-        "what_is_happening": "The Sex Pistols have cancelled their tour following Steve Jones's heart attack, while Slipknot's anonymous replacement member 'Samples' has turned a personnel crisis into a kind of cultural theatre. Both stories dominated the same news cycle simultaneously, exposing how the health and continuity of ageing artists have become public property rather than private matters.",
-        "why_it_matters_for_brands": "Brands partnering with legacy acts or heritage properties must now factor in physical and institutional fragility as a genuine strategic risk, not an afterthought.",
-        "what_brands_can_do": [
-          "Audit all legacy talent partnerships for succession and contingency plans before signing or renewing contracts.",
-          "Position original-lineup or founding-era associations as premium, scarcity-driven signals rather than standard sponsorship inventory.",
-          "Design campaigns around the catalogue or cultural legacy itself, reducing dependency on any single member's presence or availability."
-        ]
-      },
-      {
-        "trend": "Handcrafted Quality as Competitive Signal",
+        "trend": "Modders written into the credits",
         "category": "gaming",
-        "what_is_happening": "Crusader Kings 3's director used AI tools to generate in-game event content, triggering player backlash even after handcrafted replacements were released. Separately, studio closures and rescue recapitalisations are accelerating across the indie sector, with only those holding strong backer relationships or multiple revenue streams surviving.",
-        "why_it_matters_for_brands": "Audiences across categories are actively distinguishing between assisted craft and lazy automation, meaning visible human effort is becoming a trust signal brands can no longer afford to neglect.",
+        "what_is_happening": "CD Projekt Red's Cyberpunk 2077 patch 2.51 adds 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X, as reported by PC Gamer and Eurogamer. The same patch added more than 70 new mods to the game's cross-platform mod support.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
         "what_brands_can_do": [
-          "Make craft and human authorship visible in production credits, behind-the-scenes content and packaging where AI tools were deliberately not used.",
-          "Develop tiered content strategies where AI handles logistics and distribution while human specialists lead all creative output facing the public.",
-          "Partner with studios or creators who can demonstrate independent, handcrafted output as a proof point for quality-conscious audiences."
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
         ]
       },
       {
-        "trend": "Scale Without Vision Loses Audiences",
-        "category": "trends",
-        "what_is_happening": "Avengers: Doomsday has received the lowest critical scores in MCU history, with established media outlets converging on terms like 'overstuffed' and 'baffling', while Dune's Villeneuve model, combining directorial coherence with Zimmer's live sonic experience, is gaining traction as a counter-example. The pattern holds across music, gaming and film: productions built on scale and IP alone are losing ground to those built around a clear, singular point of view.",
-        "why_it_matters_for_brands": "Volume and spectacle no longer compensate for the absence of coherent vision, and brands that prioritise reach over intentionality risk the same critical and commercial erosion now visible in blockbuster cinema.",
+        "trend": "Folklore creatures map AI's footprint",
+        "category": "art",
+        "what_is_happening": "Milan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are using myth and craft to make the physical cost of AI visible, a lens brands can borrow to talk about their own technology honestly.",
         "what_brands_can_do": [
-          "Reduce the number of simultaneous campaign activations and concentrate creative resources on fewer, more coherent brand expressions.",
-          "Identify one or two creative voices internally or externally who can provide consistent artistic direction across all major outputs.",
-          "Treat live or experiential extensions of a campaign, such as events or performances, as core to the proposition rather than optional add-ons."
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Palace and The North Face Purple Label release their third joint collection, a nine-piece line called \"The City with Purple Wind, Again\", on 19 December, only in Japan, through selected Palace, nanamica and The North Face stores and Dover Street Market Ginza. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
         ]
       }
     ]
