@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-18",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-18T12:17:08.438Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Superhero-franchise fatigue bereikt kritisch omslagpunt",
+            "summary": "Avengers: Doomsday haalt recordbrekende preview-nummers maar krijgt laagste kritische scores ooit voor een Avengers-film, vooral in China. De disconnect tussen box office en kritieken markeert een fundamenteel vertrouwensverlies in het franchise-model.",
+            "why_it_matters": "Dit signaleert dat publieksvermogen en kritische legitimiteit zich ontkoppelen, een voorteken dat megabudget-tentpoles hun culturele autoriteit verliezen, terwijl investeerders nog steeds volumes kunnen trekken.",
+            "strategic_signal": "Merk- en communicatiepartners moeten superhero-narratieven voorzichtiger hanteren in content-partnerships; het publiek volgt nog massa's, maar de culturele prestige is weg. Kies voor geauthenticeerde stemmen in plaats van franchise-momentum.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "404 Media",
+              "Consequence",
+              "Deadline",
+              "Kotaku",
+              "Marketing Dive",
+              "The Hollywood Reporter",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Avengers: Doomsday",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-18T12:16:50.547Z"
+              },
+              {
+                "title": "Avengers: Secret Wars",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-18T12:16:50.547Z"
+              },
+              {
+                "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-18T10:56:15.000Z"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
+                "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+                "source": "Deadline",
+                "published": "2026-12-18T04:48:24.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Denis Villeneuve als maximalist-tentpole standaard",
+            "summary": "Dune: Part Three zet een nieuwe benchmark voor ambitieus cinematic design; Villeneuves benadering van schaal en narratieve complexiteit wordt erkend als tegenpool tegen formule-driven superhero-inzetten. Zijn werk definiëert opnieuw wat 'prestige tentpole' betekent.",
+            "why_it_matters": "Dit herdefiniëert de culturele hiërarchie binnen blockbuster-cinema. Budget en schaal worden opnieuw gekoppeld aan artistieke integriteit en creativiteit, niet aan franchise-familiarity.",
+            "strategic_signal": "Voor merken die 'visionary ambition' willen signaleren: associeer je met prestige-cinema-DNA (cinematographic innovation, thematische diepte) in plaats van IP-sequels; Villeneuves model is nu de aspirational standard.",
+            "trajectory": "piekend",
+            "daysActive": 4,
+            "isNew": false,
+            "sources": [
+              "Deadline",
+              "Google News BE Film",
+              "Humo",
+              "IndieWire",
+              "The Hollywood Reporter",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "XXX (film series)",
+                "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-18T12:16:50.547Z"
+              },
+              {
+                "title": "Kevin Connolly Leads Horror Film ‘Break’",
+                "url": "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/",
+                "source": "Deadline",
+                "published": "2026-12-18T11:58:02.000Z"
+              },
+              {
+                "title": "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
+                "url": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
+                "source": "Variety",
+                "published": "2026-12-18T11:00:00.000Z"
+              },
+              {
+                "title": "Palestine Film Showcase Set for Copenhagen’s CPH:DOX Festival Program",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-18T09:59:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Generative AI als gedwongen bedrijfsbeleid verdrijft vertrouwen",
+            "summary": "Paradox Interactive kondigde aan dat generative AI-gebruik een 'bedrijfsrichting' is (niet optioneel), wat massieve kritieken opleverde uit zijn community. Dit illustreert een groeiende spanning tussen AAA-kostenbesparing via AI en auteur/creator-vertrouwen.",
+            "why_it_matters": "Dit markeert een cruciaal moment waar bottom-line-AI-integratie direct communautair vertrouwen corrodeert. Merken zien dat 'AI-driven efficiency' ruw tegen creator-authenticity botst.",
+            "strategic_signal": "Communicatieprofessionals: AI-implementatie moet transparant en facultatief worden geframed, niet als bedrijfsimperatief; Paradox' misstap toont dat commando-AI-beleid cultuurschade oplevert, niet efficiëntie-winsten.",
+            "trajectory": "opkomend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "GamesIndustry.biz",
+              "Kotaku",
+              "Rock Paper Shotgun",
+              "Variety",
+              "Wired"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
+                "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+                "source": "Rock Paper Shotgun",
+                "published": "2026-12-18T12:15:00.000Z"
+              },
+              {
+                "title": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
+                "url": "https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/",
+                "source": "Variety",
+                "published": "2026-12-18T12:13:56.000Z"
+              },
+              {
+                "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+                "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+                "source": "GamesIndustry.biz",
+                "published": "2026-12-18T11:22:30.000Z"
+              },
+              {
+                "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+                "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+                "source": "Wired",
+                "published": "2026-12-18T10:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-17T15:48:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Modders written into the credits",
+        "category": "gaming",
+        "what_is_happening": "Fellow gamers: remember Cyberpunk 2077's release? We sure do. There were a lot of bugs at first. A bunch of NPCs flying hundreds of metres into the sky after talking to them, the main character losing all of his/her clothes for no apparent reason and then showing up in the cutscene sack first. This is not a joke. This really happened.\n\nIn the past few years, those bugs and glitches got taken care of, and while the developers were busy fixing the game, the modding community was busy making it their own. CD Projekt Red, the game's developer, has now added 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X.\n\nAnd let's be real, that's a pretty big deal. Think about it: ten years ago, telling someone you were a video game modder probably conjured up a societal image of a guy with a somewhat impressive neckbeard, living in his parents' basement and named xX_Darklord420_Xx.\n\nNo shade, but that's not exactly the most glamorous reputation.\n\nBut times have changed. Modding has become a massive part of gaming culture, from communities who create tiny game improvements to communities who overhaul the entire product. They truly extend the lifespan of games, keep gamers engaged and sometimes even fix things developers haven't managed to do, or are not bothered to try.\n\nSeeing a major studio actually acknowledge these people in its official credits is pretty damn cool. CD Projekt Red is recognising the people who help make its games bigger, better and more alive. And that's something worth celebrating.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
+        "what_brands_can_do": [
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
+        ]
+      },
+      {
+        "trend": "Medieval folklore meets modern design",
+        "category": "art",
+        "what_is_happening": "It's time we talk about the elephant in the room. And we're not talking about the scary rise of AI and the fact that we have pretty much entered the singularity. No. We're talking about medieval folklore! But without the diseases and relatively short lifespan.\n\nMilan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. Yes, that is a real sentence. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are turning to myth and craftsmanship to expose the physical impact of AI, offering brands a more honest way to talk about the technology they use.",
+        "what_brands_can_do": [
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Let's talk about the wonderful world of streetwear. Many brands still prefer to focus on limited pieces. And with the newest Palace and The North Face Purple Label collab (their third joint collection), it got even more limited. Their nine-piece limited line called \"The City with Purple Wind, Again\", releasing on the 19th of December, will only be available in select stores in Japan. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.\n\nThe game has changed! And when it comes to street- and sneakerwear, it already has for a while. Apparently, being able to buy something is no longer a requirement for wanting it. Because nothing says \"must-have\" quite like being geographically excluded from purchasing it. If you thought getting your hands on a limited drop was difficult, you should try being on the wrong continent. And even if you manage to make it to the right store, in the right country, on the right continent, better make sure you are in line five days before its release. Because that's the only way you'd be able to get your hands on it. Scarcity works! (Just not with my money. It's scarce and not at all working out for me.)",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
+        ]
+      }
+    ],
+    "intro": "New week alert! And you already know what that means. More work, more bills, more coffee, less sleep and the ever-growing pile of things we promised ourselves we'd get done in the week prior. Classic. Might as well brighten the week with some quality trend insights. Thank us later! (We accept verbal compliments as well as cash payments and a pat on the back.)"
+  }
+}
