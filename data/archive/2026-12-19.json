@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-19",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-19T11:43:13.199Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy-acts als fragiel totem van culturele continuïteit",
+            "summary": "Elton John en CMAT bereiken #1 met 'Step Into Christmas' na 53 jaar; klassieke festive canon maakt comeback via veteranen-trajecten. Dit valt samen met documentaires over Spice Girls en King Charles III's nostalgia-narratief.",
+            "why_it_matters": "Legacy-heruitvindingen en nostalgia-marketing worden steeds centraler in populaire cultuur, niet als kitsch, maar als 'recuperation' van authentieke generational markers tegen algoritme-gefragmenteerde muzieklandschappen.",
+            "strategic_signal": "Voor merken: nostalgic partnerships met legacy-acts hebben hoger cultural weight dan influencer-collabs — Elton John + CMAT bewijst dat generatie-overstijgende hits nog steeds chart-toppers kunnen zijn; investeer in waarechte cross-generational narratieven.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Dazed",
+              "NME",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+                "url": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+                "source": "NME",
+                "published": "2026-12-19T08:33:38.000Z"
+              },
+              {
+                "title": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
+                "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/",
+                "source": "Billboard",
+                "published": "2026-12-19T00:01:31.000Z"
+              },
+              {
+                "title": "Ahmanson Theatre Hosts Opening Night of ‘Christmas Carol Goes Wrong’: “Embrace the Chaos”",
+                "url": "https://www.hollywoodreporter.com/lifestyle/arts/ahmanson-theatre-christmas-carol-goes-wrong-tickets-mischief-1236780490/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-18T23:21:51.000Z"
+              },
+              {
+                "title": "Yaku Stapleton has your Christmas party hat sorted",
+                "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=yaku-stapleton-has-your-christmas-party-hat-sorted",
+                "source": "Dazed",
+                "published": "2026-12-18T14:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Denis Villeneuve als maximalist-tentpole architect",
+            "summary": "Dune: Part Three staat centraal in een verschuiving naar grootschalige, regisseur-gedreven blockbusters waarbij artistieke visie voorrang krijgt op franchise-formules. Denis Villeneuve definieert de nieuwe standaard voor tentpoles als immersieve, ambitieuze cinemaervaringen.",
+            "why_it_matters": "Dit signaleert dat Hollywood de 'fatigue' van generieke superhero-films erkent en investeert in filmmakers met duidelijke visuele handschriften, wat publiek vertrouwen in blockbusters herstelt.",
+            "strategic_signal": "Merken die tentpole-partnerships overwegen: associeer jezelf niet langer met franchise-uitputtingssymptomen, maar met creators die cinematische ambities hebben — dit is de nieuwe prestige-marker voor premium brand placements.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Consequence",
+              "IndieWire",
+              "Sneaker News",
+              "The Hollywood Reporter",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Dune: Part Three",
+                "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-19T11:42:54.974Z"
+              },
+              {
+                "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+                "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
+                "source": "Variety",
+                "published": "2026-12-19T08:50:38.000Z"
+              },
+              {
+                "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+                "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+                "source": "Variety",
+                "published": "2026-12-19T07:52:56.000Z"
+              },
+              {
+                "title": "Three Questions With Burke Williams’ Chief of Treatments About Popular ULTRAfusion Facial",
+                "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-18T23:29:46.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Superhero-franchise fatigue bereikt kritisch omslagpunt",
+            "summary": "De massale Wikipedia-view-shift naar non-superhero tentpoles (Dune: Part Three op #6 vs. Avengers op #2-7) en kritische reviews tonen aan dat het superhero-genre zijn dominantie verliest. Samuel L. Jackson's publieke frustratie over character-exclusie symboliseert het cynisme tegen formules.",
+            "why_it_matters": "Dit markeert het einde van een 15-jaar monopolie van Marvel/DC op blockbuster-cultuur; brands die aan superhero-ip gekoppeld zijn, ondervinden erosie van cool-factor en relevantie onder jongere doelgroepen.",
+            "strategic_signal": "Stop met automatische superhero-tie-ins in 2027 — pivot naar genre-diversiteit (sci-fi epics, literary adaptations) als je jeugdig en forward-thinking wilt blijven; Dune-achtige properties hebben meer cultural currency.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Hypebeast",
+              "The Hollywood Reporter",
+              "The Verge",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+                "url": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+                "source": "Variety",
+                "published": "2026-12-19T09:32:30.000Z"
+              },
+              {
+                "title": "Kendrick Lamar and Dave Free Walk Away From the 'South Park' Creators’ Movie",
+                "url": "https://hypebeast.com/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang",
+                "source": "Hypebeast",
+                "published": "2026-12-19T07:10:30.000Z"
+              },
+              {
+                "title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-19T01:59:17.000Z"
+              },
+              {
+                "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+                "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+                "source": "Variety",
+                "published": "2026-12-19T01:51:27.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-17T15:48:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Modders written into the credits",
+        "category": "gaming",
+        "what_is_happening": "Fellow gamers: remember Cyberpunk 2077's release? We sure do. There were a lot of bugs at first. A bunch of NPCs flying hundreds of metres into the sky after talking to them, the main character losing all of his/her clothes for no apparent reason and then showing up in the cutscene sack first. This is not a joke. This really happened.\n\nIn the past few years, those bugs and glitches got taken care of, and while the developers were busy fixing the game, the modding community was busy making it their own. CD Projekt Red, the game's developer, has now added 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X.\n\nAnd let's be real, that's a pretty big deal. Think about it: ten years ago, telling someone you were a video game modder probably conjured up a societal image of a guy with a somewhat impressive neckbeard, living in his parents' basement and named xX_Darklord420_Xx.\n\nNo shade, but that's not exactly the most glamorous reputation.\n\nBut times have changed. Modding has become a massive part of gaming culture, from communities who create tiny game improvements to communities who overhaul the entire product. They truly extend the lifespan of games, keep gamers engaged and sometimes even fix things developers haven't managed to do, or are not bothered to try.\n\nSeeing a major studio actually acknowledge these people in its official credits is pretty damn cool. CD Projekt Red is recognising the people who help make its games bigger, better and more alive. And that's something worth celebrating.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
+        "what_brands_can_do": [
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
+        ]
+      },
+      {
+        "trend": "Medieval folklore meets modern design",
+        "category": "art",
+        "what_is_happening": "It's time we talk about the elephant in the room. And we're not talking about the scary rise of AI and the fact that we have pretty much entered the singularity. No. We're talking about medieval folklore! But without the diseases and relatively short lifespan.\n\nMilan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. Yes, that is a real sentence. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are turning to myth and craftsmanship to expose the physical impact of AI, offering brands a more honest way to talk about the technology they use.",
+        "what_brands_can_do": [
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Let's talk about the wonderful world of streetwear. Many brands still prefer to focus on limited pieces. And with the newest Palace and The North Face Purple Label collab (their third joint collection), it got even more limited. Their nine-piece limited line called \"The City with Purple Wind, Again\", releasing on the 19th of December, will only be available in select stores in Japan. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.\n\nThe game has changed! And when it comes to street- and sneakerwear, it already has for a while. Apparently, being able to buy something is no longer a requirement for wanting it. Because nothing says \"must-have\" quite like being geographically excluded from purchasing it. If you thought getting your hands on a limited drop was difficult, you should try being on the wrong continent. And even if you manage to make it to the right store, in the right country, on the right continent, better make sure you are in line five days before its release. Because that's the only way you'd be able to get your hands on it. Scarcity works! (Just not with my money. It's scarce and not at all working out for me.)",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
+        ]
+      }
+    ],
+    "intro": "New week alert! And you already know what that means. More work, more bills, more coffee, less sleep and the ever-growing pile of things we promised ourselves we'd get done in the week prior. Classic. Might as well brighten the week with some quality trend insights. Thank us later! (We accept verbal compliments as well as cash payments and a pat on the back.)"
+  }
+}
