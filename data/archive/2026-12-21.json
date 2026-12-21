@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-21",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-21T14:40:44.073Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy Artist Death as Cultural Moment",
+            "summary": "Frankie Valli, oprichter van The Four Seasons en uitvoerder van 'Can't Take My Eyes Off You', is op 92-jarige leeftijd overleden. Meerdere onafhankelijke media (Billboard, Consequence, La Libre.be, HBVLplus) markeren dit als significant cultureel moment met internationale coverage.",
+            "why_it_matters": "Dit versterkt het patroon van 'legacy acts als fragiel totem van culturele continuïteit' (waargenomen 2026-12-19): Baby Boomer-culturele iconen verdwijnen, en hun dood activeert collectieve herinneringen en 'golden era'-nostalgie in marketingcontexten.",
+            "strategic_signal": "Merk- en communicatieteams kunnen nu (komende week) ethisch inhaken op 'Four Seasons cultural reclamation', denk soundtrack-nostalgie, generationele storytelling, heritage-branding, zonder respectloosheid.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Google News BE Entertainment (FR)",
+              "Google News BE Entertainment (NL)",
+              "The Hollywood Reporter",
+              "Volkskrant Cultuur"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Frankie Valli (92) overleden, bekend van The Four Seasons en wereldhit ‘Can’t take my eyes off you’ - HBVL",
+                "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLS1US3o1a3pvTnBzd3FjeXh0aFZPTkhGT2U2VGRWOFU3MmstMFJLNFBIQkUtem5jRjNKZmVHMmdGdlRjR3Z3UU9nSkRZalFib2REODRxck85UFFBTUJZVVRseXdFU3NMSlRuQWgwc2JvWEJTRHVxQ2pwaHB6RnowZ2FnNUNmZEZ5dkFmSkQ4d2ZkbENIOFRTSDVwMVBiUVdOQnpjcEwwRnlvZEpNSTJQa0FzOEtWQUpERDdJTEdZMUc3UUtsNzVkUGZHbThOdFF4TE5xQW1BOURtUk4xd0E?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2026-12-21T09:25:08.000Z"
+              },
+              {
+                "title": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92",
+                "url": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/",
+                "source": "Billboard",
+                "published": "2026-12-21T04:49:16.000Z"
+              },
+              {
+                "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
+                "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-21T04:04:17.000Z"
+              },
+              {
+                "title": "Sa chanson avait fait le tour du monde jusqu’à inspirer… Claude François : le chanteur Frankie Valli est décédé à 92 ans - RTL Info",
+                "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN3l5endIQXNEVWNKb2drTl9kMkNmYkpIS1E2YWNXRGFFc2w1VHV2X0otS3RXVmJBTzYyeXF0WHQ1cjgzR3FaNTA2aVdXaWg0cWJibVdXSi1TMUx5bkNJY1lzaHhqWE9xcWNNTjl0WWx5YVhybGYzTElpTi1XblZaRHRnVUxFNVRuOFVKbmdKZEZkSUQzYmdUNVAyazVhU0ZZRXRUaWY1dHZpek9QMHY0S2hycENwZ3RLV09KSVd0V0l1ZURLMk1odkV3?oc=5",
+                "source": "Google News BE Entertainment (FR)",
+                "published": "2026-12-21T06:04:48.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Tentpole Duopoly Breaks Box Office Records",
+            "summary": "Avengers: Doomsday en Dune: Part Three hebben samen voor recordweekends gezorgd. Avengers noteerde het hoogste opening ooit, en de gecombineerde franchise-power genereerde $443 miljoen domestiek en bijna $1,16 miljard wereldwijd. Dit bewijst dat maximalist-budgetten en franchise-consolidatie blijven domineren ondanks reviews.",
+            "why_it_matters": "Dit manifesteert de polarisatie van filmcultuur: blockbuster-tentpoles absorberen alle zuurstof, terwijl mid-budget origineel werk verdwijnt. Een directe voortzetting van de tendensen uit 2026-12-20 en 2026-12-19 rond Denis Villeneuve-schaal en maximalist-standaarden.",
+            "strategic_signal": "Communicatieprofessionals moeten beseffen dat 'counter-narrative' branding (indie, sustainable, niche storytelling) nu ALLEEN werkt als het bewust anti-tentpole positioneert. Verpak het als cultuurverzet, niet als 'klein en bescheiden'.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Consequence",
+              "Fast Company",
+              "Hypebeast",
+              "IndieWire",
+              "Quartz",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Blackstone Mortgage Trust moves to foreclose on Manhattan office project loan",
+                "url": "https://qz.com/blackstone-mortgage-trust-foreclose-terminal-warehouse-loan-122126",
+                "source": "Quartz",
+                "published": "2026-12-21T14:10:32.000Z"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ just eclipsed ‘Spider-Man’ for the highest-grossing box office opening, ever",
+                "url": "https://www.fastcompany.com/91661345/avengers-doomsday-just-eclipsed-spider-man-highest-grossing-box-office-opening-ever",
+                "source": "Fast Company",
+                "published": "2026-12-21T14:01:27.000Z"
+              },
+              {
+                "title": "'Chiikawa' Overtakes 'Howl’s Moving Castle' at Japan’s Box Office",
+                "url": "https://hypebeast.com/2026/12/chiikawa-the-movie-secret-of-mermaid-island-howls-moving-castle-japan-box-office",
+                "source": "Hypebeast",
+                "published": "2026-12-21T10:36:47.000Z"
+              },
+              {
+                "title": "‘La Bola Negra’ Lifts Spain’s Atresmedia to Record Box Office",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-21T09:58:28.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Lance Henriksen: Science Fiction Icon Legacy",
+            "summary": "Lance Henriksen, de actor bekend voor rollen in Aliens, Mass Effect en Millennium, is op 86-jarige leeftijd overleden. Meerdere internationale media (Deadline, Eurogamer, Kotaku, La Libre.be) berichten unisono over zijn dood en zijn impact op sci-fi cultuur.",
+            "why_it_matters": "Dit markeert het einde van een generatie digitale en filmische sci-fi-stemmen die de mainstream-verwachtingen van AI, androïden en dystopische narratieven hebben gevormd. Juist op het moment dat AI cultureel als breekpunt wordt ervaren.",
+            "strategic_signal": "Merken die sci-fi-nostalgie of 'legacy authenticity' inzetten (HBO Max, gaming IP, tech-branded content) kunnen de komende 2-4 weken timingsensitief inhaken op Henriksen-tributes voor emotionele brand-associatie zonder opportunistisch over te komen.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Deadline",
+              "Eurogamer",
+              "Google News BE Entertainment (FR)",
+              "Kotaku",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+                "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+                "source": "Eurogamer",
+                "published": "2026-12-21T13:04:00.000Z"
+              },
+              {
+                "title": "Lance Henriksen, Aliens’ Bishop, Has Died Aged 86",
+                "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627",
+                "source": "Kotaku",
+                "published": "2026-12-21T10:17:02.000Z"
+              },
+              {
+                "title": "Lance Henriksen, connu pour son rôle dans Millenium et Alien, est décédé - La Libre.be",
+                "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlNMMG9wSkNRMlZOU2JQdXJ5cklJblA2LU0ySTl0cEN1NnpmdnlLVzZJSE1OOEFhbHZkOWlfSFl4NzNjSWtFdUJHd2NvdXVlS1p6TlpiZ0JhNWtsZGJtclNEdEdLUUJqaFF1QjRZNzBQdzhUdzZTQVYtQWtiUDNTS2xHTWttWjRPQ3VpQnd6eHM5cWRWdy04NVp5aTdfekQ2cUJRNFRBeHB3X3BkaldLbjdmQjBDTkNnWEFZZUpCR0tiWWJQek9VNGFObnVraUZWbGI2dXdoTlBDaVZTT3d0MlhR?oc=5",
+                "source": "Google News BE Entertainment (FR)",
+                "published": "2026-12-21T08:54:00.000Z"
+              },
+              {
+                "title": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+                "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
+                "source": "Deadline",
+                "published": "2026-12-21T03:17:35.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-21T14:40:46.891Z",
+    "megaTrends": [
+      {
+        "trend": "Iconische sci-fi figuren als culturele ankerpunten",
+        "summary": "Lance Henriksen's erfenis verschijnt in gaming, terwijl legacy artists' dood culturele momenten creëert in muziek. Beide tonen hoe sci-fi en nostalgie naar iconische createurs centraal staan in hedendaagse cultuur. Deze figuren transcenderen hun originele medium en worden referentiepunten voor nieuwe generaties.",
+        "why_it_matters": "Dit weerspiegelt een bredere verschuiving naar erfenis-gebaseerde cultuurproductie waarbij het verlies van en erkenning van originele createurs meer impact genereert dan nieuwe innovatie.",
+        "categories": [
+          "gaming",
+          "music"
+        ],
+        "strength": "matig"
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-17T15:48:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Modders written into the credits",
+        "category": "gaming",
+        "what_is_happening": "Fellow gamers: remember Cyberpunk 2077's release? We sure do. There were a lot of bugs at first. A bunch of NPCs flying hundreds of metres into the sky after talking to them, the main character losing all of his/her clothes for no apparent reason and then showing up in the cutscene sack first. This is not a joke. This really happened.\n\nIn the past few years, those bugs and glitches got taken care of, and while the developers were busy fixing the game, the modding community was busy making it their own. CD Projekt Red, the game's developer, has now added 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X.\n\nAnd let's be real, that's a pretty big deal. Think about it: ten years ago, telling someone you were a video game modder probably conjured up a societal image of a guy with a somewhat impressive neckbeard, living in his parents' basement and named xX_Darklord420_Xx.\n\nNo shade, but that's not exactly the most glamorous reputation.\n\nBut times have changed. Modding has become a massive part of gaming culture, from communities who create tiny game improvements to communities who overhaul the entire product. They truly extend the lifespan of games, keep gamers engaged and sometimes even fix things developers haven't managed to do, or are not bothered to try.\n\nSeeing a major studio actually acknowledge these people in its official credits is pretty damn cool. CD Projekt Red is recognising the people who help make its games bigger, better and more alive. And that's something worth celebrating.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
+        "what_brands_can_do": [
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
+        ]
+      },
+      {
+        "trend": "Medieval folklore meets modern design",
+        "category": "art",
+        "what_is_happening": "It's time we talk about the elephant in the room. And we're not talking about the scary rise of AI and the fact that we have pretty much entered the singularity. No. We're talking about medieval folklore! But without the diseases and relatively short lifespan.\n\nMilan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. Yes, that is a real sentence. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are turning to myth and craftsmanship to expose the physical impact of AI, offering brands a more honest way to talk about the technology they use.",
+        "what_brands_can_do": [
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Let's talk about the wonderful world of streetwear. Many brands still prefer to focus on limited pieces. And with the newest Palace and The North Face Purple Label collab (their third joint collection), it got even more limited. Their nine-piece limited line called \"The City with Purple Wind, Again\", releasing on the 19th of December, will only be available in select stores in Japan. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.\n\nThe game has changed! And when it comes to street- and sneakerwear, it already has for a while. Apparently, being able to buy something is no longer a requirement for wanting it. Because nothing says \"must-have\" quite like being geographically excluded from purchasing it. If you thought getting your hands on a limited drop was difficult, you should try being on the wrong continent. And even if you manage to make it to the right store, in the right country, on the right continent, better make sure you are in line five days before its release. Because that's the only way you'd be able to get your hands on it. Scarcity works! (Just not with my money. It's scarce and not at all working out for me.)",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
+        ]
+      }
+    ],
+    "intro": "New week alert! And you already know what that means. More work, more bills, more coffee, less sleep and the ever-growing pile of things we promised ourselves we'd get done in the week prior. Classic. Might as well brighten the week with some quality trend insights. Thank us later! (We accept verbal compliments as well as cash payments and a pat on the back.)"
+  }
+}

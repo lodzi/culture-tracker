@@ -1,107 +1,177 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-20T11:50:43.639Z",
-    "intro": "1 categorieën · 2 trends · laatste 24u",
+    "generatedAt": "2026-12-21T14:40:44.073Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
     "categories": [
       {
-        "id": "film",
-        "label": "Film & TV",
+        "id": "music",
+        "label": "Muziek",
         "insights": [
           {
-            "trend": "AI als moreel breekpunt in mainstream filmcultuur",
-            "summary": "Timothée Chalamet en Denis Villeneuve gebruiken hun platformposities om publiek tegen AI-gebruik in filmmaking te waarschuwen, niet als niche-activisme maar als urgente maatschappelijk statement. Dit wordt door meerdere onafhankelijke bronnen (SNL-speech, LA Times-interview) als significant moment geframed.",
-            "why_it_matters": "Toont dat AI-bezorgdheid van techno-abstractie naar cultureel consensus beweegt; A-list talent en 'prestige'-regisseurs legitimeren publieke weerstand als rationeel standpunt.",
-            "strategic_signal": "Merken die 'human authenticity' centraal willen stellen kunnen dit moment gebruiken om AI-kritiek niet als luddisme maar als creative integrity-standpunt te positioneren (zie Villeneuve: 'extension of human creativity' als middenweg).",
+            "trend": "Legacy Artist Death as Cultural Moment",
+            "summary": "Frankie Valli, oprichter van The Four Seasons en uitvoerder van 'Can't Take My Eyes Off You', is op 92-jarige leeftijd overleden. Meerdere onafhankelijke media (Billboard, Consequence, La Libre.be, HBVLplus) markeren dit als significant cultureel moment met internationale coverage.",
+            "why_it_matters": "Dit versterkt het patroon van 'legacy acts als fragiel totem van culturele continuïteit' (waargenomen 2026-12-19): Baby Boomer-culturele iconen verdwijnen, en hun dood activeert collectieve herinneringen en 'golden era'-nostalgie in marketingcontexten.",
+            "strategic_signal": "Merk- en communicatieteams kunnen nu (komende week) ethisch inhaken op 'Four Seasons cultural reclamation', denk soundtrack-nostalgie, generationele storytelling, heritage-branding, zonder respectloosheid.",
             "trajectory": "piekend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
               "Billboard",
               "Consequence",
-              "Deadline",
-              "IndieWire",
+              "Google News BE Entertainment (FR)",
+              "Google News BE Entertainment (NL)",
               "The Hollywood Reporter",
-              "Variety"
+              "Volkskrant Cultuur"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’",
-                "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
-                "source": "IndieWire",
-                "published": "2026-12-20T07:17:12.000Z"
+                "title": "Frankie Valli (92) overleden, bekend van The Four Seasons en wereldhit ‘Can’t take my eyes off you’ - HBVL",
+                "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLS1US3o1a3pvTnBzd3FjeXh0aFZPTkhGT2U2VGRWOFU3MmstMFJLNFBIQkUtem5jRjNKZmVHMmdGdlRjR3Z3UU9nSkRZalFib2REODRxck85UFFBTUJZVVRseXdFU3NMSlRuQWgwc2JvWEJTRHVxQ2pwaHB6RnowZ2FnNUNmZEZ5dkFmSkQ4d2ZkbENIOFRTSDVwMVBiUVdOQnpjcEwwRnlvZEpNSTJQa0FzOEtWQUpERDdJTEdZMUc3UUtsNzVkUGZHbThOdFF4TE5xQW1BOURtUk4xd0E?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2026-12-21T09:25:08.000Z"
               },
               {
-                "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
+                "title": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92",
+                "url": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/",
+                "source": "Billboard",
+                "published": "2026-12-21T04:49:16.000Z"
+              },
+              {
+                "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
+                "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/",
                 "source": "The Hollywood Reporter",
-                "published": "2026-12-20T06:18:55.000Z"
+                "published": "2026-12-21T04:04:17.000Z"
               },
               {
-                "title": "Timothée Chalamet Uses ‘SNL’ Curtain Call To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
-                "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
-                "source": "Deadline",
-                "published": "2026-12-20T06:11:39.000Z"
-              },
-              {
-                "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-                "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-                "source": "Variety",
-                "published": "2026-12-20T06:07:43.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Dune-franchisemacht als tentpole-standaard en maximalist-bewijs",
-            "summary": "Dune: Part Three genereert massive Wiki-traction (#5 trending), en Denis Villeneuve's AI-stance, Zendaya's casting evolution en vernieuwde casting-discussions maken het franchise tot testcase voor hoe prestige-blockbusters publieke waarden kunnen articuleren.",
-            "why_it_matters": "Dune bewijst dat 'maximalist' (ambitieuze scope, verzet tegen shortcuts) een winstgevende ideologie is, niet altijd in conflict met commerciële logica.",
-            "strategic_signal": "Voor campaigns gericht op cinephiles en mainstream: frame ambities rond 'craft-first' filosofie (geen AI-shortcuts, casting voor rollen ipv franchise-fit) als differentiatoren, niet als trade-offs.",
-            "trajectory": "piekend",
-            "daysActive": 4,
-            "isNew": false,
-            "sources": [
-              "Ars Technica",
-              "Deadline",
-              "IndieWire",
-              "Variety",
-              "Wikipedia Trending EN",
-              "Wired"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Dune: Part Three",
-                "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-20T11:50:28.652Z"
-              },
-              {
-                "title": "Dune (2021 film)",
-                "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-20T11:50:28.652Z"
-              },
-              {
-                "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
-                "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
-                "source": "Variety",
-                "published": "2026-12-20T01:08:40.000Z"
-              },
-              {
-                "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
-                "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
-                "source": "Variety",
-                "published": "2026-12-20T00:32:47.000Z"
+                "title": "Sa chanson avait fait le tour du monde jusqu’à inspirer… Claude François : le chanteur Frankie Valli est décédé à 92 ans - RTL Info",
+                "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN3l5endIQXNEVWNKb2drTl9kMkNmYkpIS1E2YWNXRGFFc2w1VHV2X0otS3RXVmJBTzYyeXF0WHQ1cjgzR3FaNTA2aVdXaWg0cWJibVdXSi1TMUx5bkNJY1lzaHhqWE9xcWNNTjl0WWx5YVhybGYzTElpTi1XblZaRHRnVUxFNVRuOFVKbmdKZEZkSUQzYmdUNVAyazVhU0ZZRXRUaWY1dHZpek9QMHY0S2hycENwZ3RLV09KSVd0V0l1ZURLMk1odkV3?oc=5",
+                "source": "Google News BE Entertainment (FR)",
+                "published": "2026-12-21T06:04:48.000Z"
               }
             ]
           }
         ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Tentpole Duopoly Breaks Box Office Records",
+            "summary": "Avengers: Doomsday en Dune: Part Three hebben samen voor recordweekends gezorgd. Avengers noteerde het hoogste opening ooit, en de gecombineerde franchise-power genereerde $443 miljoen domestiek en bijna $1,16 miljard wereldwijd. Dit bewijst dat maximalist-budgetten en franchise-consolidatie blijven domineren ondanks reviews.",
+            "why_it_matters": "Dit manifesteert de polarisatie van filmcultuur: blockbuster-tentpoles absorberen alle zuurstof, terwijl mid-budget origineel werk verdwijnt. Een directe voortzetting van de tendensen uit 2026-12-20 en 2026-12-19 rond Denis Villeneuve-schaal en maximalist-standaarden.",
+            "strategic_signal": "Communicatieprofessionals moeten beseffen dat 'counter-narrative' branding (indie, sustainable, niche storytelling) nu ALLEEN werkt als het bewust anti-tentpole positioneert. Verpak het als cultuurverzet, niet als 'klein en bescheiden'.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Consequence",
+              "Fast Company",
+              "Hypebeast",
+              "IndieWire",
+              "Quartz",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Blackstone Mortgage Trust moves to foreclose on Manhattan office project loan",
+                "url": "https://qz.com/blackstone-mortgage-trust-foreclose-terminal-warehouse-loan-122126",
+                "source": "Quartz",
+                "published": "2026-12-21T14:10:32.000Z"
+              },
+              {
+                "title": "‘Avengers: Doomsday’ just eclipsed ‘Spider-Man’ for the highest-grossing box office opening, ever",
+                "url": "https://www.fastcompany.com/91661345/avengers-doomsday-just-eclipsed-spider-man-highest-grossing-box-office-opening-ever",
+                "source": "Fast Company",
+                "published": "2026-12-21T14:01:27.000Z"
+              },
+              {
+                "title": "'Chiikawa' Overtakes 'Howl’s Moving Castle' at Japan’s Box Office",
+                "url": "https://hypebeast.com/2026/12/chiikawa-the-movie-secret-of-mermaid-island-howls-moving-castle-japan-box-office",
+                "source": "Hypebeast",
+                "published": "2026-12-21T10:36:47.000Z"
+              },
+              {
+                "title": "‘La Bola Negra’ Lifts Spain’s Atresmedia to Record Box Office",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-21T09:58:28.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Lance Henriksen: Science Fiction Icon Legacy",
+            "summary": "Lance Henriksen, de actor bekend voor rollen in Aliens, Mass Effect en Millennium, is op 86-jarige leeftijd overleden. Meerdere internationale media (Deadline, Eurogamer, Kotaku, La Libre.be) berichten unisono over zijn dood en zijn impact op sci-fi cultuur.",
+            "why_it_matters": "Dit markeert het einde van een generatie digitale en filmische sci-fi-stemmen die de mainstream-verwachtingen van AI, androïden en dystopische narratieven hebben gevormd. Juist op het moment dat AI cultureel als breekpunt wordt ervaren.",
+            "strategic_signal": "Merken die sci-fi-nostalgie of 'legacy authenticity' inzetten (HBO Max, gaming IP, tech-branded content) kunnen de komende 2-4 weken timingsensitief inhaken op Henriksen-tributes voor emotionele brand-associatie zonder opportunistisch over te komen.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Deadline",
+              "Eurogamer",
+              "Google News BE Entertainment (FR)",
+              "Kotaku",
+              "The Hollywood Reporter"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+                "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+                "source": "Eurogamer",
+                "published": "2026-12-21T13:04:00.000Z"
+              },
+              {
+                "title": "Lance Henriksen, Aliens’ Bishop, Has Died Aged 86",
+                "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627",
+                "source": "Kotaku",
+                "published": "2026-12-21T10:17:02.000Z"
+              },
+              {
+                "title": "Lance Henriksen, connu pour son rôle dans Millenium et Alien, est décédé - La Libre.be",
+                "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlNMMG9wSkNRMlZOU2JQdXJ5cklJblA2LU0ySTl0cEN1NnpmdnlLVzZJSE1OOEFhbHZkOWlfSFl4NzNjSWtFdUJHd2NvdXVlS1p6TlpiZ0JhNWtsZGJtclNEdEdLUUJqaFF1QjRZNzBQdzhUdzZTQVYtQWtiUDNTS2xHTWttWjRPQ3VpQnd6eHM5cWRWdy04NVp5aTdfekQ2cUJRNFRBeHB3X3BkaldLbjdmQjBDTkNnWEFZZUpCR0tiWWJQek9VNGFObnVraUZWbGI2dXdoTlBDaVZTT3d0MlhR?oc=5",
+                "source": "Google News BE Entertainment (FR)",
+                "published": "2026-12-21T08:54:00.000Z"
+              },
+              {
+                "title": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+                "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
+                "source": "Deadline",
+                "published": "2026-12-21T03:17:35.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-21T14:40:46.891Z",
+    "megaTrends": [
+      {
+        "trend": "Iconische sci-fi figuren als culturele ankerpunten",
+        "summary": "Lance Henriksen's erfenis verschijnt in gaming, terwijl legacy artists' dood culturele momenten creëert in muziek. Beide tonen hoe sci-fi en nostalgie naar iconische createurs centraal staan in hedendaagse cultuur. Deze figuren transcenderen hun originele medium en worden referentiepunten voor nieuwe generaties.",
+        "why_it_matters": "Dit weerspiegelt een bredere verschuiving naar erfenis-gebaseerde cultuurproductie waarbij het verlies van en erkenning van originele createurs meer impact genereert dan nieuwe innovatie.",
+        "categories": [
+          "gaming",
+          "music"
+        ],
+        "strength": "matig"
       }
     ]
   },
