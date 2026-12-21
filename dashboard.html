@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Zeitfeed Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./dashboard.css" />
+</head>
+<body class="dash">
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="logo">Zeitfeed Dashboard</h1>
+      <p class="tagline" id="dash-date">Laden…</p>
+      <nav class="layers" aria-label="Secties">
+        <a class="layer-btn" href="#vandaag">Vandaag</a>
+        <a class="layer-btn" href="#momentum">Momentum</a>
+        <a class="layer-btn" href="#mega">Mega-trends</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="vandaag" aria-label="Vandaag"><p class="loading">Laden…</p></section>
+    <section id="momentum" aria-label="Momentum"></section>
+    <section id="mega" aria-label="Mega-trends"></section>
+  </main>
+
+  <script src="./dashboard.js"></script>
+</body>
+</html>

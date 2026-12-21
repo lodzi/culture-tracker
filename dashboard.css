@@ -1,0 +1,56 @@
+/* Zeitfeed Dashboard — bouwt voort op style.css (variabelen, dark mode). */
+
+.dash { --heat: 217, 38, 28; --wrap: 1040px; }
+.dash .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+.dash section { padding: 32px 0 8px; border-bottom: 1px solid var(--line); }
+.dash section:last-child { border-bottom: 0; }
+.dash h2 { font-family: var(--font-serif); font-size: 24px; margin: 0 0 4px; }
+.dash .sub { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+.dash .layers a { text-decoration: none; }
+
+/* Stat-rij */
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 20px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 16px; min-width: 120px; }
+.stat b { display: block; font-family: var(--font-serif); font-size: 26px; line-height: 1.1; }
+.stat span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+
+/* Waarschuwing */
+.notice { border-left: 3px solid rgb(var(--heat)); background: var(--pill); padding: 10px 14px; margin: 0 0 20px; font-size: 14px; border-radius: 0 var(--radius) var(--radius) 0; }
+
+/* Vandaag */
+.cat-block { margin: 0 0 24px; }
+.cat-title { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.card h3 { font-family: var(--font-serif); font-size: 17px; line-height: 1.3; margin: 0 0 8px; }
+.card p { margin: 0 0 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--pill); color: var(--pill-fg); letter-spacing: 0.03em; }
+.badge.new { background: rgb(var(--heat)); color: #fff; }
+.badge.opkomend { border: 1px solid rgb(var(--heat)); background: transparent; }
+.badge.piekend { background: var(--fg); color: var(--bg); }
+.badge.afbouwend { opacity: 0.6; }
+.links { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.links li { margin: 0 0 4px; }
+.links a { color: var(--fg); }
+.links small { color: var(--muted); }
+
+/* Heatmap */
+.heat-scroll { overflow-x: auto; padding-bottom: 6px; }
+.heat { display: grid; gap: 3px; align-items: center; min-width: 640px; }
+.heat .rowlabel { font-size: 12px; color: var(--muted); white-space: nowrap; padding-right: 8px; }
+.heat .cell { height: 22px; border-radius: 3px; background: var(--pill); }
+.heat .cell.gap { background: repeating-linear-gradient(45deg, transparent 0 3px, var(--line) 3px 4px); }
+.heat .collabel { font-size: 10px; color: var(--muted); text-align: center; }
+.legend { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+
+/* Lijst langst levend + mega */
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: flex; gap: 14px; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.rows li:first-child { border-top: 0; }
+.rows .days { font-family: var(--font-serif); font-size: 20px; min-width: 34px; }
+.rows .meta { color: var(--muted); font-size: 12px; }
+.mega { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin: 0 0 12px; }
+.mega h3 { font-family: var(--font-serif); font-size: 18px; margin: 0 0 8px; }
+.mega p { margin: 0 0 8px; font-size: 14px; color: var(--muted); }
+.h3sub { font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin: 28px 0 8px; }
