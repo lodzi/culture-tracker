@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-22",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-22T13:43:59.428Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Avengers: Doomsday tentpole machine",
+            "summary": "Marvel's Avengers: Doomsday dominates cultural discourse as the studio's post-Endgame tentpole moment, with 879k+ Wikipedia views and ongoing debates about theatrical exclusivity strategies. The film represents Marvel's attempt to recapture ensemble spectacle gravity after years of franchise sprawl.",
+            "why_it_matters": "This signals whether legacy tentpoles can still anchor culture or if superhero fatigue has fundamentally fractured audience investment in team-up narratives.",
+            "strategic_signal": "Brands should monitor the gap between Doomsday's box office vs. cultural conversation depth—if viewers engage transactionally rather than narratively, tentpole-dependent marketing strategies face 2027 viability questions.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "A.V. Club",
+              "Ars Technica",
+              "Hypebeast",
+              "Polygon",
+              "The Hollywood Reporter",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Avengers: Doomsday",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-22T13:43:46.648Z"
+              },
+              {
+                "title": "Avengers: Secret Wars",
+                "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-22T13:43:46.648Z"
+              },
+              {
+                "title": "Marvel Officially Drops Avengers: Doomsday Post-Credits Scene Theater Restriction",
+                "url": "https://www.polygon.com/avengers-doomsday-post-credits-scene-no-longer-exclusive/",
+                "source": "Polygon",
+                "published": "2026-12-22T11:29:37.000Z"
+              },
+              {
+                "title": "'Avengers: Doomsday' Proves Marvel Still Can’t Move On From 'Endgame'",
+                "url": "https://www.polygon.com/avengers-doomsday-marvel-cant-move-on-from-endgame/",
+                "source": "Polygon",
+                "published": "2026-12-22T11:00:18.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "AI training ethics becomes brand liability",
+            "summary": "Major tech players (Epic Games, OpenAI) are publicly restricting AI training on proprietary content while simultaneously investing in AI infrastructure, exposing the hypocrisy between AI evangelism and data protectionism. This contradicts earlier tech industry consensus around open-source training pipelines.",
+            "why_it_matters": "The gap between AI adoption rhetoric and actual data gatekeeping reveals that content creators now view their IP as leverage—shifting power dynamics and creating new negotiation frameworks for media brands.",
+            "strategic_signal": "For the next 2–4 weeks, expect policy announcements from media companies clarifying their AI content-use terms; brands should audit whether their licensing agreements already include AI-training carve-outs.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Ars Technica",
+              "Digiday",
+              "Eurogamer",
+              "MIT Tech Review",
+              "Marketing Dive"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+                "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+                "source": "MIT Tech Review",
+                "published": "2026-12-22T13:10:00.000Z"
+              },
+              {
+                "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+                "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+                "source": "Eurogamer",
+                "published": "2026-12-22T11:07:10.000Z"
+              },
+              {
+                "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+                "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+                "source": "Digiday",
+                "published": "2026-12-22T05:01:00.000Z"
+              },
+              {
+                "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+                "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+                "source": "Ars Technica",
+                "published": "2026-12-21T19:08:04.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-17T15:48:36.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Modders written into the credits",
+        "category": "gaming",
+        "what_is_happening": "Fellow gamers: remember Cyberpunk 2077's release? We sure do. There were a lot of bugs at first. A bunch of NPCs flying hundreds of metres into the sky after talking to them, the main character losing all of his/her clothes for no apparent reason and then showing up in the cutscene sack first. This is not a joke. This really happened.\n\nIn the past few years, those bugs and glitches got taken care of, and while the developers were busy fixing the game, the modding community was busy making it their own. CD Projekt Red, the game's developer, has now added 18 modders to the game's credits, honouring those who \"contributed to foundations, tooling or documentation of modding our game\", associate game director Paweł Sasko wrote on X.\n\nAnd let's be real, that's a pretty big deal. Think about it: ten years ago, telling someone you were a video game modder probably conjured up a societal image of a guy with a somewhat impressive neckbeard, living in his parents' basement and named xX_Darklord420_Xx.\n\nNo shade, but that's not exactly the most glamorous reputation.\n\nBut times have changed. Modding has become a massive part of gaming culture, from communities who create tiny game improvements to communities who overhaul the entire product. They truly extend the lifespan of games, keep gamers engaged and sometimes even fix things developers haven't managed to do, or are not bothered to try.\n\nSeeing a major studio actually acknowledge these people in its official credits is pretty damn cool. CD Projekt Red is recognising the people who help make its games bigger, better and more alive. And that's something worth celebrating.",
+        "why_it_matters_for_brands": "Fans who improve your product for free now expect public credit, and giving it costs almost nothing.",
+        "what_brands_can_do": [
+          "Credit fan creators by name in release notes, packaging or campaign end cards when their work shaped what you ship.",
+          "Set up a clear process for spotting, contacting and crediting community makers before you borrow their ideas.",
+          "Invite your most active fan creators into a co-credited drop rather than hiring an agency to imitate them."
+        ]
+      },
+      {
+        "trend": "Medieval folklore meets modern design",
+        "category": "art",
+        "what_is_happening": "It's time we talk about the elephant in the room. And we're not talking about the scary rise of AI and the fact that we have pretty much entered the singularity. No. We're talking about medieval folklore! But without the diseases and relatively short lifespan.\n\nMilan studio BGGB, led by Sara Bologna and Luca Gruber, mixes medieval bestiaries and Slovenian dragon folklore with research into data centres, lithium mining and e-waste in its Arquà Manuscript Collection, designboom reports. Yes, that is a real sentence. The bench, chair, cabinet and wallpaper were made at Center Rog in Ljubljana, using AI-assisted workflows alongside traditional wood and textile craft.",
+        "why_it_matters_for_brands": "Designers are turning to myth and craftsmanship to expose the physical impact of AI, offering brands a more honest way to talk about the technology they use.",
+        "what_brands_can_do": [
+          "Show the materials, energy and labour behind your digital products instead of presenting them as weightless.",
+          "Commission designers to turn your supply chain or data footprint into objects people can touch and discuss.",
+          "Credit both the AI tools and the human craft when you use them together, rather than hiding either."
+        ]
+      },
+      {
+        "trend": "One-country drops build global desire",
+        "category": "fashion",
+        "what_is_happening": "Let's talk about the wonderful world of streetwear. Many brands still prefer to focus on limited pieces. And with the newest Palace and The North Face Purple Label collab (their third joint collection), it got even more limited. Their nine-piece limited line called \"The City with Purple Wind, Again\", releasing on the 19th of December, will only be available in select stores in Japan. Purple Label is The North Face's Japan-only imprint made with nanamica, and the drop follows days after Palace's latest Carhartt WIP collaboration, Hypebeast and Opumo report.\n\nThe game has changed! And when it comes to street- and sneakerwear, it already has for a while. Apparently, being able to buy something is no longer a requirement for wanting it. Because nothing says \"must-have\" quite like being geographically excluded from purchasing it. If you thought getting your hands on a limited drop was difficult, you should try being on the wrong continent. And even if you manage to make it to the right store, in the right country, on the right continent, better make sure you are in line five days before its release. Because that's the only way you'd be able to get your hands on it. Scarcity works! (Just not with my money. It's scarce and not at all working out for me.)",
+        "why_it_matters_for_brands": "Restricting where a product is sold, not just how many, gives fans everywhere else a reason to talk about it.",
+        "what_brands_can_do": [
+          "Launch one limited product only in a single city or country and let resale and social chatter carry it abroad.",
+          "Partner with a regional line of a global brand to create something the rest of the world cannot easily buy.",
+          "Return to a collaboration that worked with a new chapter, instead of chasing a new partner every season."
+        ]
+      }
+    ],
+    "intro": "New week alert! And you already know what that means. More work, more bills, more coffee, less sleep and the ever-growing pile of things we promised ourselves we'd get done in the week prior. Classic. Might as well brighten the week with some quality trend insights. Thank us later! (We accept verbal compliments as well as cash payments and a pat on the back.)"
+  }
+}
