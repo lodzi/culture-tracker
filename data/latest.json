@@ -1,32 +1,184 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-22T13:43:59.428Z",
-    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "generatedAt": "2026-12-23T13:25:12.695Z",
+    "intro": "3 categorieën · 4 trends · laatste 24u",
     "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Songwriting Credit Disputes Become Public Theatre",
+            "summary": "Charli XCX en Sky Ferreira voeren een openbare geschil over songwriting-origine voor 'Wuthering Heights', met audio-snippets, drafts en privéteksten online gedeeld. Dit is niet de eerste keer; het herhaalt Aprils beschuldigingen.",
+            "why_it_matters": "Songwriting ownership wordt een culturele battleground waar macht, geslacht en IP-narratief botsen; transparantie-performantie vervangt juridische stille regelingen.",
+            "strategic_signal": "Collaboratie-marketing met vrouwelijke artiesten vereist nu expliciete credit-frameworks en openbare erkenning vóór release; ambiguïteit is toxisch voor brand-partnership.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Pitchfork News",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Charli xcx Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+                "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
+                "source": "Pitchfork News",
+                "published": "2026-12-23T12:25:25.000Z"
+              },
+              {
+                "title": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
+                "url": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
+                "source": "Billboard",
+                "published": "2026-12-23T05:30:21.000Z"
+              },
+              {
+                "title": "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
+                "url": "https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-23T04:38:09.000Z"
+              },
+              {
+                "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+                "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+                "source": "Variety",
+                "published": "2026-12-23T03:57:59.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fashion",
+        "label": "Fashion",
+        "insights": [
+          {
+            "trend": "Nike's LeBron Conflict Signals Athlete-Brand Renegotiation",
+            "summary": "Nike weegt het droppen van LeBron James over zijn aandeel in de Futures-liga (een rivaal-basketballeague). LeBron onderhandelt over het dissolveren van zijn stake om het conflict op te lossen.",
+            "why_it_matters": "Dit toont dat athlete-ownership in alternatieve competities nu brand-loyaliteit bedreigt; de klassieke endorsement-paradigma (athlete gehoorzaamt brand) verschuift naar power-balans onderhandeling.",
+            "strategic_signal": "Voor merken met athlete-ambassadors: map hun side-ventures actief in contracten; 'conflicting brand universe'-clausules zijn niet meer back-office details maar core risk-management.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Adweek",
+              "Bruzz",
+              "Deadline",
+              "Dezeen",
+              "Digiday",
+              "Fast Company",
+              "GQ",
+              "Google News BE Festivals",
+              "Hypebeast",
+              "Kotaku",
+              "Sneaker News",
+              "Wikipedia Trending EN",
+              "Yanko Design"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "2027 PDC World Darts Championship",
+                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-23T13:24:53.291Z"
+              },
+              {
+                "title": "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
+                "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
+                "source": "Kotaku",
+                "published": "2026-12-23T12:15:13.000Z"
+              },
+              {
+                "title": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
+                "url": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
+                "source": "Deadline",
+                "published": "2026-12-23T11:14:15.000Z"
+              },
+              {
+                "title": "Fondazione Prada Anchors Its 2027 Milan Calendar With Cindy Sherman and Wes Anderson",
+                "url": "https://hypebeast.com/2026/12/fondazione-prada-2027-milan-exhibition-cindy-sherman-wes-anderson",
+                "source": "Hypebeast",
+                "published": "2026-12-23T09:47:04.000Z"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "film",
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Avengers: Doomsday tentpole machine",
-            "summary": "Marvel's Avengers: Doomsday dominates cultural discourse as the studio's post-Endgame tentpole moment, with 879k+ Wikipedia views and ongoing debates about theatrical exclusivity strategies. The film represents Marvel's attempt to recapture ensemble spectacle gravity after years of franchise sprawl.",
-            "why_it_matters": "This signals whether legacy tentpoles can still anchor culture or if superhero fatigue has fundamentally fractured audience investment in team-up narratives.",
-            "strategic_signal": "Brands should monitor the gap between Doomsday's box office vs. cultural conversation depth—if viewers engage transactionally rather than narratively, tentpole-dependent marketing strategies face 2027 viability questions.",
+            "trend": "Legacy Artist Death als Cultural Reckoning",
+            "summary": "Clint Eastwood's dood op 96-jarige leeftijd triggert een bredere reflectie op zijn filmische erfenis en politieke ambivalentie. Meerdere bronnen analyseren hoe hij decennialang Republican én Democratic approval verwierf, totdat dat narratief fractureerde.",
+            "why_it_matters": "Dit signaleert dat Hollywood-iconen niet langer moreel neutraal kunnen blijven; hun legacy wordt gefilterd door hedendaagse politieke polarisatie en ethische standaarden.",
+            "strategic_signal": "Merk-partnerships met culturele figuren vereisen nu proactief heritage-management: wat betekent hun erfenis voor jouw brand als die figuur controversieel wordt herdefineerd?",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "GQ",
+              "IndieWire",
+              "Quartz",
+              "The Hollywood Reporter",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Clint Eastwood, the 'Dirty Harry' star and Oscar-winning director, dies at 96",
+                "url": "https://qz.com/clint-eastwood-dies-96-dirty-harry-director-122326",
+                "source": "Quartz",
+                "published": "2026-12-23T13:10:10.000Z"
+              },
+              {
+                "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
+                "url": "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/",
+                "source": "IndieWire",
+                "published": "2026-12-23T12:30:00.000Z"
+              },
+              {
+                "title": "Clint Eastwood Lived For Movies and Never Stopped Making Them",
+                "url": "https://www.gq.com/story/clint-eastwood-obituary",
+                "source": "GQ",
+                "published": "2026-12-23T11:40:20.000Z"
+              },
+              {
+                "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
+                "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-23T08:00:21.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Tentpole Maximalism Dominates Box Office Reality",
+            "summary": "'Avengers: Doomsday' stelt een record van $355M+ promo-investering in, onderbouwd door meer dan $10 miljard domestic box office in 2026. Dit bewijst dat franchise-schaal en tentpole-strategie de enige winbare formule zijn.",
+            "why_it_matters": "De filmmarkt consolideert rond megabudget-IP; midbudget origineel cinema verdwijnt structureel uit theaters, wat topcreative talent naar streaming en niche-platforms dwingt.",
+            "strategic_signal": "Voor merken die 'authenticity' claimen: tentpole-tie-ins zijn niet langer optioneel, maar gatekeepers naar relevantie bij mainstream audiences — plan maximalist partnerships nu voor 2027.",
             "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
-              "A.V. Club",
-              "Ars Technica",
-              "Hypebeast",
-              "Polygon",
-              "The Hollywood Reporter",
+              "Deadline",
+              "IndieWire",
+              "Kotaku",
+              "NME",
+              "Quartz",
               "Wikipedia Trending EN"
             ],
             "trending": true,
@@ -35,27 +187,85 @@
                 "title": "Avengers: Doomsday",
                 "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-22T13:43:46.648Z"
+                "published": "2026-12-23T13:24:53.291Z"
               },
               {
-                "title": "Avengers: Secret Wars",
-                "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-22T13:43:46.648Z"
+                "title": "Sam Altman's Napa Valley ranch upgrades fuel speculation about a doomsday bunker",
+                "url": "https://qz.com/sam-altman-napa-ranch-bunker-speculation-122326",
+                "source": "Quartz",
+                "published": "2026-12-23T13:00:20.000Z"
               },
               {
-                "title": "Marvel Officially Drops Avengers: Doomsday Post-Credits Scene Theater Restriction",
-                "url": "https://www.polygon.com/avengers-doomsday-post-credits-scene-no-longer-exclusive/",
-                "source": "Polygon",
-                "published": "2026-12-22T11:29:37.000Z"
+                "title": "ATEEZ on their “perfect match” ‘Marvel Rivals’ banger ‘Doomsday’ and favourite video games",
+                "url": "https://www.nme.com/features/music-interviews/ateez-interview-seonghwa-yunho-yeosang-marvel-rivals-doomsday-video-games-3979765",
+                "source": "NME",
+                "published": "2026-12-23T11:58:53.000Z"
               },
               {
-                "title": "'Avengers: Doomsday' Proves Marvel Still Can’t Move On From 'Endgame'",
-                "url": "https://www.polygon.com/avengers-doomsday-marvel-cant-move-on-from-endgame/",
-                "source": "Polygon",
-                "published": "2026-12-22T11:00:18.000Z"
+                "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+                "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+                "source": "Deadline",
+                "published": "2026-12-23T05:02:17.000Z"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2026-12-23T13:25:15.063Z",
+    "megaTrends": [
+      {
+        "trend": "Power Dynamics: Artists Reclaim Control",
+        "summary": "Zowel in muziek als fashion zien we een verschuiving waarbij creatieven (songwriters, athletes) openlijk hun machtspositie tegenover grote institutionele partners heroverwegen. Dit uit zich via publieke conflicten die voorheen achter gesloten deuren bleven.",
+        "why_it_matters": "Dit signaleert een fundamentele heronderhandeling van wie de waarde van culturele output controleert in het post-digitale tijdperk.",
+        "categories": [
+          "music",
+          "fashion"
+        ],
+        "strength": "matig"
+      }
+    ]
+  },
+  "weekly": {
+    "generatedAt": "2026-12-23T13:25:50.774Z",
+    "daysAnalyzed": 7,
+    "intro": "5 categorieën · 8 patronen · laatste 7 dagen",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy-acts als Cultureel Continuïteitstotem",
+            "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
+            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making — mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Maximalist Auteur als Tentpole Standaard",
+            "summary": "Denis Villeneuve duikt vijf keer op in zeven dagen als referentiepunt voor een nieuw type blockbuster: visueel ambitieus, auteursgedreven én commercieel dominant. Dit signaleert een verschuiving waarbij de 'prestige auteur' de franchise-machine begint te vervangen als box office-anker.",
+            "why_it_matters": "Merken die willen associëren met cultureel gezaghebbend entertainment moeten zich herbeschikken richting auteurgedreven IP in plaats van reflexmatig superhero-franchise denken.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Superhero Fatigue Bereikt Omslagpunt",
+            "summary": "Franchise-vermoeidheid rondom superheroes verschijnt vier keer over meerdere dagen als 'piekend' signaal, maar begint in de trends-categorie al als 'afbouwend' te worden gelabeld. Dit suggereert dat het publiek én de kritiek actief op zoek zijn naar alternatieven voor het dominante franchise-model.",
+            "why_it_matters": "Voor merken die hun identiteit koppelen aan superhero-IP is dit een strategisch alarmsignaal: de culturele vanzelfsprekendheid van dit genre verdampt, en positionering via franchise-associatie verliest symbolische waarde.",
+            "momentum": "afvlakkend"
+          },
+          {
+            "trend": "Immersive Documentaire via Spatial Computing",
+            "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
+            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren — vroeg positioneren levert first-mover voordeel op.",
+            "momentum": "versnellend"
           }
         ]
       },
@@ -64,47 +274,40 @@
         "label": "Internet",
         "insights": [
           {
-            "trend": "AI training ethics becomes brand liability",
-            "summary": "Major tech players (Epic Games, OpenAI) are publicly restricting AI training on proprietary content while simultaneously investing in AI infrastructure, exposing the hypocrisy between AI evangelism and data protectionism. This contradicts earlier tech industry consensus around open-source training pipelines.",
-            "why_it_matters": "The gap between AI adoption rhetoric and actual data gatekeeping reveals that content creators now view their IP as leverage—shifting power dynamics and creating new negotiation frameworks for media brands.",
-            "strategic_signal": "For the next 2–4 weeks, expect policy announcements from media companies clarifying their AI content-use terms; brands should audit whether their licensing agreements already include AI-training carve-outs.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Ars Technica",
-              "Digiday",
-              "Eurogamer",
-              "MIT Tech Review",
-              "Marketing Dive"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-                "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-                "source": "MIT Tech Review",
-                "published": "2026-12-22T13:10:00.000Z"
-              },
-              {
-                "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-                "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-                "source": "Eurogamer",
-                "published": "2026-12-22T11:07:10.000Z"
-              },
-              {
-                "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
-                "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-                "source": "Digiday",
-                "published": "2026-12-22T05:01:00.000Z"
-              },
-              {
-                "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-                "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-                "source": "Ars Technica",
-                "published": "2026-12-21T19:08:04.000Z"
-              }
-            ]
+            "trend": "AI Trainingsethiek als Merkrisico",
+            "summary": "Het signaal 'AI training ethics becomes brand liability' verschijnt als opkomend en markeert een culturele kanteling waarbij consumenten en press AI niet langer beoordelen op output-kwaliteit, maar op de ethische herkomst van trainingsdata. Wat begon als een niche-juridisch debat verplaatst zich naar mainstream merkperceptie.",
+            "why_it_matters": "Merken die AI integreren zonder transparantie over trainingsdata lopen reëel reputatierisico naarmate dit onderwerp van expert-discours naar publieke accountability verschuift.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Gedwongen AI Beleid Erodeert Vertrouwen",
+            "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
+            "why_it_matters": "In gaming — een sector die draait op community trust — kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Indie Sector Existentiële Crisis met Kapitaalterugkeer",
+            "summary": "Het signaal over indie-ontwikkelaars in existentiële crisis gecombineerd met terugkerend kapitaal schetst een paradox: de creatieve laag staat onder druk terwijl investeerders herpositioneren. Dit suggereert een consolidatiefase waarbij indie-gaming herschikt wordt rondom nieuwe financieringsmodellen.",
+            "why_it_matters": "Merken en platformen die nu strategisch kiezen voor indie-partnerships kunnen profiteren van een window waarbij creatief talent beschikbaar is tegen lagere barrières maar culturele relevantie hoog blijft.",
+            "momentum": "stabiel"
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Maximalist IP als Cross-Categorie Standaard",
+            "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
+            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert — een zeldzame driehoek in populaire cultuur.",
+            "momentum": "versnellend"
           }
         ]
       }
