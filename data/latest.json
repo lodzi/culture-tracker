@@ -1,58 +1,61 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-23T13:25:12.695Z",
-    "intro": "3 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-12-24T13:31:43.607Z",
+    "intro": "4 categorieën · 4 trends · laatste 24u",
     "categories": [
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Songwriting Credit Disputes Become Public Theatre",
-            "summary": "Charli XCX en Sky Ferreira voeren een openbare geschil over songwriting-origine voor 'Wuthering Heights', met audio-snippets, drafts en privéteksten online gedeeld. Dit is niet de eerste keer; het herhaalt Aprils beschuldigingen.",
-            "why_it_matters": "Songwriting ownership wordt een culturele battleground waar macht, geslacht en IP-narratief botsen; transparantie-performantie vervangt juridische stille regelingen.",
-            "strategic_signal": "Collaboratie-marketing met vrouwelijke artiesten vereist nu expliciete credit-frameworks en openbare erkenning vóór release; ambiguïteit is toxisch voor brand-partnership.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
+            "trend": "Legacy Artist Death als Cultural Reckoning Moment",
+            "summary": "Robert Bell (Blue Nile co-founder) en andere legacy artist deaths triggeren uitgebreide media coverage en retrospectives die artistieke impact herevalueren. Deze doden worden gepresenteerd als cultural turning points met uitgebreide Wikipedia engagement en cross-media aandacht.",
+            "why_it_matters": "Legacy artist deaths zijn verschoven van biografische events naar publieke culturele reflectie. Ze dwingen rethinking van genregeschiedenis en creativiteit, en geven indie/art-pop erfenis opnieuw legitimiteit in een tentpole-gedomineerde cultuur.",
+            "strategic_signal": "Voor muziek- en cultuurmerken: gebruik de komende 2 weken legacy artist retrospectives als ingang voor authenticiteitscampaigns; positioneer rond 'indie spirit' en 'artistic legacy' tegen mainstream franchise dominantie.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
             "sources": [
               "Billboard",
-              "Consequence",
-              "Pitchfork News",
+              "IndieWire",
+              "NME",
+              "Rock Paper Shotgun",
               "The Hollywood Reporter",
-              "Variety"
+              "Variety",
+              "WWD",
+              "Wired"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Charli xcx Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
-                "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
-                "source": "Pitchfork News",
-                "published": "2026-12-23T12:25:25.000Z"
+                "title": "Samaritans to close music festival service after more than 50 years",
+                "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
+                "source": "NME",
+                "published": "2026-12-24T10:16:54.000Z"
               },
               {
-                "title": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
-                "url": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
-                "source": "Billboard",
-                "published": "2026-12-23T05:30:21.000Z"
+                "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+                "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+                "source": "Wired",
+                "published": "2026-12-24T10:00:00.000Z"
               },
               {
-                "title": "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
-                "url": "https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-23T04:38:09.000Z"
+                "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
+                "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
+                "source": "NME",
+                "published": "2026-12-24T09:33:53.000Z"
               },
               {
-                "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
-                "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+                "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+                "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
                 "source": "Variety",
-                "published": "2026-12-23T03:57:59.000Z"
+                "published": "2026-12-24T03:51:12.000Z"
               }
             ]
           }
@@ -63,53 +66,37 @@
         "label": "Fashion",
         "insights": [
           {
-            "trend": "Nike's LeBron Conflict Signals Athlete-Brand Renegotiation",
-            "summary": "Nike weegt het droppen van LeBron James over zijn aandeel in de Futures-liga (een rivaal-basketballeague). LeBron onderhandelt over het dissolveren van zijn stake om het conflict op te lossen.",
-            "why_it_matters": "Dit toont dat athlete-ownership in alternatieve competities nu brand-loyaliteit bedreigt; de klassieke endorsement-paradigma (athlete gehoorzaamt brand) verschuift naar power-balans onderhandeling.",
-            "strategic_signal": "Voor merken met athlete-ambassadors: map hun side-ventures actief in contracten; 'conflicting brand universe'-clausules zijn niet meer back-office details maar core risk-management.",
+            "trend": "Luxury Power Consolidation: Arnault-Dior Simplification",
+            "summary": "Arnault Familie zet tender offer in voor Christian Dior SE aandelen tegen €426/share als onderdeel van groepstructuurvereenvoudiging. Dit markeert intensifiering van luxury conglomerate control via Familie-centralisatie.",
+            "why_it_matters": "Dit signaleert dat luxury mode-ownership steeds meer gecentraliseerd wordt onder single-family control. Merk autonomie erodeert, wat implicaties heeft voor creatieve vrijheid en hoe luxury merken zich positioneren in culturele narratieven.",
+            "strategic_signal": "Voor luxury-merken: verwacht meer directieve brand control komende maanden; positioneer rond 'heritage' en 'family vision' eerder dan creatieve rebellie — dat blijkt nu zakelijk risico.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Adweek",
-              "Bruzz",
-              "Deadline",
-              "Dezeen",
-              "Digiday",
-              "Fast Company",
-              "GQ",
-              "Google News BE Festivals",
+              "Design Boom",
               "Hypebeast",
-              "Kotaku",
-              "Sneaker News",
-              "Wikipedia Trending EN",
-              "Yanko Design"
+              "WWD"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "2027 PDC World Darts Championship",
-                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-23T13:24:53.291Z"
+                "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
+                "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
+                "source": "Design Boom",
+                "published": "2026-12-24T11:35:50.000Z"
               },
               {
-                "title": "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
-                "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
-                "source": "Kotaku",
-                "published": "2026-12-23T12:15:13.000Z"
-              },
-              {
-                "title": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
-                "url": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
-                "source": "Deadline",
-                "published": "2026-12-23T11:14:15.000Z"
-              },
-              {
-                "title": "Fondazione Prada Anchors Its 2027 Milan Calendar With Cindy Sherman and Wes Anderson",
-                "url": "https://hypebeast.com/2026/12/fondazione-prada-2027-milan-exhibition-cindy-sherman-wes-anderson",
+                "title": "Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share",
+                "url": "https://hypebeast.com/2026/12/arnault-family-christian-dior-426-euro-tender-offer-lvmh",
                 "source": "Hypebeast",
-                "published": "2026-12-23T09:47:04.000Z"
+                "published": "2026-12-24T11:00:17.000Z"
+              },
+              {
+                "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
+                "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
+                "source": "WWD",
+                "published": "2026-12-23T21:16:12.000Z"
               }
             ]
           }
@@ -120,111 +107,101 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Legacy Artist Death als Cultural Reckoning",
-            "summary": "Clint Eastwood's dood op 96-jarige leeftijd triggert een bredere reflectie op zijn filmische erfenis en politieke ambivalentie. Meerdere bronnen analyseren hoe hij decennialang Republican én Democratic approval verwierf, totdat dat narratief fractureerde.",
-            "why_it_matters": "Dit signaleert dat Hollywood-iconen niet langer moreel neutraal kunnen blijven; hun legacy wordt gefilterd door hedendaagse politieke polarisatie en ethische standaarden.",
-            "strategic_signal": "Merk-partnerships met culturele figuren vereisen nu proactief heritage-management: wat betekent hun erfenis voor jouw brand als die figuur controversieel wordt herdefineerd?",
-            "trajectory": "piekend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Billboard",
-              "Consequence",
-              "Deadline",
-              "GQ",
-              "IndieWire",
-              "Quartz",
-              "The Hollywood Reporter",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Clint Eastwood, the 'Dirty Harry' star and Oscar-winning director, dies at 96",
-                "url": "https://qz.com/clint-eastwood-dies-96-dirty-harry-director-122326",
-                "source": "Quartz",
-                "published": "2026-12-23T13:10:10.000Z"
-              },
-              {
-                "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
-                "url": "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/",
-                "source": "IndieWire",
-                "published": "2026-12-23T12:30:00.000Z"
-              },
-              {
-                "title": "Clint Eastwood Lived For Movies and Never Stopped Making Them",
-                "url": "https://www.gq.com/story/clint-eastwood-obituary",
-                "source": "GQ",
-                "published": "2026-12-23T11:40:20.000Z"
-              },
-              {
-                "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
-                "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-23T08:00:21.000Z"
-              }
-            ]
-          },
-          {
             "trend": "Tentpole Maximalism Dominates Box Office Reality",
-            "summary": "'Avengers: Doomsday' stelt een record van $355M+ promo-investering in, onderbouwd door meer dan $10 miljard domestic box office in 2026. Dit bewijst dat franchise-schaal en tentpole-strategie de enige winbare formule zijn.",
-            "why_it_matters": "De filmmarkt consolideert rond megabudget-IP; midbudget origineel cinema verdwijnt structureel uit theaters, wat topcreative talent naar streaming en niche-platforms dwingt.",
-            "strategic_signal": "Voor merken die 'authenticity' claimen: tentpole-tie-ins zijn niet langer optioneel, maar gatekeepers naar relevantie bij mainstream audiences — plan maximalist partnerships nu voor 2027.",
+            "summary": "Avengers: Doomsday en Dune: Part Three pushen recordbrekende box office resultaten, vooral in emerging markets zoals India waar franchises 'naar een ander niveau' zijn gegaan. De megabudget superhero- en sci-fi films dicteren globale filmkalenders en consumer spending patterns.",
+            "why_it_matters": "Dit signaleert dat mainstream filmcultuur volledig gedomineerd wordt door intellectuele eigendom en franchise-zekerheid. Originele narratieven verdwijnen uit het primaire bioscoopecosysteem, wat consumptiepatronen en storytelling normen herdefineert.",
+            "strategic_signal": "Merken kunnen de komende weken strategisch aanhaken bij tentpole release cycles (Dune 3, Avengers Secret Wars) voor co-marketing, maar moeten voorzichtig zijn met 'origineel'-positionering: die resonantie is nu beperkt tot niche audiences.",
             "trajectory": "piekend",
-            "daysActive": 2,
+            "daysActive": 3,
             "isNew": false,
             "sources": [
+              "Billboard",
               "Deadline",
+              "Design Boom",
+              "GQ",
               "IndieWire",
-              "Kotaku",
-              "NME",
-              "Quartz",
-              "Wikipedia Trending EN"
+              "The Hollywood Reporter",
+              "The Verge",
+              "Variety",
+              "WWD"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Avengers: Doomsday",
-                "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-23T13:24:53.291Z"
+                "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+                "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+                "source": "The Verge",
+                "published": "2026-12-24T13:00:00.000Z"
               },
               {
-                "title": "Sam Altman's Napa Valley ranch upgrades fuel speculation about a doomsday bunker",
-                "url": "https://qz.com/sam-altman-napa-ranch-bunker-speculation-122326",
-                "source": "Quartz",
-                "published": "2026-12-23T13:00:20.000Z"
+                "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
+                "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
+                "source": "WWD",
+                "published": "2026-12-24T10:00:00.000Z"
               },
               {
-                "title": "ATEEZ on their “perfect match” ‘Marvel Rivals’ banger ‘Doomsday’ and favourite video games",
-                "url": "https://www.nme.com/features/music-interviews/ateez-interview-seonghwa-yunho-yeosang-marvel-rivals-doomsday-video-games-3979765",
-                "source": "NME",
-                "published": "2026-12-23T11:58:53.000Z"
+                "title": "Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-24T01:11:16.000Z"
               },
               {
-                "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
-                "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-                "source": "Deadline",
-                "published": "2026-12-23T05:02:17.000Z"
+                "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
+                "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
+                "source": "Variety",
+                "published": "2026-12-24T00:55:00.000Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-23T13:25:15.063Z",
-    "megaTrends": [
+      },
       {
-        "trend": "Power Dynamics: Artists Reclaim Control",
-        "summary": "Zowel in muziek als fashion zien we een verschuiving waarbij creatieven (songwriters, athletes) openlijk hun machtspositie tegenover grote institutionele partners heroverwegen. Dit uit zich via publieke conflicten die voorheen achter gesloten deuren bleven.",
-        "why_it_matters": "Dit signaleert een fundamentele heronderhandeling van wie de waarde van culturele output controleert in het post-digitale tijdperk.",
-        "categories": [
-          "music",
-          "fashion"
-        ],
-        "strength": "matig"
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "Meta Smart Glasses: Regulatory Pushback Accelerates",
+            "summary": "Nederlandse rechtbank ordent Meta onmiddellijk te stoppen met verkoop van smart glasses vanwege privacy-schendingen; reguleringsconflict rond biometrische data-capture wordt nu juridisch precedent. Dit markeert shift van tech-optimisme naar enforcement.",
+            "why_it_matters": "Dit signaleert dat wearable tech met camera's cultureel en juridisch onacceptabel wordt. Privacy normen hernormaliseren zich tegen surveillance capitalism, wat consumer trust en brand positioning rond 'smart' devices fundamenteel verandert.",
+            "strategic_signal": "Tech- en lifestyle merken moeten de komende 2-4 weken privacy-first messaging front-and-center zetten; positioneer tegen surveillance door transparantie over data use te benadrukken, niet product features.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Hypebeast",
+              "NME",
+              "The Verge",
+              "Wired"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands",
+                "url": "https://hypebeast.com/2026/12/meta-smart-glasses-netherlands-sales-ban-amsterdam-court",
+                "source": "Hypebeast",
+                "published": "2026-12-24T12:38:31.000Z"
+              },
+              {
+                "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+                "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+                "source": "The Verge",
+                "published": "2026-12-24T12:34:55.000Z"
+              },
+              {
+                "title": "Ricky Gervais shares thoughts on new BBC licence fee: “Where does it stop?”",
+                "url": "https://www.nme.com/news/tv/ricky-gervais-shares-thoughts-on-new-bbc-licence-fee-where-does-it-stop-3979877",
+                "source": "NME",
+                "published": "2026-12-24T11:47:13.000Z"
+              },
+              {
+                "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+                "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+                "source": "Wired",
+                "published": "2026-12-24T11:00:00.000Z"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -240,7 +217,7 @@
           {
             "trend": "Legacy-acts als Cultureel Continuïteitstotem",
             "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
-            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making — mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
+            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making, mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
             "momentum": "versnellend"
           }
         ]
@@ -264,7 +241,7 @@
           {
             "trend": "Immersive Documentaire via Spatial Computing",
             "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
-            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren — vroeg positioneren levert first-mover voordeel op.",
+            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren. Vroeg positioneren levert first-mover voordeel op.",
             "momentum": "versnellend"
           }
         ]

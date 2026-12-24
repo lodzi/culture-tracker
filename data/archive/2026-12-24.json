@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-24",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-24T13:31:43.607Z",
+    "intro": "4 categorieën · 4 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy Artist Death als Cultural Reckoning Moment",
+            "summary": "Robert Bell (Blue Nile co-founder) en andere legacy artist deaths triggeren uitgebreide media coverage en retrospectives die artistieke impact herevalueren. Deze doden worden gepresenteerd als cultural turning points met uitgebreide Wikipedia engagement en cross-media aandacht.",
+            "why_it_matters": "Legacy artist deaths zijn verschoven van biografische events naar publieke culturele reflectie. Ze dwingen rethinking van genregeschiedenis en creativiteit, en geven indie/art-pop erfenis opnieuw legitimiteit in een tentpole-gedomineerde cultuur.",
+            "strategic_signal": "Voor muziek- en cultuurmerken: gebruik de komende 2 weken legacy artist retrospectives als ingang voor authenticiteitscampaigns; positioneer rond 'indie spirit' en 'artistic legacy' tegen mainstream franchise dominantie.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "IndieWire",
+              "NME",
+              "Rock Paper Shotgun",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD",
+              "Wired"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Samaritans to close music festival service after more than 50 years",
+                "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
+                "source": "NME",
+                "published": "2026-12-24T10:16:54.000Z"
+              },
+              {
+                "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+                "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+                "source": "Wired",
+                "published": "2026-12-24T10:00:00.000Z"
+              },
+              {
+                "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
+                "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
+                "source": "NME",
+                "published": "2026-12-24T09:33:53.000Z"
+              },
+              {
+                "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+                "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
+                "source": "Variety",
+                "published": "2026-12-24T03:51:12.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fashion",
+        "label": "Fashion",
+        "insights": [
+          {
+            "trend": "Luxury Power Consolidation: Arnault-Dior Simplification",
+            "summary": "Arnault Familie zet tender offer in voor Christian Dior SE aandelen tegen €426/share als onderdeel van groepstructuurvereenvoudiging. Dit markeert intensifiering van luxury conglomerate control via Familie-centralisatie.",
+            "why_it_matters": "Dit signaleert dat luxury mode-ownership steeds meer gecentraliseerd wordt onder single-family control. Merk autonomie erodeert, wat implicaties heeft voor creatieve vrijheid en hoe luxury merken zich positioneren in culturele narratieven.",
+            "strategic_signal": "Voor luxury-merken: verwacht meer directieve brand control komende maanden; positioneer rond 'heritage' en 'family vision' eerder dan creatieve rebellie — dat blijkt nu zakelijk risico.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Design Boom",
+              "Hypebeast",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
+                "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
+                "source": "Design Boom",
+                "published": "2026-12-24T11:35:50.000Z"
+              },
+              {
+                "title": "Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share",
+                "url": "https://hypebeast.com/2026/12/arnault-family-christian-dior-426-euro-tender-offer-lvmh",
+                "source": "Hypebeast",
+                "published": "2026-12-24T11:00:17.000Z"
+              },
+              {
+                "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
+                "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
+                "source": "WWD",
+                "published": "2026-12-23T21:16:12.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Tentpole Maximalism Dominates Box Office Reality",
+            "summary": "Avengers: Doomsday en Dune: Part Three pushen recordbrekende box office resultaten, vooral in emerging markets zoals India waar franchises 'naar een ander niveau' zijn gegaan. De megabudget superhero- en sci-fi films dicteren globale filmkalenders en consumer spending patterns.",
+            "why_it_matters": "Dit signaleert dat mainstream filmcultuur volledig gedomineerd wordt door intellectuele eigendom en franchise-zekerheid. Originele narratieven verdwijnen uit het primaire bioscoopecosysteem, wat consumptiepatronen en storytelling normen herdefineert.",
+            "strategic_signal": "Merken kunnen de komende weken strategisch aanhaken bij tentpole release cycles (Dune 3, Avengers Secret Wars) voor co-marketing, maar moeten voorzichtig zijn met 'origineel'-positionering: die resonantie is nu beperkt tot niche audiences.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Deadline",
+              "Design Boom",
+              "GQ",
+              "IndieWire",
+              "The Hollywood Reporter",
+              "The Verge",
+              "Variety",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+                "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+                "source": "The Verge",
+                "published": "2026-12-24T13:00:00.000Z"
+              },
+              {
+                "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
+                "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
+                "source": "WWD",
+                "published": "2026-12-24T10:00:00.000Z"
+              },
+              {
+                "title": "Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-24T01:11:16.000Z"
+              },
+              {
+                "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
+                "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
+                "source": "Variety",
+                "published": "2026-12-24T00:55:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "Meta Smart Glasses: Regulatory Pushback Accelerates",
+            "summary": "Nederlandse rechtbank ordent Meta onmiddellijk te stoppen met verkoop van smart glasses vanwege privacy-schendingen; reguleringsconflict rond biometrische data-capture wordt nu juridisch precedent. Dit markeert shift van tech-optimisme naar enforcement.",
+            "why_it_matters": "Dit signaleert dat wearable tech met camera's cultureel en juridisch onacceptabel wordt. Privacy normen hernormaliseren zich tegen surveillance capitalism, wat consumer trust en brand positioning rond 'smart' devices fundamenteel verandert.",
+            "strategic_signal": "Tech- en lifestyle merken moeten de komende 2-4 weken privacy-first messaging front-and-center zetten; positioneer tegen surveillance door transparantie over data use te benadrukken, niet product features.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Hypebeast",
+              "NME",
+              "The Verge",
+              "Wired"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands",
+                "url": "https://hypebeast.com/2026/12/meta-smart-glasses-netherlands-sales-ban-amsterdam-court",
+                "source": "Hypebeast",
+                "published": "2026-12-24T12:38:31.000Z"
+              },
+              {
+                "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+                "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+                "source": "The Verge",
+                "published": "2026-12-24T12:34:55.000Z"
+              },
+              {
+                "title": "Ricky Gervais shares thoughts on new BBC licence fee: “Where does it stop?”",
+                "url": "https://www.nme.com/news/tv/ricky-gervais-shares-thoughts-on-new-bbc-licence-fee-where-does-it-stop-3979877",
+                "source": "NME",
+                "published": "2026-12-24T11:47:13.000Z"
+              },
+              {
+                "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+                "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+                "source": "Wired",
+                "published": "2026-12-24T11:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weekly": {
+    "generatedAt": "2026-12-23T13:25:50.774Z",
+    "daysAnalyzed": 7,
+    "intro": "5 categorieën · 8 patronen · laatste 7 dagen",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy-acts als Cultureel Continuïteitstotem",
+            "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
+            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making, mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Maximalist Auteur als Tentpole Standaard",
+            "summary": "Denis Villeneuve duikt vijf keer op in zeven dagen als referentiepunt voor een nieuw type blockbuster: visueel ambitieus, auteursgedreven én commercieel dominant. Dit signaleert een verschuiving waarbij de 'prestige auteur' de franchise-machine begint te vervangen als box office-anker.",
+            "why_it_matters": "Merken die willen associëren met cultureel gezaghebbend entertainment moeten zich herbeschikken richting auteurgedreven IP in plaats van reflexmatig superhero-franchise denken.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Superhero Fatigue Bereikt Omslagpunt",
+            "summary": "Franchise-vermoeidheid rondom superheroes verschijnt vier keer over meerdere dagen als 'piekend' signaal, maar begint in de trends-categorie al als 'afbouwend' te worden gelabeld. Dit suggereert dat het publiek én de kritiek actief op zoek zijn naar alternatieven voor het dominante franchise-model.",
+            "why_it_matters": "Voor merken die hun identiteit koppelen aan superhero-IP is dit een strategisch alarmsignaal: de culturele vanzelfsprekendheid van dit genre verdampt, en positionering via franchise-associatie verliest symbolische waarde.",
+            "momentum": "afvlakkend"
+          },
+          {
+            "trend": "Immersive Documentaire via Spatial Computing",
+            "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
+            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren. Vroeg positioneren levert first-mover voordeel op.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "AI Trainingsethiek als Merkrisico",
+            "summary": "Het signaal 'AI training ethics becomes brand liability' verschijnt als opkomend en markeert een culturele kanteling waarbij consumenten en press AI niet langer beoordelen op output-kwaliteit, maar op de ethische herkomst van trainingsdata. Wat begon als een niche-juridisch debat verplaatst zich naar mainstream merkperceptie.",
+            "why_it_matters": "Merken die AI integreren zonder transparantie over trainingsdata lopen reëel reputatierisico naarmate dit onderwerp van expert-discours naar publieke accountability verschuift.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Gedwongen AI Beleid Erodeert Vertrouwen",
+            "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
+            "why_it_matters": "In gaming — een sector die draait op community trust — kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Indie Sector Existentiële Crisis met Kapitaalterugkeer",
+            "summary": "Het signaal over indie-ontwikkelaars in existentiële crisis gecombineerd met terugkerend kapitaal schetst een paradox: de creatieve laag staat onder druk terwijl investeerders herpositioneren. Dit suggereert een consolidatiefase waarbij indie-gaming herschikt wordt rondom nieuwe financieringsmodellen.",
+            "why_it_matters": "Merken en platformen die nu strategisch kiezen voor indie-partnerships kunnen profiteren van een window waarbij creatief talent beschikbaar is tegen lagere barrières maar culturele relevantie hoog blijft.",
+            "momentum": "stabiel"
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Maximalist IP als Cross-Categorie Standaard",
+            "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
+            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert — een zeldzame driehoek in populaire cultuur.",
+            "momentum": "versnellend"
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-24T09:46:15.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Record hype meets record-low reviews",
+        "category": "film",
+        "what_is_happening": "Avengers: Doomsday opened to an estimated $365M in North America, the biggest domestic opening weekend ever, after a promo campaign that Deadline says set a record at more than $355M. At the same time, The Hollywood Reporter says critics worldwide gave it franchise-low review scores.",
+        "why_it_matters_for_brands": "Marketing can still buy a record opening weekend, but it cannot buy the reviews that follow.",
+        "what_brands_can_do": [
+          "Measure launch success beyond week one by tracking sentiment and repeat purchase alongside opening numbers.",
+          "Protect part of the launch budget for the product itself, because reviews will expose any gap in quality.",
+          "Prepare a plan for strong sales with weak reviews, so your team does not overclaim success in public."
+        ]
+      },
+      {
+        "trend": "Sponsors police their athletes' side investments",
+        "category": "fashion",
+        "what_is_happening": "Nike has ended its lifetime partnership with Kevin Durant over his stake in the Futures Basketball League, a new youth circuit that competes with Nike's own youth programmes, ESPN and Forbes report. After Bloomberg reported that Nike had also discussed cutting ties with LeBron James, James sold his stake and posted on X: \"Just so there is no confusion, nothing is changing with Nike and me.\"",
+        "why_it_matters_for_brands": "Athletes now invest in businesses of their own, and a sponsor can treat those investments as competition, even under a lifetime deal.",
+        "what_brands_can_do": [
+          "Write clear rules on competing investments into ambassador contracts, so athletes know the limits before they invest.",
+          "Ask ambassadors to flag new business stakes early, and settle conflicts privately before they become headlines.",
+          "Back promising athlete ventures as a partner where possible, rather than forcing a public choice between brand and business."
+        ]
+      },
+      {
+        "trend": "Fashion foundations program the culture calendar",
+        "category": "art",
+        "what_is_happening": "Fondazione Prada has built its 2027 Milan programme around Cindy Sherman, opening on 8 April, and Wes Anderson's \"The Archives\", opening on 4 November, alongside Cyprien Gaillard and Wade Guyton. Miuccia Prada says the foundation will stay \"a laboratory of ideas\" and wants to \"welcome a broader public\".",
+        "why_it_matters_for_brands": "A fashion house earns cultural standing by choosing whom to show, not by putting its logo on someone else's event.",
+        "what_brands_can_do": [
+          "Plan a cultural programme a year ahead and announce it early, so audiences can put it in their diaries.",
+          "Choose artists from outside your category, so the programme shows taste rather than advertising.",
+          "Give the programme its own name and space, separate from product launches and sales moments."
+        ]
+      }
+    ]
+  }
+}
