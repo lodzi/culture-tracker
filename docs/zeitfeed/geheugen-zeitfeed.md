@@ -1,12 +1,13 @@
 # Geheugen — Zeitfeed Weekly
 
-_Laatst bijgewerkt: 17 december 2026. Na elke verzending de nieuwe 3 topics bovenaan toevoegen._
+_Laatst bijgewerkt: 24 december 2026. Na elke verzending de nieuwe 3 topics bovenaan toevoegen._
 
 ## Verstuurde topics (nieuwste eerst)
 Gebruik deze lijst om herhaling te vermijden: topics en thema's van de laatste 8 weken niet opnieuw voorstellen zonder echt nieuwe hoek.
 
 | Verzending | Topics [categorie] |
 |---|---|
+| 25 dec | Record hype meets record-low reviews (Avengers: Doomsday, $355M+ promo vs franchise-low reviews) [film] · Sponsors police their athletes' side investments (Nike dropt Kevin Durant, LeBron verkoopt stake Futures Basketball League, gevoelig) [fashion] · Fashion foundations program the culture calendar (Fondazione Prada 2027: Cindy Sherman, Wes Anderson) [art] |
 | 18 dec | Modders written into the credits (Cyberpunk 2077, CD Projekt Red) [gaming] · Medieval folklore meets modern design (BGGB, Arquà Manuscript Collection) [art] · One-country drops build global desire (Palace x The North Face Purple Label, Japan-only) [fashion] |
 | 11 dec | Film fans' diaries become media assets (NYT koopt Letterboxd) [internet] · Analogue becomes the premium proof (Kodak microfilm, Cliff Booth, Analogue) [trends] · Ralph Lauren runs like a studio (David Lauren, PoloFest) [fashion] |
 | 4 dec | Game soundtracks top the album charts (GTA VI, Billboard 200) [gaming] · Nike turns Christmas into release season (Dunk Christmas, Caitlin Clark, Kith) [fashion] · Dune ends instead of extending (Villeneuve) [film] |
