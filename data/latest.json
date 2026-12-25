@@ -1,61 +1,116 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-24T13:31:43.607Z",
-    "intro": "4 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-12-25T13:22:35.231Z",
+    "intro": "3 categorieën · 3 trends · laatste 24u",
     "categories": [
+      {
+        "id": "lokaal",
+        "label": "Lokaal",
+        "insights": [
+          {
+            "trend": "Harry Potter Remake: Nostalgia Clash & Fandom Fragmentation",
+            "summary": "HBO's nieuwe 'Harry Potter and the Philosopher's Stone'-serie genereert tegenstrijdige reacties: kritiek op jaren-90-terugblik versus fandom-enthousiasme, maar ook doodsbedreigingen en boycotoproepen vanuit gekke extremisten. Nederlandse media bespreken dit met mix van bewondering en voorzichtigheid.",
+            "why_it_matters": "Dit toont hoe nostalgie-remakes een legitimiteit-breuk creëren: pubers die het origineel 'bezitten' voelen zich bedreigd, terwijl nieuwe generaties opnieuw kunnen ontdekken. Fandom-polarisatie wordt marketingkracht en risico tegelijk.",
+            "strategic_signal": "Voor IP-reactivaties: segmenteer communicatie naar 'originele fandom' (heritage, easter eggs) en 'new entry' (accessible storytelling) apart om beide groepen te valideren en extreme reacties niet te voeden.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Billboard",
+              "De Tijd Cultuur",
+              "Google News BE TV",
+              "Humo",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+                "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+                "source": "Variety",
+                "published": "2026-12-25T11:00:00.000Z"
+              },
+              {
+                "title": "‘Harry Potter en de steen der wijzen’ op HBO Max is bijwijlen magisch, maar blijft te veel in het verleden hangen",
+                "url": "https://www.humo.be/tv/recensie-harry-potter-en-de-steen-der-wijzen-op-hbo-max~b3f634df/",
+                "source": "Humo",
+                "published": "2026-12-25T10:00:20.000Z"
+              },
+              {
+                "title": "Ontwapenende Harry Potter, jaren 90-nostalgie en meer magie leveren geslaagde remake op",
+                "url": "https://www.tijd.be/r/t/1/id/10710151",
+                "source": "De Tijd Cultuur",
+                "published": "2026-12-25T10:00:00.000Z"
+              },
+              {
+                "title": "“Stop ermee, anders vermoord ik je”: doodsbedreigingen en boycotoproep overschaduwen nieuwe ‘Harry Potter’-reeks - HLN",
+                "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON3ZoTUVraGFWUDd1V3F2dGJDWEptSVNZdGRrUE9oWHJyMThHaUhMWlI5Z3BlSEZteUxXZWNnRnF3ZW1iTXJiYzdmYnBBRmlaMDNCWUdpaUpZRl82NmM2NjY5Y2JfdXd4UXhVVTA1UlBsQ3YwbkhQZ1dhUDBWQWh5SzBrQW85SHJIbXBrZkVoTGx5NV9SSXZRbGM0dWItS1F5QUJQTWN4bHNQbWpuVEN1NzBNWnYybXRFSVBVTFRLQ0J3ZHg1Y3ZVXy1jNHc5dWFnTXBkZQ?oc=5",
+                "source": "Google News BE TV",
+                "published": "2026-12-25T09:00:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
             "trend": "Legacy Artist Death als Cultural Reckoning Moment",
-            "summary": "Robert Bell (Blue Nile co-founder) en andere legacy artist deaths triggeren uitgebreide media coverage en retrospectives die artistieke impact herevalueren. Deze doden worden gepresenteerd als cultural turning points met uitgebreide Wikipedia engagement en cross-media aandacht.",
-            "why_it_matters": "Legacy artist deaths zijn verschoven van biografische events naar publieke culturele reflectie. Ze dwingen rethinking van genregeschiedenis en creativiteit, en geven indie/art-pop erfenis opnieuw legitimiteit in een tentpole-gedomineerde cultuur.",
-            "strategic_signal": "Voor muziek- en cultuurmerken: gebruik de komende 2 weken legacy artist retrospectives als ingang voor authenticiteitscampaigns; positioneer rond 'indie spirit' en 'artistic legacy' tegen mainstream franchise dominantie.",
+            "summary": "In de afgelopen dagen overlijden meerdere invloedrijke muzikanten (Tragedy Khadafi, Jungle Brothers' DJ Sammy B, The Blue Nile's Robert Bell, Clint Eastwood als cultfiguur). Media en fans gebruiken deze momenten voor retrospectives over impact en erfenis.",
+            "why_it_matters": "Dit signaleert hoe cultuurvoorvoeders door hun dood een heruitzending krijgen; merken kunnen hier authentiek op inspelen via heritage-storytelling in plaats van opportunistische tributes.",
+            "strategic_signal": "Organiseer in de volgende 2-4 weken niet-commerciële content rond erfenis (playlist-curation, interview-archivering) om brand association met respect in plaats van exploitatie op te bouwen.",
             "trajectory": "piekend",
             "daysActive": 3,
             "isNew": false,
             "sources": [
               "Billboard",
+              "Consequence",
+              "Design Boom",
+              "Dezeen",
               "IndieWire",
+              "Kotaku",
               "NME",
-              "Rock Paper Shotgun",
+              "Polygon",
+              "The Bulletin",
               "The Hollywood Reporter",
               "Variety",
-              "WWD",
-              "Wired"
+              "WWD"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Samaritans to close music festival service after more than 50 years",
-                "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
-                "source": "NME",
-                "published": "2026-12-24T10:16:54.000Z"
+                "title": "Princess of Wales Dons Spanish Label Maria de la Orden for Christmas Day Walk to Church in Norfolk",
+                "url": "https://wwd.com/fashion-news/fashion-features/princess-wales-spanish-label-maria-de-la-orden-christmas-1239512164/",
+                "source": "WWD",
+                "published": "2026-12-25T13:17:30.000Z"
               },
               {
-                "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-                "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-                "source": "Wired",
-                "published": "2026-12-24T10:00:00.000Z"
+                "title": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
+                "url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
+                "source": "Polygon",
+                "published": "2026-12-25T13:00:17.000Z"
               },
               {
-                "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
-                "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
-                "source": "NME",
-                "published": "2026-12-24T09:33:53.000Z"
+                "title": "‘The Other Bennet Sister’ Christmas Special Review: A True Treat, Just in Time for the Holidays",
+                "url": "https://www.indiewire.com/criticism/shows/the-other-bennet-sister-christmas-special-review-3-episodes-1235237834/",
+                "source": "IndieWire",
+                "published": "2026-12-25T13:00:00.000Z"
               },
               {
-                "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
-                "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
-                "source": "Variety",
-                "published": "2026-12-24T03:51:12.000Z"
+                "title": "7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition",
+                "url": "https://www.polygon.com/peanuts-first-christmas-comic-charles-schulz/",
+                "source": "Polygon",
+                "published": "2026-12-25T09:01:17.000Z"
               }
             ]
           }
@@ -66,138 +121,43 @@
         "label": "Fashion",
         "insights": [
           {
-            "trend": "Luxury Power Consolidation: Arnault-Dior Simplification",
-            "summary": "Arnault Familie zet tender offer in voor Christian Dior SE aandelen tegen €426/share als onderdeel van groepstructuurvereenvoudiging. Dit markeert intensifiering van luxury conglomerate control via Familie-centralisatie.",
-            "why_it_matters": "Dit signaleert dat luxury mode-ownership steeds meer gecentraliseerd wordt onder single-family control. Merk autonomie erodeert, wat implicaties heeft voor creatieve vrijheid en hoe luxury merken zich positioneren in culturele narratieven.",
-            "strategic_signal": "Voor luxury-merken: verwacht meer directieve brand control komende maanden; positioneer rond 'heritage' en 'family vision' eerder dan creatieve rebellie — dat blijkt nu zakelijk risico.",
+            "trend": "Nike Athlete-Brand Renegotiation & Splits Signal",
+            "summary": "Kevin Durant stopt met Nike na decennia partnership en speelt nu in onbekend territorium (Houston Rockets); tegelijk voert Nike product-refresh uit (Air Max 90 'Dalmatian', INNERRAUM collaborations, Challenge Red palette). Dit suggereert herpositionering onder druk.",
+            "why_it_matters": "Luxury athlete-brand loyaliteit breekt open: superstars eisen meer controle en minder corporate dicteren. Dit herdefiniëert hoe premium sportmerken met hun faces moet onderhandelen.",
+            "strategic_signal": "Voor sportsbrand-partnerships: ontwikkel 'exit-scenarios' en co-creative autonomie voor talent mee te nemen als voorwaarde, niet als toekenning. Nike's product-refresh schreeuwt om compensatie van verloren authenticiteit.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Design Boom",
+              "Highsnobiety",
               "Hypebeast",
-              "WWD"
+              "Sneaker News"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
-                "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-                "source": "Design Boom",
-                "published": "2026-12-24T11:35:50.000Z"
-              },
-              {
-                "title": "Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share",
-                "url": "https://hypebeast.com/2026/12/arnault-family-christian-dior-426-euro-tender-offer-lvmh",
+                "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
+                "url": "https://hypebeast.com/2026/12/innerraum-nike-air-force-1-low-black-ir2889-001-first-look",
                 "source": "Hypebeast",
-                "published": "2026-12-24T11:00:17.000Z"
+                "published": "2026-12-25T11:18:02.000Z"
               },
               {
-                "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
-                "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
-                "source": "WWD",
-                "published": "2026-12-23T21:16:12.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "film",
-        "label": "Film & TV",
-        "insights": [
-          {
-            "trend": "Tentpole Maximalism Dominates Box Office Reality",
-            "summary": "Avengers: Doomsday en Dune: Part Three pushen recordbrekende box office resultaten, vooral in emerging markets zoals India waar franchises 'naar een ander niveau' zijn gegaan. De megabudget superhero- en sci-fi films dicteren globale filmkalenders en consumer spending patterns.",
-            "why_it_matters": "Dit signaleert dat mainstream filmcultuur volledig gedomineerd wordt door intellectuele eigendom en franchise-zekerheid. Originele narratieven verdwijnen uit het primaire bioscoopecosysteem, wat consumptiepatronen en storytelling normen herdefineert.",
-            "strategic_signal": "Merken kunnen de komende weken strategisch aanhaken bij tentpole release cycles (Dune 3, Avengers Secret Wars) voor co-marketing, maar moeten voorzichtig zijn met 'origineel'-positionering: die resonantie is nu beperkt tot niche audiences.",
-            "trajectory": "piekend",
-            "daysActive": 3,
-            "isNew": false,
-            "sources": [
-              "Billboard",
-              "Deadline",
-              "Design Boom",
-              "GQ",
-              "IndieWire",
-              "The Hollywood Reporter",
-              "The Verge",
-              "Variety",
-              "WWD"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-                "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-                "source": "The Verge",
-                "published": "2026-12-24T13:00:00.000Z"
-              },
-              {
-                "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
-                "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
-                "source": "WWD",
-                "published": "2026-12-24T10:00:00.000Z"
-              },
-              {
-                "title": "Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-24T01:11:16.000Z"
-              },
-              {
-                "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-                "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
-                "source": "Variety",
-                "published": "2026-12-24T00:55:00.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "internet",
-        "label": "Internet",
-        "insights": [
-          {
-            "trend": "Meta Smart Glasses: Regulatory Pushback Accelerates",
-            "summary": "Nederlandse rechtbank ordent Meta onmiddellijk te stoppen met verkoop van smart glasses vanwege privacy-schendingen; reguleringsconflict rond biometrische data-capture wordt nu juridisch precedent. Dit markeert shift van tech-optimisme naar enforcement.",
-            "why_it_matters": "Dit signaleert dat wearable tech met camera's cultureel en juridisch onacceptabel wordt. Privacy normen hernormaliseren zich tegen surveillance capitalism, wat consumer trust en brand positioning rond 'smart' devices fundamenteel verandert.",
-            "strategic_signal": "Tech- en lifestyle merken moeten de komende 2-4 weken privacy-first messaging front-and-center zetten; positioneer tegen surveillance door transparantie over data use te benadrukken, niet product features.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "Hypebeast",
-              "NME",
-              "The Verge",
-              "Wired"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands",
-                "url": "https://hypebeast.com/2026/12/meta-smart-glasses-netherlands-sales-ban-amsterdam-court",
+                "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
+                "url": "https://hypebeast.com/2026/12/breakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature",
                 "source": "Hypebeast",
-                "published": "2026-12-24T12:38:31.000Z"
+                "published": "2026-12-25T09:35:34.000Z"
               },
               {
-                "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-                "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-                "source": "The Verge",
-                "published": "2026-12-24T12:34:55.000Z"
+                "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
+                "url": "https://hypebeast.com/2026/12/nike-air-max-plus-challenge-red-black-dm0032-047-official-look-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-25T08:32:15.000Z"
               },
               {
-                "title": "Ricky Gervais shares thoughts on new BBC licence fee: “Where does it stop?”",
-                "url": "https://www.nme.com/news/tv/ricky-gervais-shares-thoughts-on-new-bbc-licence-fee-where-does-it-stop-3979877",
-                "source": "NME",
-                "published": "2026-12-24T11:47:13.000Z"
-              },
-              {
-                "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-                "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-                "source": "Wired",
-                "published": "2026-12-24T11:00:00.000Z"
+                "title": "The Nike Air Max 90 Joins The “Dalmatian” Pack",
+                "url": "https://sneakernews.com/2026/12/24/nike-air-max-90-dalmatian-ja5947-001/",
+                "source": "Sneaker News",
+                "published": "2026-12-25T01:00:18.000Z"
               }
             ]
           }
@@ -263,9 +223,9 @@
         "label": "Gaming",
         "insights": [
           {
-            "trend": "Gedwongen AI Beleid Erodeert Vertrouwen",
+            "trend": "Gedwongen AI-beleid Erodeert Vertrouwen",
             "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
-            "why_it_matters": "In gaming — een sector die draait op community trust — kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
+            "why_it_matters": "In gaming, een sector die draait op community trust, kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
             "momentum": "versnellend"
           },
           {
@@ -283,7 +243,7 @@
           {
             "trend": "Maximalist IP als Cross-Categorie Standaard",
             "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
-            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert — een zeldzame driehoek in populaire cultuur.",
+            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert, een zeldzame driehoek in populaire cultuur.",
             "momentum": "versnellend"
           }
         ]
