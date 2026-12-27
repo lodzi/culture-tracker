@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-27",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-27T12:53:35.267Z",
+    "intro": "2 categorieën · 4 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Doja Cat's Leak-to-Release Strategy Blurs Fandom Boundaries",
+            "summary": "Doja Cat surprise-released 'GIRLJUNK MIXTAPE,' a 20-track collection of previously leaked and unreleased songs spanning three album eras, directly converting bootleg fandom culture into official product. Multiple independent sources (Billboard, Consequence, NME, Stereogum) covered the identical release across a 48-hour window.",
+            "why_it_matters": "This signals a fundamental shift in how artists reclaim leaked material—rather than fighting bootleggers, artists now weaponize leaks as cultural currency and fandom loyalty tests, legitimizing what was once 'unauthorized' into canonical canon.",
+            "strategic_signal": "Brands partnering with artists should explore 'leak-first' drops as exclusivity drivers; position 'unreleased' content as VIP access rather than scandal, turning archive-mining into planned scarcity theater.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "A.V. Club",
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "IndieWire",
+              "The Hollywood Reporter",
+              "WWD"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
+                "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+                "source": "Deadline",
+                "published": "2026-12-27T04:30:52.000Z"
+              },
+              {
+                "title": "Sophie, Duchess of Edinburgh Sports Playful Suzannah London Separates in Forest Green for Christmas Celebration",
+                "url": "https://wwd.com/pop-culture/celebrity-news/sophie-duchess-of-edinburgh-suzannah-london-christmas-1239512503/",
+                "source": "WWD",
+                "published": "2026-12-27T02:51:46.000Z"
+              },
+              {
+                "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
+                "url": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482/",
+                "source": "WWD",
+                "published": "2026-12-27T01:52:22.000Z"
+              },
+              {
+                "title": "Nordstrom’s Boxing Day Sale Has Everything You Didn’t Get for Christmas at Up to 60% Off",
+                "url": "https://wwd.com/shop/shop-fashion/nordstrom-boxing-day-sale-designer-deals-discounts-1239512431/",
+                "source": "WWD",
+                "published": "2026-12-27T00:04:31.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Frank Ocean's Six-Year Silence Ends on Christmas (Strategic Comeback Timing)",
+            "summary": "Frank Ocean shared his first new music in six years on Christmas Day via Instagram, following speculation about a planned album drop. Multiple sources (Stereogum, Crack Magazine, others) independently confirmed the release and its cultural weight.",
+            "why_it_matters": "The holiday timing for a major artist's return isn't accidental—it signals how legacy artists now use cultural holidays as 'soft-launch' moments to bypass traditional album cycles and generate fandom-fueled momentum without committing to full commercial infrastructure.",
+            "strategic_signal": "For December/January campaign planning: watch how artists use off-cycle, platform-native drops to reset narrative control; Christmas Day releases are now viable alternatives to traditional album rollouts—consider this for artist/brand collaborations seeking 'surprise authenticity' positioning.",
+            "trajectory": "opkomend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "NME",
+              "Stereogum",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+                "url": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+                "source": "NME",
+                "published": "2026-12-27T08:27:26.000Z"
+              },
+              {
+                "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+                "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
+                "source": "Billboard",
+                "published": "2026-12-26T20:35:55.000Z"
+              },
+              {
+                "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+                "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+                "source": "Variety",
+                "published": "2026-12-26T19:55:51.000Z"
+              },
+              {
+                "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+                "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+                "source": "Stereogum",
+                "published": "2026-12-26T19:43:26.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Harry Potter HBO Remake Splits Critics—Nostalgia vs. Artistic Void",
+            "summary": "HBO's new 'Harry Potter' series premiered Christmas Day, with critical reception fracturing sharply: some see it as a 'reboot worth embracing,' others as an 'emotionally, artistically empty void' that 'never justifies its existence.' Multiple major outlets (Deadline, The Hollywood Reporter, Variety) reported identical thematic divisions.",
+            "why_it_matters": "This isn't just mixed reviews—it's a revealing crack in how legacy franchises are reclaimed: younger audiences see redemption, older/critical audiences see hollow resurrection of nostalgia without purpose, suggesting remakes now actively divide generational fandom rather than unify it.",
+            "strategic_signal": "If repositioning legacy IP, explicitly name the 'why now' question in marketing; passive nostalgia without fresh artistic intent will be publicly rejected by critics and fragmented internally by fandom. Test messaging with both 'redemption narrative' (new fans) and 'artistic innovation' (legacy audience) separately.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Deadline",
+              "Google News BE Entertainment (FR)",
+              "The Hollywood Reporter",
+              "Variety",
+              "Wikipedia Trending EN",
+              "Wikipedia Trending NL"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Harry Potter (TV series)",
+                "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-27T12:53:14.463Z"
+              },
+              {
+                "title": "Harry Potter (televisieserie)",
+                "url": "https://nl.wikipedia.org/wiki/Harry_Potter_(televisieserie)",
+                "source": "Wikipedia Trending NL",
+                "published": "2026-12-27T12:53:14.411Z"
+              },
+              {
+                "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+                "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+                "source": "Deadline",
+                "published": "2026-12-27T02:51:15.000Z"
+              },
+              {
+                "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+                "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+                "source": "Variety",
+                "published": "2026-12-27T00:48:40.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Robert Eggers' Medieval Aesthetic Dominates High-Budget Horror (Werwulf Cinematic Language)",
+            "summary": "'Werwulf' (shot in color, printed in black-and-white, graded as orthochromatic silent film) represents a deliberate turn toward medieval/folkloric visual grammar in mainstream horror. Multiple sources (IndieWire, Variety, A.V. Club) independently covered Eggers' technical choices—composer Robin Carolan's use of medieval instruments, 30 liters of fake blood, 4-hour prosthetic application—as unified aesthetic philosophy.",
+            "why_it_matters": "This signals a broader cultural pivot: high-budget horror/prestige cinema is abandoning digital polish for pre-industrial visual language, suggesting audiences are primed to read 'authenticity' through technical difficulty and historical simulation rather than technical perfection.",
+            "strategic_signal": "For luxury/heritage brands and prestige entertainment: 'imperfection as craft' and 'technical complexity visible to audience' (blood counts, prosthetic hours, film stock choices) is now a competitive marker. Document and communicate the 'difficulty' of production as proof of artistic commitment.",
+            "trajectory": "opkomend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "A.V. Club",
+              "IndieWire",
+              "Variety",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Werwulf",
+                "url": "https://en.wikipedia.org/wiki/Werwulf",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-27T12:53:14.463Z"
+              },
+              {
+                "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
+                "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
+                "source": "Variety",
+                "published": "2026-12-26T19:15:00.000Z"
+              },
+              {
+                "title": "‘Werwulf’ Isn’t Black-and-White — Robert Eggers Explains Why It Almost Looks That Way",
+                "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+                "source": "IndieWire",
+                "published": "2026-12-26T18:21:48.000Z"
+              },
+              {
+                "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+                "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
+                "source": "Variety",
+                "published": "2026-12-26T17:55:18.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weekly": {
+    "generatedAt": "2026-12-23T13:25:50.774Z",
+    "daysAnalyzed": 7,
+    "intro": "5 categorieën · 8 patronen · laatste 7 dagen",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy-acts als cultureel continuïteitstotem",
+            "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
+            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making, mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Maximalist auteur als tentpole standaard",
+            "summary": "Denis Villeneuve duikt vijf keer op in zeven dagen als referentiepunt voor een nieuw type blockbuster: visueel ambitieus, auteursgedreven én commercieel dominant. Dit signaleert een verschuiving waarbij de 'prestige auteur' de franchise-machine begint te vervangen als box office-anker.",
+            "why_it_matters": "Merken die willen associëren met cultureel gezaghebbend entertainment moeten zich herbeschikken richting auteurgedreven IP in plaats van reflexmatig superhero-franchise denken.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Superhero fatigue bereikt omslagpunt",
+            "summary": "Franchise-vermoeidheid rondom superheroes verschijnt vier keer over meerdere dagen als 'piekend' signaal, maar begint in de trends-categorie al als 'afbouwend' te worden gelabeld. Dit suggereert dat het publiek én de kritiek actief op zoek zijn naar alternatieven voor het dominante franchise-model.",
+            "why_it_matters": "Voor merken die hun identiteit koppelen aan superhero-IP is dit een strategisch alarmsignaal: de culturele vanzelfsprekendheid van dit genre verdampt, en positionering via franchise-associatie verliest symbolische waarde.",
+            "momentum": "afvlakkend"
+          },
+          {
+            "trend": "Immersive documentaire via spatial computing",
+            "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
+            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren. Vroeg positioneren levert first-mover voordeel op.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "AI trainingsethiek als merkrisico",
+            "summary": "Het signaal 'AI training ethics becomes brand liability' verschijnt als opkomend en markeert een culturele kanteling waarbij consumenten en pers AI niet langer beoordelen op output-kwaliteit, maar op de ethische herkomst van trainingsdata. Wat begon als een niche-juridisch debat verplaatst zich naar mainstream merkperceptie.",
+            "why_it_matters": "Merken die AI integreren zonder transparantie over trainingsdata lopen reëel reputatierisico naarmate dit onderwerp van expert-discours naar publieke accountability verschuift.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Gedwongen AI-beleid erodeert vertrouwen",
+            "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
+            "why_it_matters": "In gaming, een sector die draait op community trust, kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Indie sector existentiële crisis met kapitaalterugkeer",
+            "summary": "Het signaal over indie-ontwikkelaars in existentiële crisis gecombineerd met terugkerend kapitaal schetst een paradox: de creatieve laag staat onder druk terwijl investeerders herpositioneren. Dit suggereert een consolidatiefase waarbij indie-gaming herschikt wordt rondom nieuwe financieringsmodellen.",
+            "why_it_matters": "Merken en platformen die nu strategisch kiezen voor indie-partnerships kunnen profiteren van een window waarbij creatief talent beschikbaar is tegen lagere barrières maar culturele relevantie hoog blijft.",
+            "momentum": "stabiel"
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Maximalist IP als cross-categorie standaard",
+            "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
+            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert, een zeldzame driehoek in populaire cultuur.",
+            "momentum": "versnellend"
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-24T09:46:15.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Record hype meets record-low reviews",
+        "category": "film",
+        "what_is_happening": "Avengers: Doomsday opened to an estimated $365M in North America, the biggest domestic opening weekend ever, after a promo campaign that Deadline says set a record at more than $355M. At the same time, The Hollywood Reporter says critics worldwide gave it franchise-low review scores.",
+        "why_it_matters_for_brands": "Marketing can still buy a record opening weekend, but it cannot buy the reviews that follow.",
+        "what_brands_can_do": [
+          "Measure launch success beyond week one by tracking sentiment and repeat purchase alongside opening numbers.",
+          "Protect part of the launch budget for the product itself, because reviews will expose any gap in quality.",
+          "Prepare a plan for strong sales with weak reviews, so your team does not overclaim success in public."
+        ]
+      },
+      {
+        "trend": "Sponsors police their athletes' side investments",
+        "category": "fashion",
+        "what_is_happening": "Nike has ended its lifetime partnership with Kevin Durant over his stake in the Futures Basketball League, a new youth circuit that competes with Nike's own youth programmes, ESPN and Forbes report. After Bloomberg reported that Nike had also discussed cutting ties with LeBron James, James sold his stake and posted on X: \"Just so there is no confusion, nothing is changing with Nike and me.\"",
+        "why_it_matters_for_brands": "Athletes now invest in businesses of their own, and a sponsor can treat those investments as competition, even under a lifetime deal.",
+        "what_brands_can_do": [
+          "Write clear rules on competing investments into ambassador contracts, so athletes know the limits before they invest.",
+          "Ask ambassadors to flag new business stakes early, and settle conflicts privately before they become headlines.",
+          "Back promising athlete ventures as a partner where possible, rather than forcing a public choice between brand and business."
+        ]
+      },
+      {
+        "trend": "Fashion foundations program the culture calendar",
+        "category": "art",
+        "what_is_happening": "Fondazione Prada has built its 2027 Milan programme around Cindy Sherman, opening on 8 April, and Wes Anderson's \"The Archives\", opening on 4 November, alongside Cyprien Gaillard and Wade Guyton. Miuccia Prada says the foundation will stay \"a laboratory of ideas\" and wants to \"welcome a broader public\".",
+        "why_it_matters_for_brands": "A fashion house earns cultural standing by choosing whom to show, not by putting its logo on someone else's event.",
+        "what_brands_can_do": [
+          "Plan a cultural programme a year ahead and announce it early, so audiences can put it in their diaries.",
+          "Choose artists from outside your category, so the programme shows taste rather than advertising.",
+          "Give the programme its own name and space, separate from product launches and sales moments."
+        ]
+      }
+    ]
+  }
+}
