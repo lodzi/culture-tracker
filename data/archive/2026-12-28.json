@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-28",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-28T15:57:49.775Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy Artist Death als Cultural Reckoning Moment",
+            "summary": "Sterfgevallen van Norbert Putnam (Muscle Shoals-bas, 84), Greg Roberts (Big Audio Dynamite, 70), en Denosh Bennett (50) krijgen prominent aandacht en reflexie over hun erfenis en muziekhistorische betekenis.",
+            "why_it_matters": "De media frameert deze sterfgevallen niet als 'obituaries' maar als 'cultural reckonings', momenten om de impact van een era opnieuw te evalueren en het gat in het hedendaagse geluid te voelen.",
+            "strategic_signal": "Muziek- en cultuurmerken kunnen deze 'legacy reflection'-momentum gebruiken voor documentaires, archivale releases of tribute-campagnes die generationele dialoog openen, niet alleen nostalgie.",
+            "trajectory": "afbouwend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Deadline",
+              "NME"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
+                "url": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729/",
+                "source": "Billboard",
+                "published": "2026-12-28T15:29:21.000Z"
+              },
+              {
+                "title": "Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84",
+                "url": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
+                "source": "NME",
+                "published": "2026-12-28T14:25:21.000Z"
+              },
+              {
+                "title": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’ Dies at 50",
+                "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
+                "source": "Billboard",
+                "published": "2026-12-28T13:31:17.000Z"
+              },
+              {
+                "title": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
+                "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
+                "source": "Deadline",
+                "published": "2026-12-28T06:00:10.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Strategic Comeback Timing: Frank Ocean's Six-Year Silence Broken",
+            "summary": "Frank Ocean keert terug na 6 jaar stilte (sinds 'Blonde' in 2016) met een zeldzaam, ongetiteld Christmas-nummer met Taylor Russell, vrijgelaten op exact 25/26 december 2026. Dit volgt Doja Cat's leak-to-release strategie.",
+            "why_it_matters": "Dit illustreert hoe top-tier artistieke stiltes niet langer mysterie zijn. Ze zijn bewuste strategische pauzes die maximale aandacht en culturele impact krijgen als ze worden verbroken op 'sacred' momenten (kerstmis, jaar-einde).",
+            "strategic_signal": "Voor merken: timing van comebacks (hoe obscuur of niche de release ook) kan enorme culturele zichtbaarheid forceren. Reden: fandom-psychologie verwacht 'signals' en beloon stil-zijn met verhoogde waarde. Sponsor/partner deze moments.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Humo",
+              "NME"
+            ],
+            "trending": false,
+            "articles": [
+              {
+                "title": "Netflix announce ‘Bridgerton’ season five release date and share first teaser",
+                "url": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
+                "source": "NME",
+                "published": "2026-12-28T15:27:07.000Z"
+              },
+              {
+                "title": "Netflix herstelt in alle stilte AI-blunder in Brad Pitt-film ‘The Further Mis-Adventures of Cliff Booth’",
+                "url": "https://www.humo.be/tv/netflix-herstelt-in-alle-stilte-ai-blunder-in-brad-pitt-film-the-further-mis-adventures-of-cliff-booth~be6f66b3/",
+                "source": "Humo",
+                "published": "2026-12-28T15:12:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Harry Potter HBO Reboot: Fandom Redemption Architecture",
+            "summary": "HBO's Harry Potter-remake genereert intense debatten over casting, nostalgia en controversies rond J.K. Rowling. Kit Harington en Johnny Flynn nemen nieuwe rollen over, terwijl fans en critici worstelen met 'origineel vs. reinterpretatie'.",
+            "why_it_matters": "Dit signaleert hoe grote IP-reboots niet langer automatisch geaccepteerd worden; ze moeten 'redemptie' bieden tegen originele kritiek én nieuwe casting/creative choices rechtvaardigen.",
+            "strategic_signal": "Merken die gevestigde IP-revivalen steunen moeten vooraf rekening houden met fandom-schisma's en controversies. Pure nostalgie volstaat niet. Kit Harington's public nuancing van Rowling-kritiek is een blueprint voor cast-PR.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "GQ",
+              "The Hollywood Reporter",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Harry Potter (TV series)",
+                "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-28T15:57:25.366Z"
+              },
+              {
+                "title": "The Harry Potter TV Series: Is It Worth Watching?",
+                "url": "https://www.gq.com/story/harry-potter-tv-series",
+                "source": "GQ",
+                "published": "2026-12-28T12:00:00.000Z"
+              },
+              {
+                "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-28T10:41:53.000Z"
+              },
+              {
+                "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-28T03:55:38.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weekly": {
+    "generatedAt": "2026-12-23T13:25:50.774Z",
+    "daysAnalyzed": 7,
+    "intro": "5 categorieën · 8 patronen · laatste 7 dagen",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Legacy-acts als cultureel continuïteitstotem",
+            "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
+            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making, mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Maximalist auteur als tentpole standaard",
+            "summary": "Denis Villeneuve duikt vijf keer op in zeven dagen als referentiepunt voor een nieuw type blockbuster: visueel ambitieus, auteursgedreven én commercieel dominant. Dit signaleert een verschuiving waarbij de 'prestige auteur' de franchise-machine begint te vervangen als box office-anker.",
+            "why_it_matters": "Merken die willen associëren met cultureel gezaghebbend entertainment moeten zich herbeschikken richting auteurgedreven IP in plaats van reflexmatig superhero-franchise denken.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Superhero fatigue bereikt omslagpunt",
+            "summary": "Franchise-vermoeidheid rondom superheroes verschijnt vier keer over meerdere dagen als 'piekend' signaal, maar begint in de trends-categorie al als 'afbouwend' te worden gelabeld. Dit suggereert dat het publiek én de kritiek actief op zoek zijn naar alternatieven voor het dominante franchise-model.",
+            "why_it_matters": "Voor merken die hun identiteit koppelen aan superhero-IP is dit een strategisch alarmsignaal: de culturele vanzelfsprekendheid van dit genre verdampt, en positionering via franchise-associatie verliest symbolische waarde.",
+            "momentum": "afvlakkend"
+          },
+          {
+            "trend": "Immersive documentaire via spatial computing",
+            "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
+            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren. Vroeg positioneren levert first-mover voordeel op.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "insights": [
+          {
+            "trend": "AI trainingsethiek als merkrisico",
+            "summary": "Het signaal 'AI training ethics becomes brand liability' verschijnt als opkomend en markeert een culturele kanteling waarbij consumenten en pers AI niet langer beoordelen op output-kwaliteit, maar op de ethische herkomst van trainingsdata. Wat begon als een niche-juridisch debat verplaatst zich naar mainstream merkperceptie.",
+            "why_it_matters": "Merken die AI integreren zonder transparantie over trainingsdata lopen reëel reputatierisico naarmate dit onderwerp van expert-discours naar publieke accountability verschuift.",
+            "momentum": "versnellend"
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "insights": [
+          {
+            "trend": "Gedwongen AI-beleid erodeert vertrouwen",
+            "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
+            "why_it_matters": "In gaming, een sector die draait op community trust, kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
+            "momentum": "versnellend"
+          },
+          {
+            "trend": "Indie sector existentiële crisis met kapitaalterugkeer",
+            "summary": "Het signaal over indie-ontwikkelaars in existentiële crisis gecombineerd met terugkerend kapitaal schetst een paradox: de creatieve laag staat onder druk terwijl investeerders herpositioneren. Dit suggereert een consolidatiefase waarbij indie-gaming herschikt wordt rondom nieuwe financieringsmodellen.",
+            "why_it_matters": "Merken en platformen die nu strategisch kiezen voor indie-partnerships kunnen profiteren van een window waarbij creatief talent beschikbaar is tegen lagere barrières maar culturele relevantie hoog blijft.",
+            "momentum": "stabiel"
+          }
+        ]
+      },
+      {
+        "id": "trends",
+        "label": "Trends",
+        "insights": [
+          {
+            "trend": "Maximalist IP als cross-categorie standaard",
+            "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
+            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert, een zeldzame driehoek in populaire cultuur.",
+            "momentum": "versnellend"
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-24T09:46:15.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Record hype meets record-low reviews",
+        "category": "film",
+        "what_is_happening": "Avengers: Doomsday opened to an estimated $365M in North America, the biggest domestic opening weekend ever, after a promo campaign that Deadline says set a record at more than $355M. At the same time, The Hollywood Reporter says critics worldwide gave it franchise-low review scores.",
+        "why_it_matters_for_brands": "Marketing can still buy a record opening weekend, but it cannot buy the reviews that follow.",
+        "what_brands_can_do": [
+          "Measure launch success beyond week one by tracking sentiment and repeat purchase alongside opening numbers.",
+          "Protect part of the launch budget for the product itself, because reviews will expose any gap in quality.",
+          "Prepare a plan for strong sales with weak reviews, so your team does not overclaim success in public."
+        ]
+      },
+      {
+        "trend": "Sponsors police their athletes' side investments",
+        "category": "fashion",
+        "what_is_happening": "Nike has ended its lifetime partnership with Kevin Durant over his stake in the Futures Basketball League, a new youth circuit that competes with Nike's own youth programmes, ESPN and Forbes report. After Bloomberg reported that Nike had also discussed cutting ties with LeBron James, James sold his stake and posted on X: \"Just so there is no confusion, nothing is changing with Nike and me.\"",
+        "why_it_matters_for_brands": "Athletes now invest in businesses of their own, and a sponsor can treat those investments as competition, even under a lifetime deal.",
+        "what_brands_can_do": [
+          "Write clear rules on competing investments into ambassador contracts, so athletes know the limits before they invest.",
+          "Ask ambassadors to flag new business stakes early, and settle conflicts privately before they become headlines.",
+          "Back promising athlete ventures as a partner where possible, rather than forcing a public choice between brand and business."
+        ]
+      },
+      {
+        "trend": "Fashion foundations program the culture calendar",
+        "category": "art",
+        "what_is_happening": "Fondazione Prada has built its 2027 Milan programme around Cindy Sherman, opening on 8 April, and Wes Anderson's \"The Archives\", opening on 4 November, alongside Cyprien Gaillard and Wade Guyton. Miuccia Prada says the foundation will stay \"a laboratory of ideas\" and wants to \"welcome a broader public\".",
+        "why_it_matters_for_brands": "A fashion house earns cultural standing by choosing whom to show, not by putting its logo on someone else's event.",
+        "what_brands_can_do": [
+          "Plan a cultural programme a year ahead and announce it early, so audiences can put it in their diaries.",
+          "Choose artists from outside your category, so the programme shows taste rather than advertising.",
+          "Give the programme its own name and space, separate from product launches and sales moments."
+        ]
+      }
+    ]
+  }
+}

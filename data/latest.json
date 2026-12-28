@@ -1,103 +1,84 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-27T12:53:35.267Z",
-    "intro": "2 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-12-28T15:57:49.775Z",
+    "intro": "2 categorieën · 3 trends · laatste 24u",
     "categories": [
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Doja Cat's Leak-to-Release Strategy Blurs Fandom Boundaries",
-            "summary": "Doja Cat surprise-released 'GIRLJUNK MIXTAPE,' a 20-track collection of previously leaked and unreleased songs spanning three album eras, directly converting bootleg fandom culture into official product. Multiple independent sources (Billboard, Consequence, NME, Stereogum) covered the identical release across a 48-hour window.",
-            "why_it_matters": "This signals a fundamental shift in how artists reclaim leaked material—rather than fighting bootleggers, artists now weaponize leaks as cultural currency and fandom loyalty tests, legitimizing what was once 'unauthorized' into canonical canon.",
-            "strategic_signal": "Brands partnering with artists should explore 'leak-first' drops as exclusivity drivers; position 'unreleased' content as VIP access rather than scandal, turning archive-mining into planned scarcity theater.",
-            "trajectory": "piekend",
+            "trend": "Legacy Artist Death als Cultural Reckoning Moment",
+            "summary": "Sterfgevallen van Norbert Putnam (Muscle Shoals-bas, 84), Greg Roberts (Big Audio Dynamite, 70), en Denosh Bennett (50) krijgen prominent aandacht en reflexie over hun erfenis en muziekhistorische betekenis.",
+            "why_it_matters": "De media frameert deze sterfgevallen niet als 'obituaries' maar als 'cultural reckonings', momenten om de impact van een era opnieuw te evalueren en het gat in het hedendaagse geluid te voelen.",
+            "strategic_signal": "Muziek- en cultuurmerken kunnen deze 'legacy reflection'-momentum gebruiken voor documentaires, archivale releases of tribute-campagnes die generationele dialoog openen, niet alleen nostalgie.",
+            "trajectory": "afbouwend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
-              "A.V. Club",
               "Billboard",
-              "Consequence",
               "Deadline",
-              "IndieWire",
-              "The Hollywood Reporter",
-              "WWD"
+              "NME"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-                "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+                "title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
+                "url": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729/",
+                "source": "Billboard",
+                "published": "2026-12-28T15:29:21.000Z"
+              },
+              {
+                "title": "Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84",
+                "url": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
+                "source": "NME",
+                "published": "2026-12-28T14:25:21.000Z"
+              },
+              {
+                "title": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’ Dies at 50",
+                "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
+                "source": "Billboard",
+                "published": "2026-12-28T13:31:17.000Z"
+              },
+              {
+                "title": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
+                "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
                 "source": "Deadline",
-                "published": "2026-12-27T04:30:52.000Z"
-              },
-              {
-                "title": "Sophie, Duchess of Edinburgh Sports Playful Suzannah London Separates in Forest Green for Christmas Celebration",
-                "url": "https://wwd.com/pop-culture/celebrity-news/sophie-duchess-of-edinburgh-suzannah-london-christmas-1239512503/",
-                "source": "WWD",
-                "published": "2026-12-27T02:51:46.000Z"
-              },
-              {
-                "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
-                "url": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482/",
-                "source": "WWD",
-                "published": "2026-12-27T01:52:22.000Z"
-              },
-              {
-                "title": "Nordstrom’s Boxing Day Sale Has Everything You Didn’t Get for Christmas at Up to 60% Off",
-                "url": "https://wwd.com/shop/shop-fashion/nordstrom-boxing-day-sale-designer-deals-discounts-1239512431/",
-                "source": "WWD",
-                "published": "2026-12-27T00:04:31.000Z"
+                "published": "2026-12-28T06:00:10.000Z"
               }
             ]
           },
           {
-            "trend": "Frank Ocean's Six-Year Silence Ends on Christmas (Strategic Comeback Timing)",
-            "summary": "Frank Ocean shared his first new music in six years on Christmas Day via Instagram, following speculation about a planned album drop. Multiple sources (Stereogum, Crack Magazine, others) independently confirmed the release and its cultural weight.",
-            "why_it_matters": "The holiday timing for a major artist's return isn't accidental—it signals how legacy artists now use cultural holidays as 'soft-launch' moments to bypass traditional album cycles and generate fandom-fueled momentum without committing to full commercial infrastructure.",
-            "strategic_signal": "For December/January campaign planning: watch how artists use off-cycle, platform-native drops to reset narrative control; Christmas Day releases are now viable alternatives to traditional album rollouts—consider this for artist/brand collaborations seeking 'surprise authenticity' positioning.",
-            "trajectory": "opkomend",
+            "trend": "Strategic Comeback Timing: Frank Ocean's Six-Year Silence Broken",
+            "summary": "Frank Ocean keert terug na 6 jaar stilte (sinds 'Blonde' in 2016) met een zeldzaam, ongetiteld Christmas-nummer met Taylor Russell, vrijgelaten op exact 25/26 december 2026. Dit volgt Doja Cat's leak-to-release strategie.",
+            "why_it_matters": "Dit illustreert hoe top-tier artistieke stiltes niet langer mysterie zijn. Ze zijn bewuste strategische pauzes die maximale aandacht en culturele impact krijgen als ze worden verbroken op 'sacred' momenten (kerstmis, jaar-einde).",
+            "strategic_signal": "Voor merken: timing van comebacks (hoe obscuur of niche de release ook) kan enorme culturele zichtbaarheid forceren. Reden: fandom-psychologie verwacht 'signals' en beloon stil-zijn met verhoogde waarde. Sponsor/partner deze moments.",
+            "trajectory": "piekend",
             "daysActive": 2,
             "isNew": false,
             "sources": [
-              "Billboard",
-              "Consequence",
-              "NME",
-              "Stereogum",
-              "Variety"
+              "Humo",
+              "NME"
             ],
-            "trending": true,
+            "trending": false,
             "articles": [
               {
-                "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
-                "url": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+                "title": "Netflix announce ‘Bridgerton’ season five release date and share first teaser",
+                "url": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
                 "source": "NME",
-                "published": "2026-12-27T08:27:26.000Z"
+                "published": "2026-12-28T15:27:07.000Z"
               },
               {
-                "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-                "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-                "source": "Billboard",
-                "published": "2026-12-26T20:35:55.000Z"
-              },
-              {
-                "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-                "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
-                "source": "Variety",
-                "published": "2026-12-26T19:55:51.000Z"
-              },
-              {
-                "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
-                "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
-                "source": "Stereogum",
-                "published": "2026-12-26T19:43:26.000Z"
+                "title": "Netflix herstelt in alle stilte AI-blunder in Brad Pitt-film ‘The Further Mis-Adventures of Cliff Booth’",
+                "url": "https://www.humo.be/tv/netflix-herstelt-in-alle-stilte-ai-blunder-in-brad-pitt-film-the-further-mis-adventures-of-cliff-booth~be6f66b3/",
+                "source": "Humo",
+                "published": "2026-12-28T15:12:00.000Z"
               }
             ]
           }
@@ -108,20 +89,18 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Harry Potter HBO Remake Splits Critics—Nostalgia vs. Artistic Void",
-            "summary": "HBO's new 'Harry Potter' series premiered Christmas Day, with critical reception fracturing sharply: some see it as a 'reboot worth embracing,' others as an 'emotionally, artistically empty void' that 'never justifies its existence.' Multiple major outlets (Deadline, The Hollywood Reporter, Variety) reported identical thematic divisions.",
-            "why_it_matters": "This isn't just mixed reviews—it's a revealing crack in how legacy franchises are reclaimed: younger audiences see redemption, older/critical audiences see hollow resurrection of nostalgia without purpose, suggesting remakes now actively divide generational fandom rather than unify it.",
-            "strategic_signal": "If repositioning legacy IP, explicitly name the 'why now' question in marketing; passive nostalgia without fresh artistic intent will be publicly rejected by critics and fragmented internally by fandom. Test messaging with both 'redemption narrative' (new fans) and 'artistic innovation' (legacy audience) separately.",
+            "trend": "Harry Potter HBO Reboot: Fandom Redemption Architecture",
+            "summary": "HBO's Harry Potter-remake genereert intense debatten over casting, nostalgia en controversies rond J.K. Rowling. Kit Harington en Johnny Flynn nemen nieuwe rollen over, terwijl fans en critici worstelen met 'origineel vs. reinterpretatie'.",
+            "why_it_matters": "Dit signaleert hoe grote IP-reboots niet langer automatisch geaccepteerd worden; ze moeten 'redemptie' bieden tegen originele kritiek én nieuwe casting/creative choices rechtvaardigen.",
+            "strategic_signal": "Merken die gevestigde IP-revivalen steunen moeten vooraf rekening houden met fandom-schisma's en controversies. Pure nostalgie volstaat niet. Kit Harington's public nuancing van Rowling-kritiek is een blueprint voor cast-PR.",
             "trajectory": "piekend",
-            "daysActive": 2,
+            "daysActive": 3,
             "isNew": false,
             "sources": [
-              "Deadline",
-              "Google News BE Entertainment (FR)",
+              "Billboard",
+              "GQ",
               "The Hollywood Reporter",
-              "Variety",
-              "Wikipedia Trending EN",
-              "Wikipedia Trending NL"
+              "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
@@ -129,67 +108,25 @@
                 "title": "Harry Potter (TV series)",
                 "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-27T12:53:14.463Z"
+                "published": "2026-12-28T15:57:25.366Z"
               },
               {
-                "title": "Harry Potter (televisieserie)",
-                "url": "https://nl.wikipedia.org/wiki/Harry_Potter_(televisieserie)",
-                "source": "Wikipedia Trending NL",
-                "published": "2026-12-27T12:53:14.411Z"
+                "title": "The Harry Potter TV Series: Is It Worth Watching?",
+                "url": "https://www.gq.com/story/harry-potter-tv-series",
+                "source": "GQ",
+                "published": "2026-12-28T12:00:00.000Z"
               },
               {
-                "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-                "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-                "source": "Deadline",
-                "published": "2026-12-27T02:51:15.000Z"
+                "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-28T10:41:53.000Z"
               },
               {
-                "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
-                "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
-                "source": "Variety",
-                "published": "2026-12-27T00:48:40.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Robert Eggers' Medieval Aesthetic Dominates High-Budget Horror (Werwulf Cinematic Language)",
-            "summary": "'Werwulf' (shot in color, printed in black-and-white, graded as orthochromatic silent film) represents a deliberate turn toward medieval/folkloric visual grammar in mainstream horror. Multiple sources (IndieWire, Variety, A.V. Club) independently covered Eggers' technical choices—composer Robin Carolan's use of medieval instruments, 30 liters of fake blood, 4-hour prosthetic application—as unified aesthetic philosophy.",
-            "why_it_matters": "This signals a broader cultural pivot: high-budget horror/prestige cinema is abandoning digital polish for pre-industrial visual language, suggesting audiences are primed to read 'authenticity' through technical difficulty and historical simulation rather than technical perfection.",
-            "strategic_signal": "For luxury/heritage brands and prestige entertainment: 'imperfection as craft' and 'technical complexity visible to audience' (blood counts, prosthetic hours, film stock choices) is now a competitive marker. Document and communicate the 'difficulty' of production as proof of artistic commitment.",
-            "trajectory": "opkomend",
-            "daysActive": 3,
-            "isNew": false,
-            "sources": [
-              "A.V. Club",
-              "IndieWire",
-              "Variety",
-              "Wikipedia Trending EN"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Werwulf",
-                "url": "https://en.wikipedia.org/wiki/Werwulf",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-27T12:53:14.463Z"
-              },
-              {
-                "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-                "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-                "source": "Variety",
-                "published": "2026-12-26T19:15:00.000Z"
-              },
-              {
-                "title": "‘Werwulf’ Isn’t Black-and-White — Robert Eggers Explains Why It Almost Looks That Way",
-                "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
-                "source": "IndieWire",
-                "published": "2026-12-26T18:21:48.000Z"
-              },
-              {
-                "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-                "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
-                "source": "Variety",
-                "published": "2026-12-26T17:55:18.000Z"
+                "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/",
+                "source": "The Hollywood Reporter",
+                "published": "2026-12-28T03:55:38.000Z"
               }
             ]
           }
