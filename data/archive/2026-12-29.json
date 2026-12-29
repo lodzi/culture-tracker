@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-29",
+  "aiModel": {
+    "daily": "claude-haiku-4-5-20251001",
+    "weekly": "claude-sonnet-4-6",
+    "monthly": "claude-sonnet-4-6"
+  },
+  "daily": {
+    "generatedAt": "2026-12-29T14:45:58.976Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "categories": [
+      {
+        "id": "music",
+        "label": "Muziek",
+        "insights": [
+          {
+            "trend": "Strategic Silence Broken: Legacy Artist Comeback Timing",
+            "summary": "Frank Ocean breekt zijn zes jaar durende stilte exact op eerste kerstdag, wat zijn terugkeer frameert als een culturele 'reckoning moment'. Dit volgt op eerdere rapporten dat deze timing strategisch is berekend.",
+            "why_it_matters": "Dit illustreert hoe legacy artiesten hun comeback-narratief controleren door hypergestuurde release-timing, wat een nieuw patroon vormt waar afwezigheid zelf een marketingmiddel wordt.",
+            "strategic_signal": "Communicatieteams moeten 'silence strategy' gaan monitoren als merktool. Wanneer mainstream artiesten en culturele figuren hun afwezigheid gebruiken als anticipation-builder, kunnen merken dit spiegelen in limited-availability of temporal exclusivity-campagnes.",
+            "trajectory": "piekend",
+            "daysActive": 3,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Design Boom",
+              "Hypebeast"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
+                "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
+                "source": "Billboard",
+                "published": "2026-12-29T13:07:49.000Z"
+              },
+              {
+                "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
+                "url": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-29T10:03:27.000Z"
+              },
+              {
+                "title": "WITHIN gives centuries-old indian craft new life through sculptural collectible furniture",
+                "url": "https://www.designboom.com/design/within-gives-centuries-old-indian-craft-new-life-through-sculptural-collectible-furniture/",
+                "source": "Design Boom",
+                "published": "2026-12-29T08:07:21.000Z"
+              },
+              {
+                "title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+                "url": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/",
+                "source": "Consequence",
+                "published": "2026-12-28T17:17:06.000Z"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film",
+        "label": "Film & TV",
+        "insights": [
+          {
+            "trend": "Harry Potter HBO: Nostalgia als Viewership Engine",
+            "summary": "HBO's nieuwe Harry Potter-adaptatie breekt alle streamingrecords met 46,8 miljoen kijkers in drie dagen en wordt groter dan House of the Dragon. De serie wekt zowel kritische vragen op over artistieke waarde als massale fan-engagement.",
+            "why_it_matters": "Dit signaleert dat legacy IP-reboots niet langer alleen nostalgie verkopen, maar een vorm van 'fandom redemption' bieden waar fans hun oorspronkelijke emotionele investering kunnen herzien en herkalibreren.",
+            "strategic_signal": "Merken kunnen de komende weken kapitaliseren op de Harry Potter-momentum door crossover-activaties op platforms waar jonge volwassenen zich verzamelen (TikTok, Discord communities) gericht op 'ik ben eindelijk volwassen genoeg om dit opnieuw te zien'-narratieven.",
+            "trajectory": "piekend",
+            "daysActive": 4,
+            "isNew": false,
+            "sources": [
+              "Adweek",
+              "Ars Technica",
+              "Billboard",
+              "Dazed",
+              "Deadline",
+              "Digiday",
+              "Fast Company",
+              "Google News BE Gaming",
+              "Hypebeast",
+              "MIT Tech Review",
+              "Rock Paper Shotgun",
+              "Sneaker News",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "2027 PDC World Darts Championship",
+                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-29T14:45:42.235Z"
+              },
+              {
+                "title": "77 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
+                "url": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
+                "source": "Deadline",
+                "published": "2026-12-29T14:00:00.000Z"
+              },
+              {
+                "title": "Steve Madden, Amer Sports, VF Corp. Are 2027 Shoe Stock Picks",
+                "url": "https://wwd.com/footwear-news/shoe-industry-news/steven-madden-amer-sports-wall-streets-stock-picks-vf-corp-1239476065/",
+                "source": "WWD",
+                "published": "2026-12-29T13:55:38.000Z"
+              },
+              {
+                "title": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+                "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+                "source": "Variety",
+                "published": "2026-12-29T13:03:28.000Z"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "weeklyBrandSignals": {
+    "generatedAt": "2026-12-24T09:46:15.000Z",
+    "weeklyBrandSignals": [
+      {
+        "trend": "Record hype meets record-low reviews",
+        "category": "film",
+        "what_is_happening": "Avengers: Doomsday opened to an estimated $365M in North America, the biggest domestic opening weekend ever, after a promo campaign that Deadline says set a record at more than $355M. At the same time, The Hollywood Reporter says critics worldwide gave it franchise-low review scores.",
+        "why_it_matters_for_brands": "Marketing can still buy a record opening weekend, but it cannot buy the reviews that follow.",
+        "what_brands_can_do": [
+          "Measure launch success beyond week one by tracking sentiment and repeat purchase alongside opening numbers.",
+          "Protect part of the launch budget for the product itself, because reviews will expose any gap in quality.",
+          "Prepare a plan for strong sales with weak reviews, so your team does not overclaim success in public."
+        ]
+      },
+      {
+        "trend": "Sponsors police their athletes' side investments",
+        "category": "fashion",
+        "what_is_happening": "Nike has ended its lifetime partnership with Kevin Durant over his stake in the Futures Basketball League, a new youth circuit that competes with Nike's own youth programmes, ESPN and Forbes report. After Bloomberg reported that Nike had also discussed cutting ties with LeBron James, James sold his stake and posted on X: \"Just so there is no confusion, nothing is changing with Nike and me.\"",
+        "why_it_matters_for_brands": "Athletes now invest in businesses of their own, and a sponsor can treat those investments as competition, even under a lifetime deal.",
+        "what_brands_can_do": [
+          "Write clear rules on competing investments into ambassador contracts, so athletes know the limits before they invest.",
+          "Ask ambassadors to flag new business stakes early, and settle conflicts privately before they become headlines.",
+          "Back promising athlete ventures as a partner where possible, rather than forcing a public choice between brand and business."
+        ]
+      },
+      {
+        "trend": "Fashion foundations program the culture calendar",
+        "category": "art",
+        "what_is_happening": "Fondazione Prada has built its 2027 Milan programme around Cindy Sherman, opening on 8 April, and Wes Anderson's \"The Archives\", opening on 4 November, alongside Cyprien Gaillard and Wade Guyton. Miuccia Prada says the foundation will stay \"a laboratory of ideas\" and wants to \"welcome a broader public\".",
+        "why_it_matters_for_brands": "A fashion house earns cultural standing by choosing whom to show, not by putting its logo on someone else's event.",
+        "what_brands_can_do": [
+          "Plan a cultural programme a year ahead and announce it early, so audiences can put it in their diaries.",
+          "Choose artists from outside your category, so the programme shows taste rather than advertising.",
+          "Give the programme its own name and space, separate from product launches and sales moments."
+        ]
+      }
+    ]
+  }
+}

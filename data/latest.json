@@ -1,153 +1,59 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-28T15:57:49.775Z",
-    "intro": "2 categorieën · 3 trends · laatste 24u",
+    "generatedAt": "2026-12-29T14:45:58.976Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
     "categories": [
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Legacy Artist Death als Cultural Reckoning Moment",
-            "summary": "Sterfgevallen van Norbert Putnam (Muscle Shoals-bas, 84), Greg Roberts (Big Audio Dynamite, 70), en Denosh Bennett (50) krijgen prominent aandacht en reflexie over hun erfenis en muziekhistorische betekenis.",
-            "why_it_matters": "De media frameert deze sterfgevallen niet als 'obituaries' maar als 'cultural reckonings', momenten om de impact van een era opnieuw te evalueren en het gat in het hedendaagse geluid te voelen.",
-            "strategic_signal": "Muziek- en cultuurmerken kunnen deze 'legacy reflection'-momentum gebruiken voor documentaires, archivale releases of tribute-campagnes die generationele dialoog openen, niet alleen nostalgie.",
-            "trajectory": "afbouwend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Billboard",
-              "Deadline",
-              "NME"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
-                "url": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729/",
-                "source": "Billboard",
-                "published": "2026-12-28T15:29:21.000Z"
-              },
-              {
-                "title": "Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84",
-                "url": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
-                "source": "NME",
-                "published": "2026-12-28T14:25:21.000Z"
-              },
-              {
-                "title": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’ Dies at 50",
-                "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
-                "source": "Billboard",
-                "published": "2026-12-28T13:31:17.000Z"
-              },
-              {
-                "title": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
-                "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
-                "source": "Deadline",
-                "published": "2026-12-28T06:00:10.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Strategic Comeback Timing: Frank Ocean's Six-Year Silence Broken",
-            "summary": "Frank Ocean keert terug na 6 jaar stilte (sinds 'Blonde' in 2016) met een zeldzaam, ongetiteld Christmas-nummer met Taylor Russell, vrijgelaten op exact 25/26 december 2026. Dit volgt Doja Cat's leak-to-release strategie.",
-            "why_it_matters": "Dit illustreert hoe top-tier artistieke stiltes niet langer mysterie zijn. Ze zijn bewuste strategische pauzes die maximale aandacht en culturele impact krijgen als ze worden verbroken op 'sacred' momenten (kerstmis, jaar-einde).",
-            "strategic_signal": "Voor merken: timing van comebacks (hoe obscuur of niche de release ook) kan enorme culturele zichtbaarheid forceren. Reden: fandom-psychologie verwacht 'signals' en beloon stil-zijn met verhoogde waarde. Sponsor/partner deze moments.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Humo",
-              "NME"
-            ],
-            "trending": false,
-            "articles": [
-              {
-                "title": "Netflix announce ‘Bridgerton’ season five release date and share first teaser",
-                "url": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
-                "source": "NME",
-                "published": "2026-12-28T15:27:07.000Z"
-              },
-              {
-                "title": "Netflix herstelt in alle stilte AI-blunder in Brad Pitt-film ‘The Further Mis-Adventures of Cliff Booth’",
-                "url": "https://www.humo.be/tv/netflix-herstelt-in-alle-stilte-ai-blunder-in-brad-pitt-film-the-further-mis-adventures-of-cliff-booth~be6f66b3/",
-                "source": "Humo",
-                "published": "2026-12-28T15:12:00.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "film",
-        "label": "Film & TV",
-        "insights": [
-          {
-            "trend": "Harry Potter HBO Reboot: Fandom Redemption Architecture",
-            "summary": "HBO's Harry Potter-remake genereert intense debatten over casting, nostalgia en controversies rond J.K. Rowling. Kit Harington en Johnny Flynn nemen nieuwe rollen over, terwijl fans en critici worstelen met 'origineel vs. reinterpretatie'.",
-            "why_it_matters": "Dit signaleert hoe grote IP-reboots niet langer automatisch geaccepteerd worden; ze moeten 'redemptie' bieden tegen originele kritiek én nieuwe casting/creative choices rechtvaardigen.",
-            "strategic_signal": "Merken die gevestigde IP-revivalen steunen moeten vooraf rekening houden met fandom-schisma's en controversies. Pure nostalgie volstaat niet. Kit Harington's public nuancing van Rowling-kritiek is een blueprint voor cast-PR.",
+            "trend": "Strategic Silence Broken: Legacy Artist Comeback Timing",
+            "summary": "Frank Ocean breekt zijn zes jaar durende stilte exact op eerste kerstdag, wat zijn terugkeer frameert als een culturele 'reckoning moment'. Dit volgt op eerdere rapporten dat deze timing strategisch is berekend.",
+            "why_it_matters": "Dit illustreert hoe legacy artiesten hun comeback-narratief controleren door hypergestuurde release-timing, wat een nieuw patroon vormt waar afwezigheid zelf een marketingmiddel wordt.",
+            "strategic_signal": "Communicatieteams moeten 'silence strategy' gaan monitoren als merktool. Wanneer mainstream artiesten en culturele figuren hun afwezigheid gebruiken als anticipation-builder, kunnen merken dit spiegelen in limited-availability of temporal exclusivity-campagnes.",
             "trajectory": "piekend",
             "daysActive": 3,
             "isNew": false,
             "sources": [
               "Billboard",
-              "GQ",
-              "The Hollywood Reporter",
-              "Wikipedia Trending EN"
+              "Consequence",
+              "Design Boom",
+              "Hypebeast"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Harry Potter (TV series)",
-                "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-28T15:57:25.366Z"
+                "title": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
+                "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
+                "source": "Billboard",
+                "published": "2026-12-29T13:07:49.000Z"
               },
               {
-                "title": "The Harry Potter TV Series: Is It Worth Watching?",
-                "url": "https://www.gq.com/story/harry-potter-tv-series",
-                "source": "GQ",
-                "published": "2026-12-28T12:00:00.000Z"
+                "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
+                "url": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+                "source": "Hypebeast",
+                "published": "2026-12-29T10:03:27.000Z"
               },
               {
-                "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-28T10:41:53.000Z"
+                "title": "WITHIN gives centuries-old indian craft new life through sculptural collectible furniture",
+                "url": "https://www.designboom.com/design/within-gives-centuries-old-indian-craft-new-life-through-sculptural-collectible-furniture/",
+                "source": "Design Boom",
+                "published": "2026-12-29T08:07:21.000Z"
               },
               {
-                "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-28T03:55:38.000Z"
+                "title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+                "url": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/",
+                "source": "Consequence",
+                "published": "2026-12-28T17:17:06.000Z"
               }
             ]
-          }
-        ]
-      }
-    ]
-  },
-  "weekly": {
-    "generatedAt": "2026-12-23T13:25:50.774Z",
-    "daysAnalyzed": 7,
-    "intro": "5 categorieën · 8 patronen · laatste 7 dagen",
-    "categories": [
-      {
-        "id": "music",
-        "label": "Muziek",
-        "insights": [
-          {
-            "trend": "Legacy-acts als cultureel continuïteitstotem",
-            "summary": "Het thema van legacy-artiesten als breekbare dragers van collectieve muziekgeschiedenis verschijnt drie keer over zes dagen en escaleert van 'opkomend' naar 'piekend'. De dood of kwetsbaarheid van iconische artiesten activeert een dieper maatschappelijk verlangen naar culturele ankerpunten in een gefragmenteerd medialandschap.",
-            "why_it_matters": "Voor merken biedt de emotionele lading rondom legacy-artiesten krachtige mogelijkheden voor meaning-making, mits benaderd met authenticiteit en historisch bewustzijn in plaats van opportunistisch nostalgie-gebruik.",
-            "momentum": "versnellend"
           }
         ]
       },
@@ -156,64 +62,58 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Maximalist auteur als tentpole standaard",
-            "summary": "Denis Villeneuve duikt vijf keer op in zeven dagen als referentiepunt voor een nieuw type blockbuster: visueel ambitieus, auteursgedreven én commercieel dominant. Dit signaleert een verschuiving waarbij de 'prestige auteur' de franchise-machine begint te vervangen als box office-anker.",
-            "why_it_matters": "Merken die willen associëren met cultureel gezaghebbend entertainment moeten zich herbeschikken richting auteurgedreven IP in plaats van reflexmatig superhero-franchise denken.",
-            "momentum": "versnellend"
-          },
-          {
-            "trend": "Superhero fatigue bereikt omslagpunt",
-            "summary": "Franchise-vermoeidheid rondom superheroes verschijnt vier keer over meerdere dagen als 'piekend' signaal, maar begint in de trends-categorie al als 'afbouwend' te worden gelabeld. Dit suggereert dat het publiek én de kritiek actief op zoek zijn naar alternatieven voor het dominante franchise-model.",
-            "why_it_matters": "Voor merken die hun identiteit koppelen aan superhero-IP is dit een strategisch alarmsignaal: de culturele vanzelfsprekendheid van dit genre verdampt, en positionering via franchise-associatie verliest symbolische waarde.",
-            "momentum": "afvlakkend"
-          },
-          {
-            "trend": "Immersive documentaire via spatial computing",
-            "summary": "Spatial computing als vehicle voor documentaire storytelling duikt op als niche-signaal en bouwt langzaam momentum op naast de dominante tentpole-discussie. Het wijst op een opkomende bifurcatie in filmconsumptie: epische schaalgrootte in de zaal versus hyper-immersieve intimiteit thuis.",
-            "why_it_matters": "Voor merken in media, tech of cultuur opent dit een nieuw speelveld waar storytelling, hardware en culturele ervaring convergeren. Vroeg positioneren levert first-mover voordeel op.",
-            "momentum": "versnellend"
-          }
-        ]
-      },
-      {
-        "id": "internet",
-        "label": "Internet",
-        "insights": [
-          {
-            "trend": "AI trainingsethiek als merkrisico",
-            "summary": "Het signaal 'AI training ethics becomes brand liability' verschijnt als opkomend en markeert een culturele kanteling waarbij consumenten en pers AI niet langer beoordelen op output-kwaliteit, maar op de ethische herkomst van trainingsdata. Wat begon als een niche-juridisch debat verplaatst zich naar mainstream merkperceptie.",
-            "why_it_matters": "Merken die AI integreren zonder transparantie over trainingsdata lopen reëel reputatierisico naarmate dit onderwerp van expert-discours naar publieke accountability verschuift.",
-            "momentum": "versnellend"
-          }
-        ]
-      },
-      {
-        "id": "gaming",
-        "label": "Gaming",
-        "insights": [
-          {
-            "trend": "Gedwongen AI-beleid erodeert vertrouwen",
-            "summary": "Twee signalen over meerdere dagen tonen een patroon waarbij AI niet als innovatie maar als opgelegde bedrijfsstrategie wordt ervaren door gamers en ontwikkelaars. De combinatie van 'gedwongen bedrijfsbeleid' en 'erosie van vertrouwen in AAA-tuning' wijst op een groeiende kloof tussen corporate AI-adoptie en community-loyaliteit.",
-            "why_it_matters": "In gaming, een sector die draait op community trust, kan top-down AI-implementatie zonder transparantie of consent leiden tot structurele gebruikersafval richting indie-alternatieven.",
-            "momentum": "versnellend"
-          },
-          {
-            "trend": "Indie sector existentiële crisis met kapitaalterugkeer",
-            "summary": "Het signaal over indie-ontwikkelaars in existentiële crisis gecombineerd met terugkerend kapitaal schetst een paradox: de creatieve laag staat onder druk terwijl investeerders herpositioneren. Dit suggereert een consolidatiefase waarbij indie-gaming herschikt wordt rondom nieuwe financieringsmodellen.",
-            "why_it_matters": "Merken en platformen die nu strategisch kiezen voor indie-partnerships kunnen profiteren van een window waarbij creatief talent beschikbaar is tegen lagere barrières maar culturele relevantie hoog blijft.",
-            "momentum": "stabiel"
-          }
-        ]
-      },
-      {
-        "id": "trends",
-        "label": "Trends",
-        "insights": [
-          {
-            "trend": "Maximalist IP als cross-categorie standaard",
-            "summary": "Het Dune-franchise model duikt zowel in film als in de brede trends-categorie op als referentie voor een nieuw type cultureel product: schaalbaar, visueel maximalistisch en auteur-geleid. Dit patroon overschrijdt categoriegrenzen en signaleert een bredere herdefiniëring van wat 'tentpole' cultureel betekent.",
-            "why_it_matters": "De opkomst van maximalist auteur-IP als cross-mediaal ankerpunt biedt merken een nieuw cultureel referentiekader dat prestige, schaal én artistieke integriteit combineert, een zeldzame driehoek in populaire cultuur.",
-            "momentum": "versnellend"
+            "trend": "Harry Potter HBO: Nostalgia als Viewership Engine",
+            "summary": "HBO's nieuwe Harry Potter-adaptatie breekt alle streamingrecords met 46,8 miljoen kijkers in drie dagen en wordt groter dan House of the Dragon. De serie wekt zowel kritische vragen op over artistieke waarde als massale fan-engagement.",
+            "why_it_matters": "Dit signaleert dat legacy IP-reboots niet langer alleen nostalgie verkopen, maar een vorm van 'fandom redemption' bieden waar fans hun oorspronkelijke emotionele investering kunnen herzien en herkalibreren.",
+            "strategic_signal": "Merken kunnen de komende weken kapitaliseren op de Harry Potter-momentum door crossover-activaties op platforms waar jonge volwassenen zich verzamelen (TikTok, Discord communities) gericht op 'ik ben eindelijk volwassen genoeg om dit opnieuw te zien'-narratieven.",
+            "trajectory": "piekend",
+            "daysActive": 4,
+            "isNew": false,
+            "sources": [
+              "Adweek",
+              "Ars Technica",
+              "Billboard",
+              "Dazed",
+              "Deadline",
+              "Digiday",
+              "Fast Company",
+              "Google News BE Gaming",
+              "Hypebeast",
+              "MIT Tech Review",
+              "Rock Paper Shotgun",
+              "Sneaker News",
+              "The Hollywood Reporter",
+              "Variety",
+              "WWD",
+              "Wikipedia Trending EN"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "2027 PDC World Darts Championship",
+                "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-29T14:45:42.235Z"
+              },
+              {
+                "title": "77 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
+                "url": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
+                "source": "Deadline",
+                "published": "2026-12-29T14:00:00.000Z"
+              },
+              {
+                "title": "Steve Madden, Amer Sports, VF Corp. Are 2027 Shoe Stock Picks",
+                "url": "https://wwd.com/footwear-news/shoe-industry-news/steven-madden-amer-sports-wall-streets-stock-picks-vf-corp-1239476065/",
+                "source": "WWD",
+                "published": "2026-12-29T13:55:38.000Z"
+              },
+              {
+                "title": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+                "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+                "source": "Variety",
+                "published": "2026-12-29T13:03:28.000Z"
+              }
+            ]
           }
         ]
       }
