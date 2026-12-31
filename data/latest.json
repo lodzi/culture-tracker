@@ -1,101 +1,50 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-30T13:54:08.072Z",
-    "intro": "3 categorieën · 4 trends · laatste 24u",
+    "generatedAt": "2026-12-31T14:07:22.935Z",
+    "intro": "2 categorieën · 2 trends · laatste 24u",
     "categories": [
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Legacy Artist Death Becomes Cultural Reckoning",
-            "summary": "Suki Ewers (Mazzy Star co-founder) sterft op 66; media en fandom gebruiken dit als moment voor heruitvinding van 90s dream-pop en re-evaluatie van vrouwelijke kunstenaarschappen in alternatieve muziek. Dit sluit aan op eerdere coverage van 'legacy artist deaths als cultural moment' (2026-12-28).",
-            "why_it_matters": "Sterfgevallen van langzaam-branden iconic figures transformeren in directe katalysator voor streaming-hernieuwing en generatie-bruggende nostalgia, wat merken kunnen activeren in tribute-campaigns.",
-            "strategic_signal": "Platforms en merken: gebruik legacy artist deaths (volgende 2 weken) als trigger voor 'rediscovery playlists' en archive-centered content; dit genereert disproportioneel engagement van millennials + Gen Z tegelijk.",
-            "trajectory": "piekend",
-            "daysActive": 2,
-            "isNew": false,
-            "sources": [
-              "Billboard",
-              "Hypebeast",
-              "NME",
-              "Pitchfork News",
-              "Quartz",
-              "The Hollywood Reporter",
-              "Variety"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "A Lando Calrissian 'Star Wars' Movie Is Reportedly Moving Forward at Lucasfilm",
-                "url": "https://hypebeast.com/2026/12/lucasfilm-revives-donald-glover-lando-star-wars-film",
-                "source": "Hypebeast",
-                "published": "2026-12-30T10:45:35.000Z"
-              },
-              {
-                "title": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
-                "url": "https://hypebeast.com/2026/12/star-wars-adidas-superstar-darth-vader-collab-release-info",
-                "source": "Hypebeast",
-                "published": "2026-12-30T10:19:32.000Z"
-              },
-              {
-                "title": "Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist”",
-                "url": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023",
-                "source": "NME",
-                "published": "2026-12-30T09:28:50.000Z"
-              },
-              {
-                "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
-                "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
-                "source": "Variety",
-                "published": "2026-12-30T05:45:43.000Z"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "fashion",
-        "label": "Fashion",
-        "insights": [
-          {
-            "trend": "Ballet Aesthetics Infiltrate Sportswear",
-            "summary": "ASICS lanceert GEL-Trainer Ballet Shoes in meerdere colorways, wat aansluit op bredere trend van ballet-geïnspireerde performance footwear. Dit combineert luxury movement culture met accessible sportswear.",
-            "why_it_matters": "Ballet-as-lifestyle transcendeert niche fitness en wordt mainstream cultural signifier van discipline, gratie en accessibility, perfect voor merken die 'quiet luxury' willen positioneren zonder exclusiviteit.",
-            "strategic_signal": "Voor luxury-sportswear-merken: ballet-inspired silhouettes (pointe-toe aesthetics, soft pastels, precise engineering language) bereiken zowel fitness-enthusiasten als fashion-forward consumers die performatieve elegantie waarderen.",
+            "trend": "Legacy band reconciliation als comeback narrative",
+            "summary": "Journey's Neal Schon en Jonathan Cain beëindigden hun langdurige conflict; Cain ziet af van pensioenplannen onder druk van fanbase-loyaliteit. Dit herhaalt het patroon van strategic silence-breaking (zie: Frank Ocean 2026-12-28) maar nu in legacy rock context.",
+            "why_it_matters": "Generationele macht verschuift van 'artist control' naar 'fan-activated reunion': bands kunnen niet meer onafhankelijk besluiten, maar worden gedwongen door nostalgia-economie en fanbase-activism.",
+            "strategic_signal": "Merk-associaties met 'reunited legacy acts' hebben 90-dagen window van maximale goodwill; plan activaties rond live-performances in eerste maanden na reconciliation-news (tourfans = meest receptief segment).",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
+              "Deadline",
               "Hypebeast",
-              "MIT Tech Review",
-              "Sneaker News"
+              "NME"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Job titles of the future: Neural implant trainer",
-                "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-                "source": "MIT Tech Review",
-                "published": "2026-12-30T10:00:00.000Z"
+                "title": "Journey’s Neal Schon and Jonathan Cain reconcile after years of feuding",
+                "url": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
+                "source": "NME",
+                "published": "2026-12-31T12:29:19.000Z"
               },
               {
-                "title": "ASICS GEL-DS Trainer SP Returns for a Monochromatic Encore",
-                "url": "https://hypebeast.com/2026/12/asics-gel-ds-trainer-sp-1203b482-100-release-info",
+                "title": "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years",
+                "url": "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/",
+                "source": "Deadline",
+                "published": "2026-12-31T09:02:52.000Z"
+              },
+              {
+                "title": "'The Smashing Machine' Is One of the Most Quietly Devastating Sports Films in Years",
+                "url": "https://hypebeast.com/2026/12/the-smashing-machine-is-one-of-the-most-quietly-devastating-sports-films-in-years",
                 "source": "Hypebeast",
-                "published": "2026-12-30T07:33:47.000Z"
-              },
-              {
-                "title": "ASICS’s GEL-Trainer Ballet Shoes Arrive In Two New Colorways",
-                "url": "https://sneakernews.com/2026/12/29/asics-gel-trainer-sp-ballet-1203b482-100-1203b482-020/",
-                "source": "Sneaker News",
-                "published": "2026-12-29T22:00:01.000Z"
+                "published": "2026-12-31T06:17:41.000Z"
               }
             ]
           }
@@ -106,109 +55,50 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Nostalgia-Driven Reboots Reshape Prestige TV",
-            "summary": "HBO's 'Harry Potter' reboot shatters viewership records (46.8M cross-platform viewers) met zijn Christmas premiere, terwijl cast en critici de spanning tussen nostalgia en artistieke vernieuwing navigeren. Dit volgt het patroon van legacy-kunstenaars die strategisch hun stille terugkeer gebruiken als cultural events.",
-            "why_it_matters": "Streamers hebben geleerd dat gevestigde IP met emotionele nostalgia meer prestige-viewers genereert dan originele content, wat de komende 24 maanden reboots zal domineren.",
-            "strategic_signal": "Voor merken: associeer product launches met 'redemption narratives' van geliefde franchises in dec-jan; de Harry Potter-effect toont dat fandom-splijting (critici vs. viewers) zelf een marketing engine is.",
+            "trend": "Censorship becomes global premiere strategy",
+            "summary": "Robert Eggers' 'Werwulf' werd door India's censorraad geweigerd, maar werd internationaal wel vrijgegeven, wat wijst op fragmentering van releasestrategieën per regio. Studios anticiperen nu op lokale censuur als onderdeel van marketing (controversie = aandacht in niet-gecensureerde markten).",
+            "why_it_matters": "Dit signaleert dat filmstudio's niet langer één globale releasekalender hanteren, maar bewust 'forbidden fruit'-dynamiek inzetten, waar weigering in ene markt kredibiliteit en buzz in andere markten genereert.",
+            "strategic_signal": "Merk-partnerschappen met films kunnen nu bewust rekening houden met regionale censuur als PR-accelerator; plan awareness-campagnes gericht op markten waar de film niet vrijgegeven is om FOMO en digitale bootlegging te stimuleren.",
             "trajectory": "piekend",
             "daysActive": 3,
             "isNew": false,
             "sources": [
-              "Adweek",
-              "Ars Technica",
-              "Billboard",
-              "Bruzz",
-              "Dazed",
               "Deadline",
-              "Design Boom",
-              "Dezeen",
-              "Fast Company",
-              "MIT Tech Review",
-              "Rock Paper Shotgun",
-              "The Hollywood Reporter",
-              "Variety",
-              "Wikipedia Trending EN",
-              "Wired"
-            ],
-            "trending": true,
-            "articles": [
-              {
-                "title": "King (2026 film)",
-                "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-30T13:53:47.548Z"
-              },
-              {
-                "title": "2026 United States attack on Cuba",
-                "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-30T13:53:47.548Z"
-              },
-              {
-                "title": "Deaths in 2026",
-                "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-                "source": "Wikipedia Trending EN",
-                "published": "2026-12-30T13:53:47.548Z"
-              },
-              {
-                "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-                "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-                "source": "Ars Technica",
-                "published": "2026-12-30T13:00:27.000Z"
-              }
-            ]
-          },
-          {
-            "trend": "Queer Revisionism in European Art Cinema",
-            "summary": "Lukas Dhont's 'Coward' positioneert zich als eerste grote Belgische queer-heruitvoering van WWI-narratieven, met nadruk op cross-dressing soldaten en romantische complexiteit. Dit volgt op internationale trend van gender-subversieve herinterpretaties van 'mannelijke' genres.",
-            "why_it_matters": "Europese arthouse cinema reconceptualiseert oorlog en masculiniteit door queer lensing, wat mainstream audiences trekt die nostalgisch naar 'prestige war films' kijken maar progressieve representatie eisen.",
-            "strategic_signal": "Culturele instellingen en merken: positioneer alternatieve versies van klassieke genres (oorlog, western, horror) als 'artistic reclamation' — dit spreekt tegelijk heritage-publiek en progressieve Gen Z-creatives aan.",
-            "trajectory": "opkomend",
-            "daysActive": 1,
-            "isNew": true,
-            "sources": [
-              "AnOther Magazine",
               "Humo",
-              "The Hollywood Reporter"
+              "Hypebeast",
+              "IndieWire",
+              "Variety",
+              "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "China’s Film Censors Grant ‘Dune: Part Three’ Last-Minute Reprieve Amid Dalai Lama Controversy",
-                "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/",
-                "source": "The Hollywood Reporter",
-                "published": "2026-12-30T10:48:39.000Z"
+                "title": "Werwulf",
+                "url": "https://en.wikipedia.org/wiki/Werwulf",
+                "source": "Wikipedia Trending EN",
+                "published": "2026-12-31T14:07:05.200Z"
               },
               {
-                "title": "‘De film van het jaar’ van VTM Nieuws zat vol goeie vondsten, zoals de regeringsval gemonteerd op ‘Nooduitgang’ van Metejoor",
-                "url": "https://www.humo.be/tv/de-film-van-het-jaar-van-vtm-nieuws-zat-vol-goeie-vondsten-zoals-de-regeringsval-gemonteerd-op-nooduitgang-van-metejoor~b75473b0/",
-                "source": "Humo",
-                "published": "2026-12-30T09:19:00.000Z"
+                "title": "India Blocks the January 1 Release of Robert Eggers’ ‘Werwulf’",
+                "url": "https://hypebeast.com/2026/12/robert-eggers-werwulf-india-release-denied-certification-cbfc",
+                "source": "Hypebeast",
+                "published": "2026-12-31T11:20:45.000Z"
               },
               {
-                "title": "In Coward, Lukas Dhont Offers a Queer Reimagining of the War Film",
-                "url": "https://www.anothermag.com/design-living/17699/coward-lukas-dhont-queer-war-film-interview",
-                "source": "AnOther Magazine",
-                "published": "2026-12-30T10:00:00.000Z"
+                "title": "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
+                "url": "https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
+                "source": "Deadline",
+                "published": "2026-12-31T09:29:37.000Z"
+              },
+              {
+                "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+                "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+                "source": "Variety",
+                "published": "2026-12-31T08:37:07.000Z"
               }
             ]
           }
         ]
-      }
-    ]
-  },
-  "crossCategory": {
-    "generatedAt": "2026-12-30T13:54:10.783Z",
-    "megaTrends": [
-      {
-        "trend": "Nostalgie als culturele herinterpretatie",
-        "summary": "Zowel film (nostalgia-driven reboots) als fashion (ballet aesthetics revival) trekken sterk uit het verleden, maar voegen er nieuwe betekenis aan toe. Dit is geen eenvoudige retro-herhaling, maar een bewuste herinterpretatie van iconische stijlen en verhalen.",
-        "why_it_matters": "Dit signaleert dat cultuur zich niet voorwaarts beweegt, maar spiraalvormig: we reviseren het verleden door een hedendaagse lens, wat wijst op identiteitszoeking in onzekere tijden.",
-        "categories": [
-          "fashion",
-          "film"
-        ],
-        "strength": "matig"
       }
     ]
   },
@@ -222,19 +112,19 @@
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Strategische Stilte als Merkkapitaal",
+            "trend": "Strategische stilte als merkkapitaal",
             "summary": "Frank Ocean's zesjarige afwezigheid gevolgd door een bewuste kerstrelease toont hoe artisten stilte inzetten als schaarste-mechanisme om culturele impact te maximaliseren. Het patroon duikt meermaals op in de signalen en verschuift van event naar bewuste tactiek.",
-            "why_it_matters": "Merken kunnen leren van de 'strategic silence' logica: afwezigheid opbouwen als verlangen, en terugkeer framen als cultureel moment in plaats van productrelease.",
+            "why_it_matters": "Merken kunnen leren van de 'strategic silence'-logica: afwezigheid opbouwen als verlangen, en terugkeer framen als cultureel moment in plaats van productrelease.",
             "momentum": "versnellend"
           },
           {
-            "trend": "Leak als Fandom Activatiestrategie",
+            "trend": "Leak als fandom activatiestrategie",
             "summary": "Doja Cat's blur tussen gelekte content en officiële release vervaagt de grens tussen controle en co-creatie met fans. Dit signaleert een verschuiving waarbij 'onbeheerde' distributie bewust wordt ingezet als hype-architectuur.",
             "why_it_matters": "De klassieke release-funnel verliest autoriteit — merken die fandom willen activeren moeten leren opereren in de ruimte tussen intentie en chaos.",
             "momentum": "versnellend"
           },
           {
-            "trend": "Publiek Theater rond Creatief Eigenaarschap",
+            "trend": "Publiek theater rond creatief eigenaarschap",
             "summary": "Songwriting credit-conflicten verschuiven van juridische achtergrond naar publiek spektakel, waarmee authorship een culturele waarde wordt die fans actief bewaken. Dit patroon bouwt momentum op als onderdeel van een bredere authenticiteitseconomie.",
             "why_it_matters": "Voor merken die samenwerken met creatieven wordt transparantie over creatief eigenaarschap strategisch relevant — publiek beloont eerlijkheid en bestraft toeëigening.",
             "momentum": "stabiel"
@@ -246,19 +136,19 @@
         "label": "Fashion",
         "insights": [
           {
-            "trend": "Atleet-Merk Contracten Herschrijven Machtsverhoudingen",
+            "trend": "Atleet-merk contracten herschrijven machtsverhoudingen",
             "summary": "LeBron James' conflict met Nike en bredere signalen over atleet-brand splits tonen dat topatleten hun endorsement-relaties actief heronderhandelen vanuit een positie van culturele autonomie. Dit patroon verschijnt driemaal in drie dagen — een duidelijk opbouwend signaal.",
             "why_it_matters": "Het klassieke sponsormodel waarbij merken atleten als distributiekanaal gebruiken kantelt naar een partnerships-logica waarbij de atleet zelf cultureel kapitaal bezit dat merken nodig hebben.",
             "momentum": "versnellend"
           },
           {
-            "trend": "Luxeconsolidatie Vereenvoudigt Merklandschap",
+            "trend": "Luxeconsolidatie vereenvoudigt merklandschap",
             "summary": "Arnault's vereenvoudigingsstrategie binnen de Dior-structuur signaleert een bredere beweging in luxury waarbij complexe portfoliostructuren worden teruggebracht naar helderheid en controle. Dit is een vroeg maar consistent signaal van strategische herpositionering.",
             "why_it_matters": "Luxemerken herontdekken dat focus en exclusiviteit sterker zijn dan portfolio-uitbreiding — een signaal dat relevantie via reductie kan worden gewonnen, niet via expansie.",
             "momentum": "stabiel"
           },
           {
-            "trend": "Sportmerk Identiteitscrisis Wordt Zichtbaar",
+            "trend": "Sportmerk identiteitscrisis wordt zichtbaar",
             "summary": "De combinatie van atleet-exits en publieke contractspanningen bij Nike suggereert dat het merk worstelt met een identiteitskloof tussen zijn erfenis en de verwachtingen van een nieuwe generatie creatieven en atleten. Het patroon is opkomend maar laadt snel.",
             "why_it_matters": "Wanneer iconische sportmerken zichtbaar hun grip op culturele relevantie verliezen, ontstaat er strategische ruimte voor challengers die authorship en co-creatie centraal stellen.",
             "momentum": "versnellend"
@@ -270,19 +160,19 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Nostalgie als Redemptie-Architectuur",
+            "trend": "Nostalgie als redemptie-architectuur",
             "summary": "De Harry Potter HBO-reboot domineert het filmlandschap niet als nieuw verhaal maar als herstellende hervertelling — een poging om een gefragmenteerd fandom te herenigen na culturele breuken rond de franchise. Het patroon verschijnt consistent over meerdere dagen en framing-varianten.",
             "why_it_matters": "Nostalgie werkt niet meer als pure sentimentaliteit maar als actief herstelritueel — merken met een beladen erfenis kunnen dit model inzetten om relaties met hun publiek te herstellen.",
             "momentum": "stabiel"
           },
           {
-            "trend": "Middeleeuws Esthetisch Universum in Horror",
+            "trend": "Middeleeuws esthetisch universum in horror",
             "summary": "Robert Eggers' visuele taal — ruw, archaïsch, ritualistisch — begint een eigen cinematografisch genre te vormen dat high-budget horror herdefiniëert buiten jump-scare conventies. Het signaal is nog niche maar vertoont duidelijke opwaartse beweging naar bredere erkenning.",
             "why_it_matters": "Een opkomende esthetische taal die duisternis, ambiguïteit en pre-moderne symboliek normaliseert biedt creatieve merken een nieuw visueel repertoire buiten het gepolijste mainstream-idioom.",
             "momentum": "versnellend"
           },
           {
-            "trend": "Tentpole Maximalism als Box Office Norm",
+            "trend": "Tentpole maximalism als box office norm",
             "summary": "Meerdere signalen bevestigen dat schaalgrootte, spektakel en franchise-logica de dominante bioscooprealiteit blijven — niet als tijdelijk fenomeen maar als structurele marktverwachting. Middenbudgetfilms verdwijnen verder uit het mainstream-gesprek.",
             "why_it_matters": "Voor merkpartnerschappen in entertainment betekent dit dat alleen schaalbare, herkenbare IP's nog massamomentum genereren — niche storytelling moet elders zijn plek vinden.",
             "momentum": "stabiel"
@@ -294,7 +184,7 @@
         "label": "Internet",
         "insights": [
           {
-            "trend": "Wearable Tech Stuit op Privacy Regulering",
+            "trend": "Wearable tech stuit op privacy regulering",
             "summary": "Meta's smart glasses krijgen te maken met versnellende regulatoire pushback, wat aantoont dat ambient computing-apparaten een nieuw frontlinie worden in het privacy-debat. Het signaal is vroeg maar vertegenwoordigt een structurele spanningslijn.",
             "why_it_matters": "Merken die investeren in ambient of wearable tech moeten anticiperen op een reguleringsklimaat dat gebruikerscontrole en toestemming centraal stelt — de technologie-adoptiecurve wordt bepaald door vertrouwen, niet door innovatie alleen.",
             "momentum": "versnellend"
