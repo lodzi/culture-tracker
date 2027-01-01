@@ -1,50 +1,191 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "aiModel": {
     "daily": "claude-haiku-4-5-20251001",
     "weekly": "claude-sonnet-4-6",
     "monthly": "claude-sonnet-4-6"
   },
   "daily": {
-    "generatedAt": "2026-12-31T14:07:22.935Z",
-    "intro": "2 categorieën · 2 trends · laatste 24u",
+    "generatedAt": "2027-01-01T14:44:30.141Z",
+    "intro": "3 categorieën · 5 trends · laatste 24u",
     "categories": [
+      {
+        "id": "lokaal",
+        "label": "Lokaal",
+        "insights": [
+          {
+            "trend": "Jongeren transformeren oudejaarsnacht naar civiel engagement",
+            "summary": "Terwijl enkele jongeren vanuit gewelddadig gedrag vernieling aanrichten (vuurwerk op politie, autobrand), organiseren andere jongeren en ouders parallelle alternatieven: schoonmaakacties, community-fuiven en dialogische avonden. Dit contrasteert scherp met de traditionele oudjaarscriminaliteit in Belgische steden.",
+            "why_it_matters": "Dit signaleert een splitsing in jeugdcultuur: dezelfde demografische groep kan niet langer als monoliet worden begrepen. Progressieve burgerparticipatie en destructieve gedrag bestaan tegelijk, wat vraagt om meer genuanceerde beleidscommunicatie.",
+            "strategic_signal": "Merken en overheden kunnen het 'alternatieve oudejaar'-narratief steunen via genuine community-partnerships (niet paternalistisch), niet door jongeren als probleem in te kaderen maar als actieve civiele actoren.",
+            "trajectory": "piekend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "Bruzz",
+              "Google News BE Entertainment (NL)",
+              "Google News BE TV",
+              "HLN Antwerpen",
+              "Humo"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Oudjaar tussen de Brusselse jongeren: het vuur is niet van een brandende auto, het gebroken glas deze keer geen bushokje - Nieuwsblad",
+                "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnFTd2E2aXd4ckE0Y0FNcGI4dmtYWTVwb0c5UFJEbEw0NnlncnhyLWVmbTUwVk1zeERwNm1nSkRnVVV2OV9pWGNjRE5CMlNiakl2Sm1SdkRkeVRCamRYaW5XYS1mM3FNV2xvVFFxWXJKYi1mV3VRbF9FR2FSVkFFVzNnVnloSk9CU1lBVFVUWGc2OGtieWpoaUROWHhtMG40c2pnQjFMT3ppeGxzOGExaGQ2Wl9mREw5OE9lMWVmVkptSk5fenI0d2NoS1F2M3cycnoyeEpVaERFYVhCeWJBdlNkMjZLYl9qdkdXdVBTcTFDWjVnaERGVWhSQkVlNkU?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2027-01-01T11:58:53.000Z"
+              },
+              {
+                "title": "Geen vuurwerk, wel volk op de dijk van Oostende: “Even verderop wél vuurpijlen” - HLN",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa1dYcjFmM3U2ODJDSko5eXRSMU9XX19pbVBXY08yTElFZFd1V0kwMzg1OVhIRzRxRDNjRXQtN0IwS2tsa3pyYW40QmQxNFJjU0RXeHU0QmUyV2hqaF9Sam5Ka18xZ3o3TS0wWEp4UzlKM1Q0THJpUG5ZNVd6bk1vclJ2WnhQeENPdnpqTktSb2dkVkNfWlp0d3Z6UjVaa3h5MXJRUHdYb1Q0czYzQnhVV05adw?oc=5",
+                "source": "Google News BE Entertainment (NL)",
+                "published": "2027-01-01T11:42:36.000Z"
+              },
+              {
+                "title": "Actrice Daphne Paelinck werd op haar dertiende misbruikt door een koorleider: ‘Ik wilde absoluut geen schadevergoeding. Het voelde als: oké, zoveel is mijn lichaam dus waard’",
+                "url": "https://www.humo.be/tv/actrice-daphne-paelinck-werd-op-haar-dertiende-misbruikt-door-een-koorleider-ik-wilde-absoluut-geen-schadevergoeding-het-voelde-als-oke-zoveel-is-mijn-lichaam-dus-waard~b2214893/",
+                "source": "Humo",
+                "published": "2027-01-01T11:00:00.000Z"
+              },
+              {
+                "title": "378 arrestaties tijdens oudejaarsnacht in Antwerpen, jongste opgepakte is amper 10 jaar: geen gewonden bij politie of hulpdiensten",
+                "url": "https://www.hln.be/antwerpen/378-arrestaties-tijdens-oudejaarsnacht-in-antwerpen-jongste-opgepakte-is-amper-10-jaar-geen-gewonden-bij-politie-of-hulpdiensten~a8e91c14/",
+                "source": "HLN Antwerpen",
+                "published": "2027-01-01T09:24:00.000Z"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "music",
         "label": "Muziek",
         "insights": [
           {
-            "trend": "Legacy band reconciliation als comeback narrative",
-            "summary": "Journey's Neal Schon en Jonathan Cain beëindigden hun langdurige conflict; Cain ziet af van pensioenplannen onder druk van fanbase-loyaliteit. Dit herhaalt het patroon van strategic silence-breaking (zie: Frank Ocean 2026-12-28) maar nu in legacy rock context.",
-            "why_it_matters": "Generationele macht verschuift van 'artist control' naar 'fan-activated reunion': bands kunnen niet meer onafhankelijk besluiten, maar worden gedwongen door nostalgia-economie en fanbase-activism.",
-            "strategic_signal": "Merk-associaties met 'reunited legacy acts' hebben 90-dagen window van maximale goodwill; plan activaties rond live-performances in eerste maanden na reconciliation-news (tourfans = meest receptief segment).",
+            "trend": "Lana Del Rey: Dual-Album Rollout als New Standard",
+            "summary": "Lana Del Rey kondigt twee volledige albums aan voor dezelfde releasedatum (16 april 2027), een strategie die volstaat aan haar vier jaar durende stilte. Dit markeert een bewuste keuze voor simultane artistieke statements in plaats van traditionele single-to-album sequencing.",
+            "why_it_matters": "Dit weerspiegelt hoe topmerken de album-cyclus decentraliseren en fans direct met meerdere narratieve frames confronteren. Het biedt maximale artistieke autonomie en beperkt algoritme-afhankelijkheid.",
+            "strategic_signal": "Voor content-merken: overweeg parallelle storytelling-linken in plaats van lineaire rollouts. Lana's aanpak geeft fans onmiddellijke keuze en herontdekking, wat de conversatieduur verlengt.",
             "trajectory": "opkomend",
             "daysActive": 1,
             "isNew": true,
             "sources": [
-              "Deadline",
+              "Consequence",
               "Hypebeast",
-              "NME"
+              "NME",
+              "Pitchfork News",
+              "Stereogum"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Journey’s Neal Schon and Jonathan Cain reconcile after years of feuding",
-                "url": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
+                "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+                "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
                 "source": "NME",
-                "published": "2026-12-31T12:29:19.000Z"
+                "published": "2027-01-01T09:48:55.000Z"
               },
               {
-                "title": "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years",
-                "url": "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/",
-                "source": "Deadline",
-                "published": "2026-12-31T09:02:52.000Z"
-              },
-              {
-                "title": "'The Smashing Machine' Is One of the Most Quietly Devastating Sports Films in Years",
-                "url": "https://hypebeast.com/2026/12/the-smashing-machine-is-one-of-the-most-quietly-devastating-sports-films-in-years",
+                "title": "Lana Del Rey Is Releasing Two Albums on the Same Day",
+                "url": "https://hypebeast.com/2026/12/lana-del-rey-stove-youve-got-a-friend-albums-release-date-tracklists",
                 "source": "Hypebeast",
-                "published": "2026-12-31T06:17:41.000Z"
+                "published": "2026-12-31T20:03:58.000Z"
+              },
+              {
+                "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+                "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+                "source": "Pitchfork News",
+                "published": "2026-12-31T18:17:27.000Z"
+              },
+              {
+                "title": "Lana Del Rey Details New Albums Stove & You’ve Got A Friend",
+                "url": "https://stereogum.com/2682598/lana-del-rey-details-new-albums-stove-youve-got-a-friend/news/",
+                "source": "Stereogum",
+                "published": "2026-12-31T18:44:03.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Legacy acts bereiken milestone-moments op publieke platforms",
+            "summary": "Journey treedt op zonder drummer Deen Castronovo (na diens dood); Smashing Pumpkins werken samen met MCR's Frank Iero op NYE Rockin' Eve. Dit zijn statements van continuïteit en rekening-houden met verlies op massa-tv, niet privé.",
+            "why_it_matters": "Dit bouwt voort op de vorige week 'Legacy Artist Death Becomes Cultural Reckoning'. De industrie normaliseert nu publieke rouwverwerking en herformulering van identiteit in realtime op mainstream-formats.",
+            "strategic_signal": "Communicatieprofessionals: authentieke herpositionering na verlies (bandlid, kunstenaar, merk) werkt beter via direct, visueel-performatief bewijs dan via statements. Platforms als NYE zijn legitimiteit-markers.",
+            "trajectory": "piekend",
+            "daysActive": 2,
+            "isNew": false,
+            "sources": [
+              "Billboard",
+              "Consequence",
+              "Deadline",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Castronovo’s Passing",
+                "url": "https://consequence.net/2027/01/journey-new-years-rockin-eve/",
+                "source": "Consequence",
+                "published": "2027-01-01T13:37:58.000Z"
+              },
+              {
+                "title": "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+                "url": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/",
+                "source": "Consequence",
+                "published": "2027-01-01T13:23:30.000Z"
+              },
+              {
+                "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+                "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
+                "source": "Variety",
+                "published": "2027-01-01T04:41:15.000Z"
+              },
+              {
+                "title": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+                "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
+                "source": "Deadline",
+                "published": "2027-01-01T04:34:51.000Z"
+              }
+            ]
+          },
+          {
+            "trend": "Emerging Stars Position Vulnerability as Creative Honesty",
+            "summary": "Chappell Roan deelt openlijk over mental health ('worst year of my life'), writer's block en herstel ervan in een newsletter aan fans. Dit is geen PR-crisis-management maar proactieve narratieve controle over persoonlijke worsteling als onderdeel van haar kunstenaarsidentiteit.",
+            "why_it_matters": "Dit weerspiegelt hoe Gen-Z/Millennials in mainstream pop hun persoonlijke processen van kunstenaars verwachten als integraal onderdeel van het werk. Openbaarheid is geen zwakte maar authenticiteitskwaliteit.",
+            "strategic_signal": "Merken werken met creators: normaliseer 'behind-the-struggle'-content in plaats van alleen 'behind-the-scenes'. Fans belonen artistieke honestness en continuïteitskwaliteit hoger dan perfectionisme.",
+            "trajectory": "opkomend",
+            "daysActive": 1,
+            "isNew": true,
+            "sources": [
+              "A.V. Club",
+              "Billboard",
+              "Stereogum",
+              "Variety"
+            ],
+            "trending": true,
+            "articles": [
+              {
+                "title": "Chappell Roan Reflects On “Maybe The Worst Year Of My Life,” Says New Album Is 80% Written",
+                "url": "https://stereogum.com/2687356/chappell-roan-reflects-on-maybe-the-worst-year-of-my-life-says-new-album-is-80-written/news/",
+                "source": "Stereogum",
+                "published": "2027-01-01T14:40:19.000Z"
+              },
+              {
+                "title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
+                "url": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+                "source": "Billboard",
+                "published": "2027-01-01T00:26:34.000Z"
+              },
+              {
+                "title": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
+                "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
+                "source": "Variety",
+                "published": "2027-01-01T00:06:04.000Z"
+              },
+              {
+                "title": "Chappell Roan says she's beaten writers block, has \"80 percent\" of a new album written",
+                "url": "https://www.avclub.com/chappell-roan-2026-80-percent-new-album-written",
+                "source": "A.V. Club",
+                "published": "2027-01-01T01:28:26.000Z"
               }
             ]
           }
@@ -55,50 +196,63 @@
         "label": "Film & TV",
         "insights": [
           {
-            "trend": "Censorship becomes global premiere strategy",
-            "summary": "Robert Eggers' 'Werwulf' werd door India's censorraad geweigerd, maar werd internationaal wel vrijgegeven, wat wijst op fragmentering van releasestrategieën per regio. Studios anticiperen nu op lokale censuur als onderdeel van marketing (controversie = aandacht in niet-gecensureerde markten).",
-            "why_it_matters": "Dit signaleert dat filmstudio's niet langer één globale releasekalender hanteren, maar bewust 'forbidden fruit'-dynamiek inzetten, waar weigering in ene markt kredibiliteit en buzz in andere markten genereert.",
-            "strategic_signal": "Merk-partnerschappen met films kunnen nu bewust rekening houden met regionale censuur als PR-accelerator; plan awareness-campagnes gericht op markten waar de film niet vrijgegeven is om FOMO en digitale bootlegging te stimuleren.",
+            "trend": "Harry Potter HBO Reignites Canon-Gatekeeping Culture",
+            "summary": "De HBO Harry Potter-reboot genereert massaal engagement op Wikipedia en Rotten Tomatoes, waar critici zich openlijk afvragen of zij het werk 'echt' hebben bekeken. Dit triggert een meta-discussie over legitimiteit van kritiek in het nostalgia-economy.",
+            "why_it_matters": "Dit toont hoe IP-reboots niet alleen nostalgia activeren, maar ook standaard-kritische processen ondermijnen. Fans en critici voelen zich gerechtigd om de 'autoriteit' van kritiek zelf ter discussie te stellen wanneer het hun relatie tot het originele werk raakt.",
+            "strategic_signal": "Communicatieteams: reken erop dat reboots van iconische IP automatisch 'authenticity checks' triggeren. Anticipeer criticus-verificatie-dynamieken door transparante proces-communicatie (b.v. casting rationale) nóórdat de backlash escaliert.",
             "trajectory": "piekend",
-            "daysActive": 3,
-            "isNew": false,
+            "daysActive": 1,
+            "isNew": true,
             "sources": [
-              "Deadline",
-              "Humo",
-              "Hypebeast",
-              "IndieWire",
+              "A.V. Club",
+              "The Hollywood Reporter",
               "Variety",
               "Wikipedia Trending EN"
             ],
             "trending": true,
             "articles": [
               {
-                "title": "Werwulf",
-                "url": "https://en.wikipedia.org/wiki/Werwulf",
+                "title": "Harry Potter (TV series)",
+                "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
                 "source": "Wikipedia Trending EN",
-                "published": "2026-12-31T14:07:05.200Z"
+                "published": "2027-01-01T14:44:08.081Z"
               },
               {
-                "title": "India Blocks the January 1 Release of Robert Eggers’ ‘Werwulf’",
-                "url": "https://hypebeast.com/2026/12/robert-eggers-werwulf-india-release-denied-certification-cbfc",
-                "source": "Hypebeast",
-                "published": "2026-12-31T11:20:45.000Z"
+                "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
+                "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/",
+                "source": "The Hollywood Reporter",
+                "published": "2027-01-01T01:50:09.000Z"
               },
               {
-                "title": "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
-                "url": "https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
-                "source": "Deadline",
-                "published": "2026-12-31T09:29:37.000Z"
-              },
-              {
-                "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-                "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+                "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+                "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
                 "source": "Variety",
-                "published": "2026-12-31T08:37:07.000Z"
+                "published": "2026-12-31T23:49:45.000Z"
+              },
+              {
+                "title": "Precious \"integrity of Rotten Tomatoes\" protected after critic pulls Harry Potter review",
+                "url": "https://www.avclub.com/harry-potter-rotten-tomatoes-review-pulled-jessie-earl",
+                "source": "A.V. Club",
+                "published": "2027-01-01T02:50:47.000Z"
               }
             ]
           }
         ]
+      }
+    ]
+  },
+  "crossCategory": {
+    "generatedAt": "2027-01-01T14:44:33.212Z",
+    "megaTrends": [
+      {
+        "trend": "Authenticity as Cultural Currency Across Generations",
+        "summary": "Vulnerability en emotionele eerlijkheid worden positioneerd als kernwaarden in muziek (emerging stars), terwijl jongeren tegelijk traditionele feestcultuur transformeren naar civiel engagement. Beide signaleren een verschuiving weg van oppervlakkige performativiteit naar betekenis. Dit weerspiegelt een bredere generationele demand voor 'echte' boodschappen en doelgerichte participatie.",
+        "why_it_matters": "Dit onthult dat Gen Z en millennial audiences niet langer genoeg hebben aan entertainment. Ze eisen congruëntie tussen waarden en acties van artists, merken en culturele instituties.",
+        "categories": [
+          "music",
+          "lokaal"
+        ],
+        "strength": "matig"
       }
     ]
   },
@@ -114,19 +268,19 @@
           {
             "trend": "Strategische stilte als merkkapitaal",
             "summary": "Frank Ocean's zesjarige afwezigheid gevolgd door een bewuste kerstrelease toont hoe artisten stilte inzetten als schaarste-mechanisme om culturele impact te maximaliseren. Het patroon duikt meermaals op in de signalen en verschuift van event naar bewuste tactiek.",
-            "why_it_matters": "Merken kunnen leren van de 'strategic silence'-logica: afwezigheid opbouwen als verlangen, en terugkeer framen als cultureel moment in plaats van productrelease.",
+            "why_it_matters": "Merken kunnen leren van de 'strategic silence'-logica: afwezigheid opbouwen als verlangen en terugkeer framen als cultureel moment in plaats van productrelease.",
             "momentum": "versnellend"
           },
           {
             "trend": "Leak als fandom activatiestrategie",
             "summary": "Doja Cat's blur tussen gelekte content en officiële release vervaagt de grens tussen controle en co-creatie met fans. Dit signaleert een verschuiving waarbij 'onbeheerde' distributie bewust wordt ingezet als hype-architectuur.",
-            "why_it_matters": "De klassieke release-funnel verliest autoriteit — merken die fandom willen activeren moeten leren opereren in de ruimte tussen intentie en chaos.",
+            "why_it_matters": "De klassieke release-funnel verliest autoriteit. Merken die fandom willen activeren moeten leren opereren in de ruimte tussen intentie en chaos.",
             "momentum": "versnellend"
           },
           {
             "trend": "Publiek theater rond creatief eigenaarschap",
             "summary": "Songwriting credit-conflicten verschuiven van juridische achtergrond naar publiek spektakel, waarmee authorship een culturele waarde wordt die fans actief bewaken. Dit patroon bouwt momentum op als onderdeel van een bredere authenticiteitseconomie.",
-            "why_it_matters": "Voor merken die samenwerken met creatieven wordt transparantie over creatief eigenaarschap strategisch relevant — publiek beloont eerlijkheid en bestraft toeëigening.",
+            "why_it_matters": "Voor merken die samenwerken met creatieven wordt transparantie over creatief eigenaarschap strategisch relevant. Publiek beloont eerlijkheid en bestraft toeëigening.",
             "momentum": "stabiel"
           }
         ]
@@ -137,14 +291,14 @@
         "insights": [
           {
             "trend": "Atleet-merk contracten herschrijven machtsverhoudingen",
-            "summary": "LeBron James' conflict met Nike en bredere signalen over atleet-brand splits tonen dat topatleten hun endorsement-relaties actief heronderhandelen vanuit een positie van culturele autonomie. Dit patroon verschijnt driemaal in drie dagen — een duidelijk opbouwend signaal.",
+            "summary": "LeBron James' conflict met Nike en bredere signalen over atleet-brand splits tonen dat topatleten hun endorsement-relaties actief heronderhandelen vanuit een positie van culturele autonomie. Dit patroon verschijnt driemaal in drie dagen, een duidelijk opbouwend signaal.",
             "why_it_matters": "Het klassieke sponsormodel waarbij merken atleten als distributiekanaal gebruiken kantelt naar een partnerships-logica waarbij de atleet zelf cultureel kapitaal bezit dat merken nodig hebben.",
             "momentum": "versnellend"
           },
           {
             "trend": "Luxeconsolidatie vereenvoudigt merklandschap",
             "summary": "Arnault's vereenvoudigingsstrategie binnen de Dior-structuur signaleert een bredere beweging in luxury waarbij complexe portfoliostructuren worden teruggebracht naar helderheid en controle. Dit is een vroeg maar consistent signaal van strategische herpositionering.",
-            "why_it_matters": "Luxemerken herontdekken dat focus en exclusiviteit sterker zijn dan portfolio-uitbreiding — een signaal dat relevantie via reductie kan worden gewonnen, niet via expansie.",
+            "why_it_matters": "Luxemerken herontdekken dat focus en exclusiviteit sterker zijn dan portfolio-uitbreiding. Een signaal dat relevantie via reductie kan worden gewonnen, niet via expansie.",
             "momentum": "stabiel"
           },
           {
@@ -161,8 +315,8 @@
         "insights": [
           {
             "trend": "Nostalgie als redemptie-architectuur",
-            "summary": "De Harry Potter HBO-reboot domineert het filmlandschap niet als nieuw verhaal maar als herstellende hervertelling — een poging om een gefragmenteerd fandom te herenigen na culturele breuken rond de franchise. Het patroon verschijnt consistent over meerdere dagen en framing-varianten.",
-            "why_it_matters": "Nostalgie werkt niet meer als pure sentimentaliteit maar als actief herstelritueel — merken met een beladen erfenis kunnen dit model inzetten om relaties met hun publiek te herstellen.",
+            "summary": "De Harry Potter HBO-reboot domineert het filmlandschap niet als nieuw verhaal maar als herstellende hervertelling, een poging om een gefragmenteerd fandom te herenigen na culturele breuken rond de franchise. Het patroon verschijnt consistent over meerdere dagen en framing-varianten.",
+            "why_it_matters": "Nostalgie werkt niet meer als pure sentimentaliteit maar als actief herstelritueel. Merken met een beladen erfenis kunnen dit model inzetten om relaties met hun publiek te herstellen.",
             "momentum": "stabiel"
           },
           {
@@ -173,8 +327,8 @@
           },
           {
             "trend": "Tentpole maximalism als box office norm",
-            "summary": "Meerdere signalen bevestigen dat schaalgrootte, spektakel en franchise-logica de dominante bioscooprealiteit blijven — niet als tijdelijk fenomeen maar als structurele marktverwachting. Middenbudgetfilms verdwijnen verder uit het mainstream-gesprek.",
-            "why_it_matters": "Voor merkpartnerschappen in entertainment betekent dit dat alleen schaalbare, herkenbare IP's nog massamomentum genereren — niche storytelling moet elders zijn plek vinden.",
+            "summary": "Meerdere signalen bevestigen dat schaalgrootte, spektakel en franchise-logica de dominante bioscooprealiteit blijven, niet als tijdelijk fenomeen maar als structurele marktverwachting. Middenbudgetfilms verdwijnen verder uit het mainstream-gesprek.",
+            "why_it_matters": "Voor merkpartnerschappen in entertainment betekent dit dat alleen schaalbare, herkenbare IP's nog massamomentum genereren. Niche storytelling moet elders zijn plek vinden.",
             "momentum": "stabiel"
           }
         ]
@@ -186,7 +340,7 @@
           {
             "trend": "Wearable tech stuit op privacy regulering",
             "summary": "Meta's smart glasses krijgen te maken met versnellende regulatoire pushback, wat aantoont dat ambient computing-apparaten een nieuw frontlinie worden in het privacy-debat. Het signaal is vroeg maar vertegenwoordigt een structurele spanningslijn.",
-            "why_it_matters": "Merken die investeren in ambient of wearable tech moeten anticiperen op een reguleringsklimaat dat gebruikerscontrole en toestemming centraal stelt — de technologie-adoptiecurve wordt bepaald door vertrouwen, niet door innovatie alleen.",
+            "why_it_matters": "Merken die investeren in ambient of wearable tech moeten anticiperen op een reguleringsklimaat dat gebruikerscontrole en toestemming centraal stelt. De technologie-adoptiecurve wordt bepaald door vertrouwen, niet door innovatie alleen.",
             "momentum": "versnellend"
           }
         ]
